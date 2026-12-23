@@ -1,8 +1,10 @@
 // Where the recordings are. A full checkout has them in samples/. An installed copy only has library.json,
 // which says where each recording sits inside a few large files on a GitHub release. The first sound that
 // needs a recording downloads just those bytes and keeps them.
+import { spawn, spawnSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -63,9 +65,37 @@ async function download(file) {
   throw new Error('Could not download the recording ' + file.id + ': ' + (problem.cause?.code ?? problem.message) + '. Check the internet connection and try again.');
 }
 
-/** Makes sure these recordings are on disk. Ignores anything that is not a library id. */
+// FFmpeg reads the recordings. npm may skip the install step that downloads it, so fetch it here if it is missing.
+const require = createRequire(import.meta.url);
+const own = path.join(os.homedir(), 'SFXStudio', 'bin', process.platform === 'win32' ? 'ffmpeg.exe' : 'ffmpeg');
+let found;
+export function ffmpeg() {
+  return found ??= [require('ffmpeg-static'), own].find(file => file && fs.existsSync(file)) ?? 'ffmpeg';
+}
+
+async function fetchFfmpeg() {
+  const part = own + '.' + process.pid + '.part';
+  fs.mkdirSync(path.dirname(own), { recursive: true });
+  // The package's own installer, writing to our folder. Its output would break MCP on stdout.
+  const code = await new Promise(done => {
+    spawn(process.execPath, [require.resolve('ffmpeg-static/install.js')], { env: { ...process.env, FFMPEG_BIN: part }, stdio: 'ignore', windowsHide: true })
+      .on('error', done).on('exit', done);
+  });
+  if (code !== 0 || !fs.existsSync(part)) throw new Error('FFmpeg is missing and could not be downloaded. Install it from https://ffmpeg.org and try again.');
+  for (const end of ['', '.LICENSE', '.README']) if (fs.existsSync(part + end)) fs.renameSync(part + end, own + end);
+  found = own;
+}
+
+let fetching;
+function decoder() {
+  if (ffmpeg() !== 'ffmpeg' || spawnSync('ffmpeg', ['-version'], { windowsHide: true }).status === 0) return;
+  return fetching ??= fetchFfmpeg().finally(() => { fetching = undefined; });
+}
+
+/** Makes sure FFmpeg and these recordings are on disk. Ignores anything that is not a library id. */
 export async function need(sources, progress = () => {}) {
   if (!installed) return;
+  await decoder();
   const queue = [...new Set(sources)].map(id => catalog().get(id)).filter(file => file && !fs.existsSync(file.full));
   const total = queue.length;
   await Promise.all(Array.from({ length: 8 }, async () => {

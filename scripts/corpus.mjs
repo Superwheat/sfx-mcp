@@ -8,15 +8,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { analyze, filterBuf, peak } from '../app/dsp/core.js';
 import { tagsFromName } from '../app/design/corpus.js';
-import { SAMPLES_DIR } from './library.mjs';
+import { ffmpeg, SAMPLES_DIR } from './library.mjs';
 
-const require = createRequire(import.meta.url);
-const bundled = require('ffmpeg-static');
-const ffmpegPath = bundled && fs.existsSync(bundled) ? bundled : 'ffmpeg';
 export { SAMPLES_DIR };
 const CACHE = path.join(SAMPLES_DIR, '.corpus-index.json');
 const AUDIO_EXT = new Set(['.wav', '.mp3', '.ogg', '.flac', '.aiff', '.aif', '.m4a', '.webm']);
@@ -29,7 +25,7 @@ export const ENV_BLOCK = 0.025;
 // downmix sums the channels at −3 dB each, which reads dual-mono takes 3 dB hot.
 export function decodeFile(file, sr = SR, { stereo = false, wavOnly = false } = {}) {
   const input = wavOnly ? ['-f', 'wav'] : [];
-  const r = spawnSync(ffmpegPath, ['-v', 'error', '-nostdin', ...input, '-i', file, '-f', 'f32le', '-ac', '2', '-ar', String(sr), 'pipe:1'], { maxBuffer: 1 << 28, windowsHide: true });
+  const r = spawnSync(ffmpeg(), ['-v', 'error', '-nostdin', ...input, '-i', file, '-f', 'f32le', '-ac', '2', '-ar', String(sr), 'pipe:1'], { maxBuffer: 1 << 28, windowsHide: true });
   if (r.error) throw r.error;
   if (r.status !== 0) throw new Error(`decode failed: ${file}: ${r.stderr?.toString().slice(0, 200)}`);
   const b = r.stdout, st = new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length));

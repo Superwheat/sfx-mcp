@@ -13,7 +13,7 @@ Sound effects from real CC0 recordings, for AI agents and the terminal.
 Requires Node 20+.
 
 ```sh
-npm install -g github:superwheat/sfx-mcp
+npm install -g --allow-git=root github:superwheat/sfx-mcp
 claude mcp add sfx -- sfx mcp
 ```
 
@@ -33,7 +33,7 @@ sfx search "metal hit" splash
 
 ## Recordings
 
-Downloaded automatically the first time a sound needs them, or fetch all 2.6 GB upfront:
+Downloaded automatically the first time a sound needs them (FFmpeg too, if you don't have it), or fetch all 2.6 GB upfront:
 
 ```sh
 sfx download

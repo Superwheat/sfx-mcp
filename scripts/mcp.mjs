@@ -29,7 +29,7 @@ const guide = [
 const review = 'Identify the action and material by ear first. Check timing, muffled attacks, stray lead-ins, double hits and unwanted echoes. Gunshots need a sharp crack and a short, heavy body that falls about 20 dB within 200 ms. Slides and scrapes need audible grit. Smooth, even noise sounds synthetic, loose rubble sounds like a crunch, and a long cloth rub sounds like a zipline. A tail must grow out of the decay of its hit. An echo that starts later sounds stitched on. Metal must ring and wood must split, so do not damp them. Breaks need a loud, crisp first crack, and glass turns dull when pitched down. Every layer must be a part of the object. Do not build voices from creature sounds, or horns and engines from other objects. Keep knocks dry and surface texture clear even on soft steps. Judge deep water as splashes only. When revising, compare the attack and tail separately and preserve what worked. Treat inaudible differences as ties. If both fail, rebuild. For taste checks, offer labeled batches and track picks by sound and seed. Leave skipped sounds unrated.';
 const nothing = 'No recording matches these. Search matches single words in file names and tags, so try other plain words for the object, its material and its action. If that fails, use recordings that behave the same way, or call sfx_kit to make the missing part in code.';
 const show = 'For requested reviews, show old and new side by side. In T3 Code use html_preview then html_render on the comparison path.';
-export const server = new McpServer({ name: 'sfx-mcp', version: '1.2.0' }, {
+export const server = new McpServer({ name: 'sfx-mcp', version: '1.2.1' }, {
   instructions: guide,
 });
 
