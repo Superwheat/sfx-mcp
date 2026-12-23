@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-camera-shutter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+DSLR Shutters.
+  Author:   stevemoser
+  Original: https://freesound.org/people/stevemoser/sounds/578603/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    canon_7d_shot_01.flac  (from 2.21 s, 0.30 s long)
+    canon_7d_shot_02.flac  (from 2.56 s, 0.30 s long)
+    canon_7d_shot_03.flac  (from 2.90 s, 0.30 s long)
+    canon_7d_shot_04.flac  (from 3.25 s, 0.30 s long)
+    canon_7d_shot_05.flac  (from 3.59 s, 0.30 s long)
+    canon_7d_shot_06.flac  (from 3.94 s, 0.30 s long)
+
+Nikon D800 sequence 5x.
+  Author:   hmilleo
+  Original: https://freesound.org/people/hmilleo/sounds/404843/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    nikon_d800_shot_01.flac  (from 0.39 s, 0.23 s long)
+    nikon_d800_shot_02.flac  (from 0.65 s, 0.23 s long)
+    nikon_d800_shot_03.flac  (from 0.90 s, 0.23 s long)
+    nikon_d800_shot_04.flac  (from 1.15 s, 0.23 s long)
+    nikon_d800_shot_05.flac  (from 1.40 s, 0.33 s long)
+
+D850 Nikon Camera DSLR Shutter.
+  Author:   matikuki
+  Original: https://freesound.org/people/matikuki/sounds/567228/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    nikon_d850_shot_01.flac  (from 2.10 s, 0.42 s long)
+    nikon_d850_shot_02.flac  (from 4.86 s, 0.44 s long)
+
+MrM OldShutter Nikon2020.
+  Author:   mrmccormack
+  Original: https://freesound.org/people/mrmccormack/sounds/116609/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    nikon_film_slr_shot_01.flac  (from 0.89 s, 0.43 s long)
+    nikon_film_slr_shot_02.flac  (from 1.49 s, 0.43 s long)
+    nikon_film_slr_shot_03.flac  (from 3.13 s, 0.43 s long)
+    nikon_film_slr_shot_04.flac  (from 4.20 s, 0.43 s long)
+    nikon_film_slr_shot_05.flac  (from 4.80 s, 0.43 s long)
+    nikon_film_slr_shot_06.flac  (from 5.41 s, 0.43 s long)
+    nikon_film_slr_shot_07.flac  (from 6.01 s, 0.43 s long)

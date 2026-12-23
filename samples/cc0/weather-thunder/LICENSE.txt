@@ -1,0 +1,119 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: weather-thunder. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Single huge clap of thunder
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/439550/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_clap_dry_01.flac  (from 8.30 s, 5.9 s long)
+    thunder_murmur_01.flac  (from 24.00 s, 5.9 s long)
+
+Heavy Thunder Strike - no Rain - QUADRO
+  Author:   BlueDelta
+  Original: https://freesound.org/people/BlueDelta/sounds/446753/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_strike_01.flac  (from 1.17 s, 5.9 s long)
+    thunder_roll_strike_01.flac  (from 8.20 s, 5.9 s long)
+
+2016-10-06 Thunder Crack
+  Author:   kingsrow
+  Original: https://freesound.org/people/kingsrow/sounds/361772/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_crack_rain_01.flac  (from 8.66 s, 2.6 s long)
+    thunder_crack_rain_02.flac  (from 13.80 s, 5.5 s long)
+
+Distant Thunder 3
+  Author:   Fission9
+  Original: https://freesound.org/people/Fission9/sounds/581124/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_boom_far_01.flac  (from 0.45 s, 5.9 s long)
+
+Thunder, dry distant rolling, field, NOTL, 2011
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/577317/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_far_clap_01.flac  (from 68.50 s, 5.9 s long)
+    thunder_roll_field_01.flac  (from 51.60 s, 5.9 s long)
+    thunder_roll_field_02.flac  (from 97.00 s, 5.9 s long)
+    thunder_roll_field_03.flac  (from 136.50 s, 5.9 s long)
+    thunder_far_double_01.flac  (from 123.20 s, 5.9 s long)
+
+Thunder Clap And Rumble #2
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/469612/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_roll_swell_01.flac  (from 5.20 s, 5.9 s long)
+
+Dry thunder
+  Author:   ShortRecord
+  Original: https://freesound.org/people/ShortRecord/sounds/530183/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_roll_dry_01.flac  (from 1.40 s, 5.9 s long)
+
+Big rolling thunder and rain
+  Author:   borralbi
+  Original: https://freesound.org/people/borralbi/sounds/325503/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_strike_big_01.flac  (from 0.30 s, 5.9 s long)
+
+THUNDER long rumbling - no Rain - 4-CHANNEL-44kHz
+  Author:   BlueDelta
+  Original: https://freesound.org/people/BlueDelta/sounds/367702/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_tear_roll_01.flac  (from 0.20 s, 5.9 s long)
+    thunder_tear_01.flac  (from 3.75 s, 5.9 s long)
+
+Thunder, slow rolls STRATFORD, 10
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/576963/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_roll_slow_01.flac  (from 6.40 s, 5.9 s long)
+    thunder_roll_slow_02.flac  (from 27.20 s, 5.9 s long)
+
+thunder long tail
+  Author:   elmoustachio
+  Original: https://freesound.org/people/elmoustachio/sounds/476738/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_knocks_01.flac  (from 1.20 s, 5.9 s long)
+
+Thunder 04
+  Author:   olliehahn12
+  Original: https://freesound.org/people/olliehahn12/sounds/346277/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_roll_heavy_01.flac  (from 12.00 s, 5.9 s long)
+    thunder_knocks_02.flac  (from 25.60 s, 5.9 s long)
+
+Thunderclap on the mountain of the High Atlas in Morocco
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/155147/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thunder_mountain_clap_01.flac  (from 1.10 s, 5.9 s long)

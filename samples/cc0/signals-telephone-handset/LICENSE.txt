@@ -1,0 +1,147 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-telephone-handset. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Rotary Dial 5
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556480/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_dial_five_01.flac  (from 0.20 s, 2.40 s long)
+
+Rotary Dial 0
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556475/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_dial_zero_01.flac  (from 0.12 s, 2.98 s long)
+
+four
+  Author:   Lupardy
+  Original: https://freesound.org/people/Lupardy/sounds/265080/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dutch_phone_dial_four_01.flac  (from 0.08 s, 2.37 s long)
+    dutch_phone_dial_four_02.flac  (from 3.00 s, 2.30 s long)
+    dutch_phone_dial_four_03.flac  (from 5.85 s, 2.75 s long)
+
+Rotary 1 through 6 near mono
+  Author:   _stubb
+  Original: https://freesound.org/people/_stubb/sounds/406231/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_phone_dial_01.flac  (from 7.20 s, 1.58 s long)
+    heavy_phone_dial_02.flac  (from 9.12 s, 1.58 s long)
+    heavy_phone_dial_03.flac  (from 5.20 s, 1.80 s long)
+
+rotary phone dial numbers
+  Author:   lwdickens
+  Original: https://freesound.org/people/lwdickens/sounds/269383/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    black_phone_dial_01.flac  (from 8.10 s, 1.70 s long)
+    black_phone_dial_02.flac  (from 10.00 s, 2.50 s long)
+
+rotary phone dialing
+  Author:   mycompasstv
+  Original: https://freesound.org/people/mycompasstv/sounds/489351/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    western_phone_dial_01.flac  (from 15.20 s, 1.70 s long)
+    western_phone_dial_02.flac  (from 12.30 s, 1.50 s long)
+
+Rotary Phone Pick up and Hang up Hard
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556492/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_pick_up_01.flac  (from 0.24 s, 1.06 s long)
+    rotary_hang_up_hard_01.flac  (from 1.88 s, 2.02 s long)
+
+Rotary Phone Pick up and Hang up Swiflty
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556493/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_pick_up_02.flac  (from 0.18 s, 1.07 s long)
+    rotary_hang_up_swift_01.flac  (from 1.38 s, 1.92 s long)
+
+Rotary Phone Pick up and Slam down
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556495/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_pick_up_03.flac  (from 0.12 s, 1.08 s long)
+    rotary_slam_with_bell_01.flac  (from 1.75 s, 3.25 s long)
+
+Phone, old wired handset, pick up hang up, cu then medium (2012)
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/616840/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wired_handset_pick_up_01.flac  (from 3.03 s, 0.92 s long)
+    wired_handset_pick_up_02.flac  (from 12.03 s, 0.67 s long)
+    wired_handset_pick_up_03.flac  (from 17.33 s, 0.57 s long)
+    wired_handset_hang_up_01.flac  (from 0.23 s, 0.62 s long)
+    wired_handset_hang_up_02.flac  (from 14.66 s, 0.59 s long)
+    wired_handset_hang_up_03.flac  (from 5.84 s, 0.66 s long)
+
+rotary phone pick up put down 1
+  Author:   lwdickens
+  Original: https://freesound.org/people/lwdickens/sounds/269378/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    black_phone_pick_up_01.flac  (from 14.14 s, 0.81 s long)
+
+Another Phone Pick Up - HRC
+  Author:   HaleyReeseCalhoun
+  Original: https://freesound.org/people/HaleyReeseCalhoun/sounds/531046/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    radio_play_pick_up_01.flac  (from 1.20 s, 0.55 s long)
+
+telephone pick up near mono
+  Author:   _stubb
+  Original: https://freesound.org/people/_stubb/sounds/406244/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_phone_pick_up_01.flac  (from 0.00 s, 0.42 s long)
+
+Phone Hangup
+  Author:   ThunderQuads
+  Original: https://freesound.org/people/ThunderQuads/sounds/467200/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    desk_phone_hang_up_01.flac  (from 0.18 s, 0.92 s long)
+
+fetap-hangup
+  Author:   DrNI
+  Original: https://freesound.org/people/DrNI/sounds/164035/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fetap_hang_up_01.flac  (from 0.29 s, 1.21 s long)
+
+Phone Hang Up
+  Author:   MootMcnoodles
+  Original: https://freesound.org/people/MootMcnoodles/sounds/444400/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nineties_phone_hang_up_01.flac  (from 0.06 s, 0.63 s long)

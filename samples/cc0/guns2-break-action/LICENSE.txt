@@ -1,0 +1,33 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-break-action. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Loading side by side 1.
+  Author:   moosegravy
+  Original: https://freesound.org/people/moosegravy/sounds/435412/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    side_by_side_click_01.flac  (from 2.05 s, 0.20 s long)
+    side_by_side_shell_in_01.flac  (from 1.46 s, 0.17 s long)
+    side_by_side_close_01.flac  (from 2.69 s, 0.17 s long)
+    side_by_side_close_02.flac  (from 3.65 s, 0.15 s long)
+    side_by_side_two_shells_in_01.flac  (from 1.04 s, 0.66 s long)
+
+Single Barreled Shotgun Loading.
+  Author:   sentryx86
+  Original: https://freesound.org/people/sentryx86/sounds/52202/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    single_barrel_open_01.flac  (from 0.36 s, 0.59 s long)
+    single_barrel_cock_01.flac  (from 2.63 s, 0.47 s long)
+    single_barrel_lock_01.flac  (from 3.62 s, 0.53 s long)
+    single_barrel_snap_01.flac  (from 5.38 s, 0.47 s long)
+    single_barrel_open_02.flac  (from 8.25 s, 0.55 s long)
+    single_barrel_shell_in_01.flac  (from 10.83 s, 0.42 s long)
+    single_barrel_close_01.flac  (from 11.70 s, 0.55 s long)
+    single_barrel_open_eject_01.flac  (from 13.12 s, 0.98 s long)
+    shell_lands_on_floor_01.flac  (from 14.19 s, 1.19 s long)

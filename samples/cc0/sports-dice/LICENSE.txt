@@ -1,0 +1,141 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-dice. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Three-D6 Table4
+  Author:   rj13
+  Original: https://freesound.org/people/rj13/sounds/580391/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_a1.flac  (from 1.47 s, 0.75 s long)
+
+Two-D10 Table4
+  Author:   rj13
+  Original: https://freesound.org/people/rj13/sounds/580396/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_a2.flac  (from 1.03 s, 0.93 s long)
+
+D6 Table4
+  Author:   rj13
+  Original: https://freesound.org/people/rj13/sounds/580405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_a3.flac  (from 0.13 s, 0.68 s long)
+
+D20 Table5
+  Author:   rj13
+  Original: https://freesound.org/people/rj13/sounds/580385/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_a4.flac  (from 0.31 s, 0.95 s long)
+
+Dice
+  Author:   MellowAudio
+  Original: https://freesound.org/people/MellowAudio/sounds/591487/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_b1.flac  (from 6.32 s, 0.7 s long)
+    roll_b2.flac  (from 9.97 s, 0.85 s long)
+    shake_loose_b1.flac  (from 0.17 s, 2.4 s long)
+
+Dice Rolling on Table
+  Author:   Flem0527
+  Original: https://freesound.org/people/Flem0527/sounds/629982/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_c1.flac  (from 0.10 s, 1 s long)
+
+Rolling Dice
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/189321/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_d1.flac  (from 0.20 s, 0.9 s long)
+    roll_d2.flac  (from 7.04 s, 1.1 s long)
+
+Dice Rolls 15cm
+  Author:   andresix
+  Original: https://freesound.org/people/andresix/sounds/347807/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_e1.flac  (from 0.55 s, 0.85 s long)
+    roll_e2.flac  (from 3.13 s, 0.65 s long)
+    roll_e3.flac  (from 5.36 s, 0.6 s long)
+    roll_e4.flac  (from 7.62 s, 0.75 s long)
+    roll_e5.flac  (from 13.95 s, 0.8 s long)
+    roll_e6.flac  (from 16.48 s, 0.6 s long)
+    roll_e7.flac  (from 18.76 s, 0.6 s long)
+
+6-Sided Die Rolled on Wood Table
+  Author:   aunrea
+  Original: https://freesound.org/people/aunrea/sounds/485950/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roll_f1.flac  (from 0.92 s, 0.8 s long)
+    roll_f2.flac  (from 4.34 s, 0.75 s long)
+    roll_f3.flac  (from 7.74 s, 0.85 s long)
+
+Dice (6) slam on felt
+  Author:   2BACH
+  Original: https://freesound.org/people/2BACH/sounds/185973/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    felt_g1.flac  (from 0.10 s, 0.6 s long)
+    felt_g2.flac  (from 1.80 s, 0.6 s long)
+    felt_g3.flac  (from 3.62 s, 0.5 s long)
+    felt_g4.flac  (from 5.21 s, 0.6 s long)
+    felt_g5.flac  (from 6.64 s, 0.55 s long)
+
+Dice (6) shake in cup var
+  Author:   2BACH
+  Original: https://freesound.org/people/2BACH/sounds/185975/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shake_cup_a1.flac  (from 0.29 s, 1.62 s long)
+    shake_cup_a2.flac  (from 3.51 s, 1.75 s long)
+    shake_cup_a3.flac  (from 6.88 s, 1.68 s long)
+    shake_cup_a4.flac  (from 10.11 s, 1.7 s long)
+
+Dice (6) in cup in hand
+  Author:   2BACH
+  Original: https://freesound.org/people/2BACH/sounds/185984/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shake_hand_a1.flac  (from 0.02 s, 0.95 s long)
+    shake_hand_a2.flac  (from 3.31 s, 0.62 s long)
+    shake_hand_a3.flac  (from 5.09 s, 0.5 s long)
+    shake_hand_a4.flac  (from 6.77 s, 0.95 s long)
+    shake_hand_a5.flac  (from 9.13 s, 0.52 s long)
+
+shaking dice
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/616444/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shake_tight_c1.flac  (from 0.02 s, 2.2 s long)
+    shake_tight_c2.flac  (from 2.40 s, 2.2 s long)
+    shake_tight_c3.flac  (from 4.70 s, 2.2 s long)
+
+Dice Shaking in Hand
+  Author:   Flem0527
+  Original: https://freesound.org/people/Flem0527/sounds/629983/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shake_hand_d1.flac  (from 0.00 s, 1.13 s long)

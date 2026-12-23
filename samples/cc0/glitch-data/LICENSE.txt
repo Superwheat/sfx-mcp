@@ -1,0 +1,54 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-data. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    data_reading_002.flac  (UIData_Reading 002_VZ_GN.wav, from 0.00 s, 1.63 s long)
+    data_reading_004.flac  (UIData_Reading 004_VZ_GN.wav, from 0.00 s, 2.11 s long)
+    data_reading_007.flac  (UIData_Reading 007_VZ_GN.wav, from 0.00 s, 1.63 s long)
+    data_reading_008.flac  (UIData_Reading 008_VZ_GN.wav, from 0.00 s, 1.63 s long)
+    data_reading_009.flac  (UIData_Reading 009_VZ_GN.wav, from 0.00 s, 1.75 s long)
+    data_reading_011.flac  (UIData_Reading 011_VZ_GN.wav, from 0.00 s, 1.63 s long)
+    data_reading_012.flac  (UIData_Reading 012_VZ_GN.wav, from 0.00 s, 1.94 s long)
+    data_reading_013.flac  (UIData_Reading 013_VZ_GN.wav, from 0.00 s, 2.11 s long)
+    data_screech_001.flac  (UIData_Screeching 001_VZ_GN.wav, from 0.00 s, 9.36 s long)
+    data_screech_002.flac  (UIData_Screeching 002_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_screech_003.flac  (UIData_Screeching 003_VZ_GN.wav, from 0.00 s, 4.32 s long)
+    data_screech_004.flac  (UIData_Screeching 004_VZ_GN.wav, from 0.00 s, 9.36 s long)
+    data_screech_006.flac  (UIData_Screeching 006_VZ_GN.wav, from 0.00 s, 3.49 s long)
+    data_screech_009.flac  (UIData_Screeching 009_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_screech_010.flac  (UIData_Screeching 010_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_screech_016.flac  (UIData_Screeching 016_VZ_GN.wav, from 0.00 s, 4.34 s long)
+    data_screech_023.flac  (UIData_Screeching 023_VZ_GN.wav, from 0.00 s, 7.71 s long)
+    data_screech_024.flac  (UIData_Screeching 024_VZ_GN.wav, from 0.00 s, 9.36 s long)
+    data_scrub_001.flac  (UIData_Scrubbing 001_VZ_GN.wav, from 0.00 s, 4.32 s long)
+    data_scrub_002.flac  (UIData_Scrubbing 002_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_003.flac  (UIData_Scrubbing 003_VZ_GN.wav, from 0.00 s, 5.61 s long)
+    data_scrub_004.flac  (UIData_Scrubbing 004_VZ_GN.wav, from 0.00 s, 4.68 s long)
+    data_scrub_005.flac  (UIData_Scrubbing 005_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_scrub_006.flac  (UIData_Scrubbing 006_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_007.flac  (UIData_Scrubbing 007_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_008.flac  (UIData_Scrubbing 008_VZ_GN.wav, from 0.00 s, 4.18 s long)
+    data_scrub_009.flac  (UIData_Scrubbing 009_VZ_GN.wav, from 0.00 s, 4.18 s long)
+    data_scrub_010.flac  (UIData_Scrubbing 010_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_scrub_011.flac  (UIData_Scrubbing 011_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_012.flac  (UIData_Scrubbing 012_VZ_GN.wav, from 0.00 s, 4.68 s long)
+    data_scrub_013.flac  (UIData_Scrubbing 013_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_015.flac  (UIData_Scrubbing 015_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_016.flac  (UIData_Scrubbing 016_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_017.flac  (UIData_Scrubbing 017_VZ_GN.wav, from 0.00 s, 4.68 s long)
+    data_scrub_018.flac  (UIData_Scrubbing 018_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_019.flac  (UIData_Scrubbing 019_VZ_GN.wav, from 0.00 s, 4.18 s long)
+    data_scrub_020.flac  (UIData_Scrubbing 020_VZ_GN.wav, from 0.00 s, 9.82 s long)
+    data_scrub_021.flac  (UIData_Scrubbing 021_VZ_GN.wav, from 0.00 s, 4.68 s long)
+    data_scrub_022.flac  (UIData_Scrubbing 022_VZ_GN.wav, from 0.00 s, 5.22 s long)
+    data_scrub_023.flac  (UIData_Scrubbing 023_VZ_GN.wav, from 0.00 s, 4.18 s long)
+    data_scrub_024.flac  (UIData_Scrubbing 024_VZ_GN.wav, from 0.00 s, 4.32 s long)
+    data_scrub_025.flac  (UIData_Scrubbing 025_VZ_GN.wav, from 0.00 s, 4.18 s long)

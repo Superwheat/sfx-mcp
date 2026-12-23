@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: tree-fall. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Big Tree Fall in Forest
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/494071/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    conifer_tree_fall_01.flac  (from 2.42 s, 4.92 s long)
+    conifer_tree_cracks_01.flac  (from 0.45 s, 1.96 s long)
+
+falling gumtree
+  Author:   ianoboe
+  Original: https://freesound.org/people/ianoboe/sounds/150203/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gum_tree_fall_01.flac  (from 21.97 s, 6.01 s long)
+    gum_tree_splintering_01.flac  (from 18.05 s, 3.42 s long)
+
+timber tree falling 2
+  Author:   matt_beer
+  Original: https://freesound.org/people/matt_beer/sounds/515312/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timber_tree_fall_01.flac  (from 0.89 s, 4.61 s long)
+
+big log on dirt throwing
+  Author:   krypaw
+  Original: https://freesound.org/people/krypaw/sounds/584891/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    log_drop_dirt_01.flac  (from 3.90 s, 0.63 s long)
+    log_drop_dirt_02.flac  (from 7.29 s, 0.61 s long)
+    log_drop_dirt_03.flac  (from 8.56 s, 0.51 s long)
+    log_drop_dirt_04.flac  (from 11.06 s, 0.56 s long)

@@ -1,0 +1,16 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: garage-door-more. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+MECHANICALRoller-EXT Automatic Garage Door Opening and Closing ZT NONE 24BIT48KHz-STEREO
+  Author:   puZZelZ
+  Original: https://freesound.org/people/puZZelZ/sounds/538600/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    garage_opener_motor_start_01.flac  (from 0.47 s, 3.12 s long)
+    garage_opener_motor_start_02.flac  (from 30.98 s, 3.31 s long)
+    garage_opener_motor_top_01.flac  (from 10.60 s, 2.17 s long)
+    garage_opener_motor_top_02.flac  (from 41.00 s, 2.08 s long)

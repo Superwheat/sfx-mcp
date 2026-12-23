@@ -1,0 +1,19 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-hand-smack. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cu smacks hand (file 0731)
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete (lossless FLAC)
+  Files:
+    hand_smack_01.flac  (from 0.02 s, 0.58 s long)
+    hand_smack_02.flac  (from 0.82 s, 0.48 s long)
+    hand_smack_03.flac  (from 1.59 s, 0.51 s long)
+    hand_smack_04.flac  (from 2.44 s, 0.56 s long)
+    hand_smack_05.flac  (from 6.15 s, 0.55 s long)
+    hand_smack_06.flac  (from 8.96 s, 0.54 s long)
+    hand_smack_07.flac  (from 13.06 s, 0.54 s long)

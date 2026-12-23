@@ -1,0 +1,75 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-lever-action. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Lever Action Rifle - Cocking (4).
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522338/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loose_lever_cycle_01.flac  (from 0.03 s, 1.02 s long)
+
+Lever Action Rifle - Cocking (1).
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522339/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loose_lever_cycle_02.flac  (from 0.20 s, 0.90 s long)
+
+Lever Action Rifle - Cocking (2).
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522346/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loose_lever_cycle_03.flac  (from 0.15 s, 0.75 s long)
+
+Lever Action Rifle - Cocking (3).
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522347/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loose_lever_cycle_04.flac  (from 0.08 s, 1.07 s long)
+
+Lever action cocking.
+  Author:   C-V
+  Original: https://freesound.org/people/C-V/sounds/523401/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    quick_lever_cycle_01.flac  (from 0.08 s, 0.77 s long)
+
+Lever action cocking 2.
+  Author:   C-V
+  Original: https://freesound.org/people/C-V/sounds/523402/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    quick_lever_cycle_02.flac  (from 0.32 s, 0.63 s long)
+
+Winchester 1873, cock and dry fire.
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/218319/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    winchester_1873_cycle_01.flac  (from 1.50 s, 0.75 s long)
+    winchester_1873_cycle_02.flac  (from 5.44 s, 0.76 s long)
+    winchester_1873_cycle_03.flac  (from 9.20 s, 0.75 s long)
+    winchester_1873_cycle_04.flac  (from 12.05 s, 0.75 s long)
+    winchester_1873_cycle_05.flac  (from 15.75 s, 0.75 s long)
+
+winchester 30-30 lever action EJECT.
+  Author:   ceremonialchapstick
+  Original: https://freesound.org/people/ceremonialchapstick/sounds/142895/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    winchester_3030_close_01.flac  (from 11.55 s, 0.95 s long)
+    winchester_3030_eject_01.flac  (from 3.63 s, 0.73 s long)
+    winchester_3030_eject_02.flac  (from 6.66 s, 0.59 s long)

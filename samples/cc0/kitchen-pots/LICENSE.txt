@@ -1,0 +1,60 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-pots. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Pots and Pans Clatter 1
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/209002/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pots_and_lids_crash_01.flac  (from 1.30 s, 2.37 s long)
+    pan_dropped_01.flac  (from 0.17 s, 0.55 s long)
+    pan_dropped_02.flac  (from 0.75 s, 0.55 s long)
+
+Pots and Pans
+  Author:   Shamewap
+  Original: https://freesound.org/people/Shamewap/sounds/389684/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pans_knocked_01.flac  (from 4.34 s, 1.56 s long)
+    pans_knocked_02.flac  (from 6.51 s, 1.39 s long)
+    pans_knocked_03.flac  (from 14.88 s, 1.52 s long)
+    pans_knocked_04.flac  (from 16.64 s, 1.36 s long)
+    pans_sliding_and_knocking_01.flac  (from 11.31 s, 2.09 s long)
+    pans_dragged_together_01.flac  (from 22.05 s, 1.85 s long)
+
+Pan Pot Wok Metal Glass Dish Lift Cupboard
+  Author:   spanrucker
+  Original: https://freesound.org/people/spanrucker/sounds/272218/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pans_in_cupboard_01.flac  (from 12.16 s, 1.39 s long)
+    pans_in_cupboard_02.flac  (from 13.89 s, 1.41 s long)
+    pans_in_cupboard_03.flac  (from 59.17 s, 1.58 s long)
+    pans_in_cupboard_04.flac  (from 56.72 s, 1.18 s long)
+    pans_in_cupboard_05.flac  (from 31.18 s, 1.22 s long)
+    pans_in_cupboard_06.flac  (from 45.59 s, 1.01 s long)
+
+pot lids clattering
+  Author:   ohrpilot
+  Original: https://freesound.org/people/ohrpilot/sounds/182006/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pot_lids_clatter_01.flac  (from 1.27 s, 0.93 s long)
+    pot_lids_clatter_02.flac  (from 4.30 s, 0.7 s long)
+    pot_lids_clatter_03.flac  (from 6.15 s, 0.75 s long)
+
+Dropped Lid
+  Author:   jewelconnor
+  Original: https://freesound.org/people/jewelconnor/sounds/533746/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lid_dropped_01.flac  (from 1.69 s, 0.41 s long)
+    lid_dropped_02.flac  (from 6.52 s, 0.33 s long)

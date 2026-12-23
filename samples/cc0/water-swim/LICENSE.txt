@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-swim. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+POOL SWIMMING R-L
+  Author:   tbsounddesigns
+  Original: https://freesound.org/people/tbsounddesigns/sounds/530153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pool_strokes_1.flac  (from 6.08 s, 3.52 s long)
+
+Water Paddle heavy 025
+  Author:   EpicWizard
+  Original: https://freesound.org/people/EpicWizard/sounds/316570/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paddle_stroke_1.flac  (from 0.02 s, 1.6 s long)
+
+water swimming 2
+  Author:   swordofkings128
+  Original: https://freesound.org/people/swordofkings128/sounds/398036/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swim_stroke_1.flac  (from 0.02 s, 1.28 s long)
+
+water swimming 3
+  Author:   swordofkings128
+  Original: https://freesound.org/people/swordofkings128/sounds/398042/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swim_stroke_2.flac  (from 0.02 s, 1.4 s long)
+
+Water Paddle heavy 028
+  Author:   EpicWizard
+  Original: https://freesound.org/people/EpicWizard/sounds/316567/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paddle_stroke_2.flac  (from 0.02 s, 2.4 s long)
+
+POOL SWIMMING L-R
+  Author:   tbsounddesigns
+  Original: https://freesound.org/people/tbsounddesigns/sounds/530154/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pool_strokes_2.flac  (from 5.40 s, 3.8 s long)
+
+Water Paddle heavy 026
+  Author:   EpicWizard
+  Original: https://freesound.org/people/EpicWizard/sounds/316569/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paddle_heavy_1.flac  (from 0.00 s, 1.5 s long)

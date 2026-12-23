@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-air-freshener. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Automatic Room Spray Freshener
+  Author:   EminYILDIRIM
+  Original: https://freesound.org/people/EminYILDIRIM/sounds/536065/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    auto_freshener_01.flac  (from 0.18 s, 1.92 s long)
+
+The Designer's Choice: cu glade air freshener air out servo motor
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    auto_freshener_02.flac  (from 0.00 s, 1.75 s long)
+
+Air Freshener Spray
+  Author:   mincedbeats
+  Original: https://freesound.org/people/mincedbeats/sounds/593942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    freshener_can_01.flac  (from 0.08 s, 1.37 s long)
+    freshener_can_02.flac  (from 1.87 s, 2.53 s long)
+    freshener_can_03.flac  (from 4.90 s, 1.7 s long)
+
+Air Freshener 2
+  Author:   dster777
+  Original: https://freesound.org/people/dster777/sounds/344544/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pump_freshener_01.flac  (from 0.42 s, 0.5 s long)

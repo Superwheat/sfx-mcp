@@ -1,0 +1,23 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-blood-pressure-cuff. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: 1551-cu-rapid-blood-pressure-cuff-air-pumps-quick-release
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    cuff_bulb_pumps_01.flac  (from 0.05 s, 5.55 s long)
+    cuff_air_release_01.flac  (from 5.45 s, 1.85 s long)
+
+The Designer's Choice: 1550-cu-blood-pressure-cuff-air-pumps-release-velcro-rip-at-end
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    cuff_bulb_pumps_02.flac  (from 0.30 s, 5.90 s long)
+    cuff_bulb_pumps_03.flac  (from 6.78 s, 5.82 s long)

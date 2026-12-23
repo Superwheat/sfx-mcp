@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-impact-wrench. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Nut Gun On High 1
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340542/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nut_gun_run_01.flac  (from 0.00 s, 4.78 s long)
+
+1 Inch Impact Gun
+  Author:   dudebrobrodude
+  Original: https://freesound.org/people/dudebrobrodude/sounds/466716/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    one_inch_impact_gun_01.flac  (from 0.00 s, 2.5 s long)
+
+IMPACT WRENCH
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/458855/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    impact_wrench_burst_01.flac  (from 1.90 s, 1.9 s long)
+    impact_wrench_burst_03.flac  (from 16.95 s, 4.4 s long)
+    impact_wrench_burst_04.flac  (from 24.95 s, 3.2 s long)
+
+Impact Driver
+  Author:   gfxwiz
+  Original: https://freesound.org/people/gfxwiz/sounds/538741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    impact_driver_drive_screw_01.flac  (from 20.45 s, 1.07 s long)
+    impact_driver_spin_03.flac  (from 26.80 s, 0.92 s long)
+    impact_driver_seat_screw_01.flac  (from 36.17 s, 1.43 s long)
+    impact_driver_seat_screw_02.flac  (from 38.00 s, 1.5 s long)
+    impact_driver_seat_screw_03.flac  (from 62.89 s, 1.61 s long)
+    impact_driver_drive_screw_02.flac  (from 82.67 s, 1.87 s long)
+    impact_driver_seat_screw_04.flac  (from 85.50 s, 1.6 s long)
+
+Air Impact Wrench
+  Author:   sevenbsb
+  Original: https://freesound.org/people/sevenbsb/sounds/349398/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    air_wrench_bursts_01.flac  (from 0.01 s, 1.75 s long)
+    air_wrench_bursts_02.flac  (from 1.96 s, 2.3 s long)
+    air_wrench_bursts_03.flac  (from 4.42 s, 2.55 s long)

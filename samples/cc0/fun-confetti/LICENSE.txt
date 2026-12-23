@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-confetti. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+partypopper
+  Author:   Streety
+  Original: https://freesound.org/people/Streety/sounds/26349/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    party_popper_01.flac  (from 0.07 s, 0.53 s long)
+
+Firecracker
+  Author:   SamsterBirdies
+  Original: https://freesound.org/people/SamsterBirdies/sounds/506982/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    party_popper_bang_01.flac  (from 0.05 s, 0.85 s long)
+
+Balloon Pop / Christmas cracker / Confetti Cannon
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/458398/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    confetti_cannon_01.flac  (from 0.00 s, 0.35 s long)
+
+Confetti Rustle
+  Author:   KalhanRaina
+  Original: https://freesound.org/people/KalhanRaina/sounds/416453/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    paper_confetti_01.flac  (from 2.19 s, 2.21 s long)
+    paper_confetti_02.flac  (from 24.08 s, 2.32 s long)
+    paper_confetti_03.flac  (from 71.29 s, 2.21 s long)

@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-hard-drive. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+MTrk Internal Hard Drive Defrag Clicks Clanks 1 FSP4824
+  Author:   ericstrausser
+  Original: https://freesound.org/people/ericstrausser/sounds/114172/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    defrag_clicks_01.flac  (from 0.00 s, 15.00 s long)
+    defrag_clicks_02.flac  (from 38.00 s, 13.50 s long)
+
+Electronic, Computer, Hard Drive - 1990s Compaq Hard Drive, Spooling Up, Turning Off
+  Author:   jaegrover
+  Original: https://freesound.org/people/jaegrover/sounds/262870/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    compaq_drive_01.flac  (from 4.20 s, 16.80 s long)
+
+IBM Deskstar 22GXP - 7200rpm - BB
+  Author:   Klerrp
+  Original: https://freesound.org/people/Klerrp/sounds/143209/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deskstar_seeks_01.flac  (from 19.60 s, 15.40 s long)
+    deskstar_spin_up_01.flac  (from 0.80 s, 5.60 s long)
+
+IBM Ultrastar ES - 5400rpm - BB
+  Author:   Klerrp
+  Original: https://freesound.org/people/Klerrp/sounds/155879/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ultrastar_spin_down_01.flac  (from 18.20 s, 4.60 s long)
+    ultrastar_seek_test_01.flac  (from 9.70 s, 3.90 s long)

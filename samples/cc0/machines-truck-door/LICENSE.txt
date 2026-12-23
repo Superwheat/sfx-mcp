@@ -1,0 +1,158 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-truck-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: cu truck open close
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    pickup_door_opens_01.flac  (from 0.09 s, 1.11 s long)
+    pickup_door_shuts_01.flac  (from 1.95 s, 0.85 s long)
+
+mailtruckdoor
+  Author:   atelander
+  Original: https://freesound.org/people/atelander/sounds/460364/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    mail_truck_door_slides_shut_02.flac  (from 13.10 s, 2.35 s long)
+    mail_truck_door_slides_shut_03.flac  (from 16.70 s, 1.85 s long)
+    mail_truck_door_slides_shut_05.flac  (from 26.35 s, 2.05 s long)
+    mail_truck_door_slides_shut_07.flac  (from 35.25 s, 1.95 s long)
+    mail_truck_door_slides_shut_08.flac  (from 42.45 s, 2.65 s long)
+
+Truck Door Open and Close
+  Author:   Jofae
+  Original: https://freesound.org/people/Jofae/sounds/361823/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    truck_door_opens_01.flac  (from 0.21 s, 0.89 s long)
+    truck_door_shuts_01.flac  (from 1.80 s, 0.48 s long)
+
+Van door
+  Author:   LOVEBURD
+  Original: https://freesound.org/people/LOVEBURD/sounds/329624/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    van_driver_door_opens_01.flac  (from 2.58 s, 0.97 s long)
+    van_driver_door_opens_02.flac  (from 9.66 s, 0.84 s long)
+    van_driver_door_shuts_01.flac  (from 0.39 s, 0.70 s long)
+    van_driver_door_shuts_02.flac  (from 7.32 s, 0.65 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_01
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_01.flac  (from 0.00 s, 0.53 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_02
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_02.flac  (from 0.00 s, 0.46 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_03
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_03.flac  (from 0.00 s, 0.48 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_04
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_04.flac  (from 0.00 s, 0.57 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_05
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_05.flac  (from 0.00 s, 0.69 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Closing_Exterior_Mono_06
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_shuts_06.flac  (from 0.00 s, 0.55 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Opening_Exterior_Mono_01
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_opens_01.flac  (from 0.00 s, 0.49 s long)
+
+Vehicle Essentials: Vehicle_Truck_Door_Opening_Exterior_Mono_03
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cab_door_opens_02.flac  (from 0.00 s, 0.57 s long)
+
+Vehicle Essentials: Vehicle_Truck_Back_Door_Closing_Exterior_Mono_01
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_back_door_shuts_01.flac  (from 0.00 s, 0.68 s long)
+
+Vehicle Essentials: Vehicle_Truck_Back_Door_Closing_Exterior_Mono_02
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_back_door_shuts_02.flac  (from 0.00 s, 0.74 s long)
+
+Vehicle Essentials: Vehicle_Truck_Back_Door_Closing_Exterior_Mono_03
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_back_door_shuts_03.flac  (from 0.00 s, 0.80 s long)
+
+Vehicle Essentials: Vehicle_Truck_Trunk_Closing_Mono_02
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cargo_door_shuts_01.flac  (from 0.00 s, 1.30 s long)
+
+Vehicle Essentials: Vehicle_Truck_Trunk_Closing_Mono_03
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cargo_door_shuts_02.flac  (from 0.00 s, 1.35 s long)
+
+Vehicle Essentials: Vehicle_Truck_Trunk_Closing_Mono_05
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_cargo_door_shuts_03.flac  (from 0.00 s, 1.40 s long)

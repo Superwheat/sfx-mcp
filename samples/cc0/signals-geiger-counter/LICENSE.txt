@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-geiger-counter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Geiger Counter Hotspot (High)
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/555929/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hotspot_sweep_01.flac  (from 0.05 s, 13.40 s long)
+
+Geiger Tick Erratic
+  Author:   JustLaz
+  Original: https://freesound.org/people/JustLaz/sounds/616511/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ticking_erratic_01.flac  (from 13.90 s, 16.30 s long)
+
+civil defense geiger counter lionel electronic labs model 6b
+  Author:   parabolix
+  Original: https://freesound.org/people/parabolix/sounds/417424/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    civil_defence_counter_01.flac  (from 0.00 s, 28.35 s long)
+
+Geiger counter clicks (LOW)
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/555919/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    slow_ticks_01.flac  (from 0.20 s, 9.00 s long)

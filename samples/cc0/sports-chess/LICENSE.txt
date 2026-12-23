@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-chess. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Piece Placement
+  Author:   el_boss
+  Original: https://freesound.org/people/el_boss/sounds/546119/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    place_a1.flac  (from 0.00 s, 0.12 s long)
+
+Piece Slide
+  Author:   el_boss
+  Original: https://freesound.org/people/el_boss/sounds/546118/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    slide_a1.flac  (from 0.00 s, 0.34 s long)
+
+Chess foley
+  Author:   Amatsuuu
+  Original: https://freesound.org/people/Amatsuuu/sounds/629181/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    place_b1.flac  (from 0.74 s, 0.3 s long)
+    place_b2.flac  (from 2.31 s, 0.3 s long)
+    place_b3.flac  (from 4.79 s, 0.3 s long)
+    place_b4.flac  (from 10.95 s, 0.3 s long)
+    place_b5.flac  (from 13.87 s, 0.3 s long)
+    place_b6.flac  (from 19.53 s, 0.35 s long)
+    place_b7.flac  (from 20.54 s, 0.35 s long)
+    place_b8.flac  (from 22.58 s, 0.35 s long)
+    place_b9.flac  (from 24.60 s, 0.25 s long)
+
+Chess foley 1
+  Author:   Amatsuuu
+  Original: https://freesound.org/people/Amatsuuu/sounds/629182/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    place_c1.flac  (from 2.56 s, 0.3 s long)
+    place_c2.flac  (from 3.72 s, 0.25 s long)
+    place_c3.flac  (from 6.61 s, 0.35 s long)
+    place_c4.flac  (from 8.37 s, 0.25 s long)
+    place_c5.flac  (from 11.31 s, 0.22 s long)
+    place_c6.flac  (from 14.32 s, 0.25 s long)
+
+chess pieces
+  Author:   simone_ds
+  Original: https://freesound.org/people/simone_ds/sounds/366065/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    place_d1.flac  (from 1.13 s, 0.42 s long)
+    place_d2.flac  (from 2.56 s, 0.42 s long)
+    place_d3.flac  (from 8.11 s, 0.42 s long)
+    place_d4.flac  (from 12.19 s, 0.42 s long)
+    place_d5.flac  (from 14.46 s, 0.4 s long)
+    place_d6.flac  (from 18.70 s, 0.4 s long)
+
+ficha de ajedrez
+  Author:   lucho0880
+  Original: https://freesound.org/people/lucho0880/sounds/392750/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    place_e1.flac  (from 0.40 s, 0.4 s long)
+
+Chess Pieces hitting wooden board
+  Author:   XfiXy8
+  Original: https://freesound.org/people/XfiXy8/sounds/467282/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pieces_drop_f1.flac  (from 0.00 s, 0.8 s long)

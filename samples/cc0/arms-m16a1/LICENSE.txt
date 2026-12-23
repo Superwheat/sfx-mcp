@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-m16a1. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+ZM 017A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492312/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_01.flac  (from 1.04 s, 1.00 s long)
+
+ZM 137A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_02.flac  (from 1.01 s, 0.93 s long)
+
+ZM 117A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_03.flac  (from 0.98 s, 1.00 s long)
+
+ZM 097A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492278/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_04.flac  (from 1.02 s, 1.00 s long)
+
+ZM 177A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492281/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_05.flac  (from 1.31 s, 0.85 s long)
+
+ZM 077A S01.
+  Author:   _Linus_Sebastian
+  Original: https://freesound.org/people/_Linus_Sebastian/sounds/492267/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    m16a1_field_06.flac  (from 1.07 s, 1.00 s long)

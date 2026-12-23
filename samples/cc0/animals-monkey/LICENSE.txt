@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-monkey. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+chimpanzee
+  Author:   Radio_fragola_gorizia
+  Original: https://freesound.org/people/Radio_fragola_gorizia/sounds/400085/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chimp_scream_01.flac  (from 5.86 s, 1.50 s long)
+    chimp_hoots_01.flac  (from 4.30 s, 1.62 s long)
+
+chimpanzee2
+  Author:   Radio_fragola_gorizia
+  Original: https://freesound.org/people/Radio_fragola_gorizia/sounds/400084/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chimp_scream_02.flac  (from 7.18 s, 2.44 s long)
+    chimp_scream_03.flac  (from 2.50 s, 2.10 s long)
+
+R02-01-Excited Monkey
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/479822/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    monkey_squeals_01.flac  (from 8.40 s, 0.90 s long)
+    monkey_squeals_02.flac  (from 10.76 s, 2.22 s long)
+    monkey_squeals_03.flac  (from 13.05 s, 1.45 s long)
+    monkey_squeals_04.flac  (from 15.10 s, 1.38 s long)
+    monkey_squeals_05.flac  (from 16.55 s, 0.77 s long)
+
+Affen Bonobo 3
+  Author:   Bidone
+  Original: https://freesound.org/people/Bidone/sounds/65879/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bonobo_group_screaming_01.flac  (from 17.60 s, 4.80 s long)
+    bonobo_group_screaming_02.flac  (from 22.40 s, 4.80 s long)
+
+G12-22-Monkey Squeals
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/437954/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    monkey_distress_01.flac  (from 7.26 s, 1.60 s long)
+    monkey_distress_02.flac  (from 9.00 s, 2.10 s long)
+    monkey_distress_03.flac  (from 14.60 s, 2.20 s long)
+    monkey_distress_04.flac  (from 20.60 s, 1.90 s long)

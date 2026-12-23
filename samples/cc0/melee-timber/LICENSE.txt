@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-timber. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+SplittingWood
+  Author:   MHockett
+  Original: https://freesound.org/people/MHockett/sounds/249158/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    maul_splits_log_01.flac  (from 1.67 s, 1.2 s long)
+
+Impact: Wood 10 - Log Impact
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/521675/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    log_impact_01.flac  (from 0.06 s, 0.94 s long)
+    log_impact_02.flac  (from 3.20 s, 1 s long)
+    log_impact_03.flac  (from 6.09 s, 0.91 s long)
+
+axe chop into old upside down wood rowboat hollow nice blade pull out detail
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452553/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    axe_into_hollow_boat_01.flac  (from 0.15 s, 1 s long)
+    axe_into_hollow_boat_02.flac  (from 2.51 s, 0.99 s long)
+    axe_into_hollow_boat_03.flac  (from 5.17 s, 1.1 s long)
+    axe_blade_pulled_from_wood_01.flac  (from 6.55 s, 0.65 s long)
+    axe_blade_pulled_from_wood_02.flac  (from 7.55 s, 0.35 s long)
+    axe_blade_pulled_from_wood_03.flac  (from 8.20 s, 0.52 s long)
+
+Impact: Wood 8 - Axe Chucking
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/521671/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    axe_thrown_into_tree_01.flac  (from 2.00 s, 0.5 s long)
+    axe_thrown_into_tree_02.flac  (from 2.99 s, 0.51 s long)
+    axe_thrown_into_tree_03.flac  (from 5.99 s, 0.51 s long)
+    axe_thrown_into_tree_04.flac  (from 7.99 s, 0.51 s long)
+    axe_thrown_into_tree_05.flac  (from 8.99 s, 0.51 s long)
+    axe_thrown_into_tree_06.flac  (from 9.99 s, 0.51 s long)
+    axe_thrown_into_tree_07.flac  (from 12.00 s, 0.5 s long)
+
+Impact: Wood 11 - Axe Chucking
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/521676/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    axe_thrown_into_tree_08.flac  (from 1.01 s, 0.49 s long)
+    axe_thrown_into_tree_09.flac  (from 3.01 s, 0.49 s long)
+    axe_thrown_into_tree_10.flac  (from 10.01 s, 0.49 s long)
+    axe_thrown_into_tree_11.flac  (from 12.01 s, 0.49 s long)
+    axe_thrown_into_tree_12.flac  (from 16.01 s, 0.49 s long)
+    axe_thrown_into_tree_13.flac  (from 17.01 s, 0.49 s long)
+    axe_thrown_into_tree_14.flac  (from 19.01 s, 0.49 s long)

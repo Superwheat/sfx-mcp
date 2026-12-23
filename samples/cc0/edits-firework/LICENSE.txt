@@ -1,0 +1,31 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-firework. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Outdoor Clean Explosions (Fireworks on New Year's Eve 2021).
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/613672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    firework_crack_01.flac  (from 0.83 s, 2.37 s long)
+    firework_crack_02.flac  (from 3.34 s, 1.06 s long)
+
+Firework Boom.
+  Author:   Plonkapple
+  Original: https://freesound.org/people/Plonkapple/sounds/550454/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    firework_crack_03.flac  (from 1.50 s, 1.50 s long)
+
+Three Outdoor Clean Explosions (Fireworks on New Year's Eve 2021).
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/613673/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    firework_crack_04.flac  (from 12.52 s, 1.38 s long)
+    firework_crack_05.flac  (from 42.75 s, 1.25 s long)

@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-plastic-button. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Button Clicking 2 (Single).
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/494490/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_button_click_01.flac  (from 0.00 s, 0.07 s long)
+
+Button Clicking 6 (Single).
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/494494/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_button_click_02.flac  (from 0.00 s, 0.05 s long)

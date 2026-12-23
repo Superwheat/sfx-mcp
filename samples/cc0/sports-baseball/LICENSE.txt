@@ -1,0 +1,99 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-baseball. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bat Hit 4 FF100
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162867/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_a1.flac  (from 0.04 s, 0.4 s long)
+
+Glove Catch 2 FF013
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/164526/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    catch_a1.flac  (from 0.24 s, 0.45 s long)
+
+Glove Catch 4 FF011
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/164528/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    catch_b1.flac  (from 0.24 s, 0.3 s long)
+
+Bat Hit 6 FF098
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_b1.flac  (from 0.01 s, 0.5 s long)
+
+Bat Hit 11 FF093
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162877/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_c1.flac  (from 0.02 s, 0.3 s long)
+
+Glove Catch 5 FF010
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/164529/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    catch_c1.flac  (from 0.12 s, 0.35 s long)
+
+Bat Hit 1 FF103
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162863/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_d1.flac  (from 0.01 s, 0.55 s long)
+
+mitt
+  Author:   180007
+  Original: https://freesound.org/people/180007/sounds/445527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mitt_d1.flac  (from 3.08 s, 0.4 s long)
+    mitt_d2.flac  (from 4.25 s, 0.4 s long)
+    mitt_d3.flac  (from 5.37 s, 0.4 s long)
+    mitt_d4.flac  (from 6.56 s, 0.4 s long)
+
+Bat Hit 12 FF092
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162876/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_e1.flac  (from 0.01 s, 0.5 s long)
+
+Hitting a Finnish baseball
+  Author:   Urkki69
+  Original: https://freesound.org/people/Urkki69/sounds/628352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_f1.flac  (from 1.47 s, 0.25 s long)
+
+baseball in mit
+  Author:   Josherman4
+  Original: https://freesound.org/people/Josherman4/sounds/469189/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mitt_e1.flac  (from 1.18 s, 0.35 s long)
+    mitt_e2.flac  (from 2.91 s, 0.35 s long)
+    mitt_e3.flac  (from 4.80 s, 0.35 s long)
+    mitt_e4.flac  (from 7.17 s, 0.35 s long)

@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: metal-ladder. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+metal ladder rungs feet
+  Author:   alec_mackay
+  Original: https://freesound.org/people/alec_mackay/sounds/463658/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ladder_rung_foot_01.flac  (from 9.48 s, 0.62 s long)
+    ladder_rung_foot_03.flac  (from 11.93 s, 0.42 s long)
+    ladder_rung_foot_04.flac  (from 17.03 s, 0.67 s long)
+    ladder_rung_foot_05.flac  (from 19.37 s, 0.63 s long)
+    ladder_rung_foot_06.flac  (from 43.45 s, 0.55 s long)
+    ladder_rung_foot_07.flac  (from 48.10 s, 0.65 s long)
+    ladder_rung_foot_08.flac  (from 54.95 s, 0.40 s long)
+    ladder_rung_foot_09.flac  (from 47.13 s, 0.62 s long)
+
+metal ladder
+  Author:   alec_mackay
+  Original: https://freesound.org/people/alec_mackay/sounds/463649/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ladder_rung_climb_02.flac  (from 19.43 s, 0.57 s long)
+    ladder_rung_climb_03.flac  (from 22.76 s, 0.64 s long)
+    ladder_rung_climb_04.flac  (from 87.50 s, 0.35 s long)
+    ladder_rung_climb_05.flac  (from 89.52 s, 0.68 s long)
+
+metal ladder rungs soft
+  Author:   alec_mackay
+  Original: https://freesound.org/people/alec_mackay/sounds/463659/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ladder_rung_grip_01.flac  (from 28.01 s, 0.49 s long)
+    ladder_rung_grip_02.flac  (from 66.14 s, 0.61 s long)
+    ladder_rung_grip_03.flac  (from 86.99 s, 0.51 s long)
+    ladder_rung_grip_05.flac  (from 142.76 s, 0.64 s long)
+    ladder_rung_grip_06.flac  (from 145.74 s, 0.46 s long)
+    ladder_rung_grip_07.flac  (from 151.63 s, 0.67 s long)
+    ladder_rung_grip_08.flac  (from 154.84 s, 0.85 s long)
+    ladder_rung_grip_09.flac  (from 158.04 s, 0.66 s long)
+    ladder_rung_grip_11.flac  (from 173.06 s, 0.73 s long)

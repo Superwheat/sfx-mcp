@@ -1,0 +1,54 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-fire-alarm. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Fire Alarm
+  Author:   nigelcoop
+  Original: https://freesound.org/people/nigelcoop/sounds/210513/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hospital_fire_alarm_01.flac  (from 1.00 s, 8.55 s long)
+
+Veloce Alarm
+  Author:   see the page of the recording
+  Original: https://freesound.org/s/124734/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apartment_fire_alarm_01.flac  (from 0.00 s, 8.05 s long)
+
+FireAlarm
+  Author:   Engineer_815
+  Original: https://freesound.org/people/Engineer_815/sounds/516057/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    office_fire_alarm_01.flac  (from 4.20 s, 13.20 s long)
+
+School Bell - Fire Bell
+  Author:   Dave Welsh
+  Original: https://freesound.org/people/Dave%20Welsh/sounds/523317/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    solenoid_fire_bell_ring_03.flac  (from 10.62 s, 7.50 s long)
+    solenoid_fire_bell_ring_04.flac  (from 30.62 s, 7.50 s long)
+
+Bell better mic  off axis2
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/323238/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    under_dome_fire_bell_01.flac  (from 0.05 s, 8.00 s long)
+
+alarm bell
+  Author:   Mrtenant
+  Original: https://freesound.org/people/Mrtenant/sounds/418705/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ship_alarm_bell_01.flac  (from 1.00 s, 3.66 s long)

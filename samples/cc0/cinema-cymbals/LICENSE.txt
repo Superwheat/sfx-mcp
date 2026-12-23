@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-cymbals. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Clash Cymbals 2
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    crash_big_01.flac  (from 0.00 s, 2.66 s long, cymbal_crash2_fff1.wav)
+    crash_big_02.flac  (from 0.00 s, 2.66 s long, cymbal_crash2_fff2.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Clash Cymbals 1
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    crash_choked_01.flac  (from 0.00 s, 1.06 s long, cymbal_crash1_short1.wav)
+    crash_choked_02.flac  (from 0.00 s, 1.06 s long, cymbal_crash1_short2.wav)
+    crash_wide_01.flac  (from 0.00 s, 2.66 s long, cymbal_crash1_ff3.wav)
+    crash_wide_02.flac  (from 0.00 s, 2.36 s long, cymbal_crash1_ff2.wav)
+
+VSCO 2 Community Edition: VSCO 1 Percussion/varMetal/Cymbals/clash
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    crash_loose_01.flac  (from 0.07 s, 2.66 s long, crash_hit_fff_loose.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Suspended Cymbal 1
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    crash_mallet_01.flac  (from 0.00 s, 1.20 s long, susCymb1_hit_fff1.wav)
+    swell_peak_1226_01.flac  (from 0.00 s, 1.31 s long, susCymb1_cresc_1.5s.wav)
+    swell_peak_1531_01.flac  (from 0.00 s, 1.62 s long, susCymb1_cresc_2s.wav)
+    swell_peak_3732_01.flac  (from 0.00 s, 3.82 s long, susCymb1_cresc_4s.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Suspended Cymbal 2
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    crash_mallet_02.flac  (from 0.00 s, 1.20 s long, susCymb2_hit_fff1.wav)
+    swell_peak_2282_01.flac  (from 0.00 s, 2.37 s long, susCymb2_cresc_2.5s2.wav)
+    swell_peak_3493_01.flac  (from 0.00 s, 3.58 s long, susCymb2_cresc_4s.wav)
+
+VSCO 2 Community Edition: VSCO 1 Percussion/varMetal/Cymbals/susp
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    swell_loud_long_01.flac  (from 5.30 s, 4.18 s long, susp_hit_softmall_roll4_fff_long.wav)
+    swell_peak_4105_01.flac  (from 0.00 s, 4.19 s long, susp_hit_softmall_roll3_ff.wav)

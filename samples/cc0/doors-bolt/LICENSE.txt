@@ -1,0 +1,59 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-bolt. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Metallic Bolt Lock 1
+  Author:   LordForklift
+  Original: https://freesound.org/people/LordForklift/sounds/448396/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_bolt_slam_a_01.flac  (from 0.36 s, 0.89 s long)
+
+Metallic Bolt Lock 4
+  Author:   LordForklift
+  Original: https://freesound.org/people/LordForklift/sounds/448399/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_bolt_slam_a_02.flac  (from 0.34 s, 0.85 s long)
+
+Bolt Lock 3
+  Author:   LordForklift
+  Original: https://freesound.org/people/LordForklift/sounds/448410/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deadbolt_throw_a_01.flac  (from 0.29 s, 0.56 s long)
+
+Metallic Bolt Lock 2
+  Author:   LordForklift
+  Original: https://freesound.org/people/LordForklift/sounds/448395/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_bolt_slam_a_03.flac  (from 0.14 s, 0.91 s long)
+
+door wood bolt open close
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452203/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_door_bolt_slide_b_01.flac  (from 0.45 s, 0.45 s long)
+    wood_door_bolt_slide_b_02.flac  (from 1.60 s, 1.25 s long)
+
+Locking Metal Deadbolt on Wood Door
+  Author:   steeltowngaming
+  Original: https://freesound.org/people/steeltowngaming/sounds/537740/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deadbolt_wood_door_c_01.flac  (from 0.03 s, 0.33 s long)
+    deadbolt_wood_door_c_02.flac  (from 1.00 s, 0.3 s long)
+    deadbolt_wood_door_c_03.flac  (from 2.00 s, 0.4 s long)
+    deadbolt_wood_door_c_04.flac  (from 3.02 s, 0.32 s long)
+    deadbolt_wood_door_c_05.flac  (from 4.02 s, 0.52 s long)
+    deadbolt_wood_door_c_06.flac  (from 5.00 s, 0.44 s long)

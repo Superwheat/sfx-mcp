@@ -1,0 +1,81 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-plug. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Plug Inserting into Electrical Socket
+  Author:   _MC5_
+  Original: https://freesound.org/people/_MC5_/sounds/594301/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_in_01.flac  (from 0.02 s, 0.68 s long)
+
+Plug in to socket
+  Author:   greatsoundstube
+  Original: https://freesound.org/people/greatsoundstube/sounds/631541/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_in_02.flac  (from 0.94 s, 0.31 s long)
+
+The Designer's Choice: cu socket plug unplug
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    plug_in_03.flac  (from 0.28 s, 0.38 s long)
+    plug_out_03.flac  (from 3.02 s, 0.58 s long)
+
+Pulling Out the Plug from Electrical Socket
+  Author:   _MC5_
+  Original: https://freesound.org/people/_MC5_/sounds/594300/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_out_01.flac  (from 0.09 s, 0.46 s long)
+
+Unplug plug from socket
+  Author:   greatsoundstube
+  Original: https://freesound.org/people/greatsoundstube/sounds/631538/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_out_02.flac  (from 0.56 s, 0.39 s long)
+
+Stecker ziehen
+  Author:   ost-soundwerkstatt
+  Original: https://freesound.org/people/ost-soundwerkstatt/sounds/571143/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_out_04.flac  (from 6.20 s, 0.59 s long)
+
+plug getting connected to wall socket
+  Author:   preyk
+  Original: https://freesound.org/people/preyk/sounds/525017/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_in_04.flac  (from 0.02 s, 0.35 s long)
+
+Power Cord Unplug 1 2
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/477641/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_out_05.flac  (from 0.06 s, 0.45 s long)
+
+20180111 Plugging in the power
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/489592/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plug_in_05.flac  (from 17.22 s, 0.63 s long)
+    plug_in_06.flac  (from 26.15 s, 0.85 s long)
+    plug_in_07.flac  (from 8.54 s, 0.41 s long)
+    plug_in_08.flac  (from 13.32 s, 0.3 s long)

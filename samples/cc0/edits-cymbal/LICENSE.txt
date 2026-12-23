@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-cymbal. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cYmbal Swells Royer-023.
+  Author:   FiatLuxx
+  Original: https://freesound.org/people/FiatLuxx/sounds/501802/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cymbal_swell_01.flac  (from 0.00 s, 5.90 s long)
+
+cYmbal Swells Royer-022.
+  Author:   FiatLuxx
+  Original: https://freesound.org/people/FiatLuxx/sounds/501805/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cymbal_swell_02.flac  (from 0.90 s, 4.60 s long)
+    cymbal_swell_03.flac  (from 12.85 s, 4.65 s long)
+    cymbal_swell_04.flac  (from 19.00 s, 5.90 s long)
+
+sabian 16 crash 22.
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/621711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crash_cymbal_01.flac  (from 0.00 s, 3.30 s long)
+
+sabian 16 crash 12.
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/621690/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crash_cymbal_02.flac  (from 0.00 s, 2.00 s long)
+
+Cymbals (susp hit woodmall roll cresc.
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crash_cymbal_03.flac  (from 0.65 s, 4.86 s long)
+
+Percussion - D3 (susCymb1-cresc-Long v1.
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373500/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cymbal_roll_crescendo_01.flac  (from 2.60 s, 5.90 s long)
+
+cYmbal Swells Royer-014.
+  Author:   FiatLuxx
+  Original: https://freesound.org/people/FiatLuxx/sounds/501811/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cymbal_roll_swell_01.flac  (from 0.00 s, 5.60 s long)
+
+crash 20'' high.
+  Author:   laffik
+  Original: https://freesound.org/people/laffik/sounds/583968/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_crash_cymbal_01.flac  (from 0.00 s, 5.00 s long)
+
+⇢ GREAT Cymbal.
+  Author:   SingleCoil
+  Original: https://freesound.org/people/SingleCoil/sounds/459352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_crash_cymbal_01.flac  (from 0.00 s, 2.50 s long)

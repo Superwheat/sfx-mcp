@@ -1,0 +1,81 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-iron-gate. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Metal Gate (Open and Close)
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/476122/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_slam_a_01.flac  (from 2.17 s, 2.73 s long)
+    iron_gate_slam_a_02.flac  (from 22.16 s, 2.14 s long)
+    iron_gate_open_roll_a_01.flac  (from 5.08 s, 3.62 s long)
+    iron_gate_open_roll_a_02.flac  (from 14.22 s, 3.03 s long)
+    iron_gate_roll_and_slam_a_01.flac  (from 9.55 s, 3.85 s long)
+    iron_gate_latch_a_01.flac  (from 18.09 s, 0.86 s long)
+    iron_gate_latch_a_02.flac  (from 20.11 s, 1.04 s long)
+    iron_gate_latch_a_03.flac  (from 0.93 s, 0.87 s long)
+
+Iron gate courtyard abbey gardens open close latch mono
+  Author:   nickmaysoundmusic
+  Original: https://freesound.org/people/nickmaysoundmusic/sounds/460556/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_clang_b_01.flac  (from 5.36 s, 0.89 s long)
+    iron_gate_clang_b_02.flac  (from 23.56 s, 0.89 s long)
+    iron_gate_latch_b_01.flac  (from 1.10 s, 0.46 s long)
+    iron_gate_latch_b_02.flac  (from 2.23 s, 0.47 s long)
+    iron_gate_latch_b_03.flac  (from 4.00 s, 0.45 s long)
+    iron_gate_latch_b_04.flac  (from 12.90 s, 0.45 s long)
+    iron_gate_latch_b_05.flac  (from 13.89 s, 0.53 s long)
+    iron_gate_latch_b_06.flac  (from 16.57 s, 0.42 s long)
+    iron_gate_latch_b_07.flac  (from 17.19 s, 0.49 s long)
+    iron_gate_latch_b_08.flac  (from 20.82 s, 0.39 s long)
+
+Open and Close an iron gate
+  Author:   launemax
+  Original: https://freesound.org/people/launemax/sounds/274767/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_open_c_01.flac  (from 0.25 s, 1.3 s long)
+    iron_gate_open_c_02.flac  (from 6.25 s, 1.3 s long)
+    iron_gate_close_c_01.flac  (from 3.38 s, 1.62 s long)
+    iron_gate_close_c_02.flac  (from 9.31 s, 2.09 s long)
+    iron_gate_latch_c_01.flac  (from 1.05 s, 0.39 s long)
+    iron_gate_latch_c_02.flac  (from 7.04 s, 0.46 s long)
+    iron_gate_shut_c_01.flac  (from 10.04 s, 1.26 s long)
+
+Rusty church gate
+  Author:   Rimmer
+  Original: https://freesound.org/people/Rimmer/sounds/614403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rusty_gate_squeal_d_01.flac  (from 3.42 s, 1.2 s long)
+    rusty_gate_squeal_d_02.flac  (from 7.72 s, 1.34 s long)
+    rusty_gate_squeal_d_03.flac  (from 11.20 s, 0.95 s long)
+
+Epic Metal Gate
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/184935/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_clang_d_01.flac  (from 3.84 s, 1.16 s long)
+
+Foley Gate Metal Squeak Stereo
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/566398/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_gate_squeak_e_01.flac  (from 0.02 s, 1.46 s long)
+    metal_gate_squeak_e_02.flac  (from 2.48 s, 2.47 s long)
+    metal_gate_squeak_e_03.flac  (from 6.45 s, 2.85 s long)
+    metal_gate_squeak_e_04.flac  (from 10.55 s, 2.6 s long)
+    metal_gate_squeak_e_05.flac  (from 14.28 s, 2.17 s long)

@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-bed-cicada. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cicadas atmosphere 2 - Otford NSW 2.1.21
+  Author:   ChrisHancock
+  Original: https://freesound.org/people/ChrisHancock/sounds/557496/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cicadas_swelling_01.flac  (from 9.00 s, 11.2 s long)
+    cicadas_swelling_02.flac  (from 58.00 s, 11.2 s long)
+
+Cicadas Mediterranean
+  Author:   denkmal
+  Original: https://freesound.org/people/denkmal/sounds/539790/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mediterranean_cicadas_01.flac  (from 9.80 s, 11.2 s long)
+    mediterranean_cicadas_02.flac  (from 26.00 s, 11.2 s long)
+
+CICADAS - 7
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/543957/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    provence_cicadas_01.flac  (from 7.00 s, 11.2 s long)
+    provence_cicadas_02.flac  (from 20.50 s, 11.2 s long)

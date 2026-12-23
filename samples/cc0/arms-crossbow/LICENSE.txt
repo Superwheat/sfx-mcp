@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-crossbow. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Crossbow_Place_Bolt
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    bolt_into_groove_01.flac  (from 0.23 s, 0.45 s long)
+    bolt_into_groove_02.flac  (from 1.23 s, 0.49 s long)
+    bolt_into_groove_03.flac  (from 2.03 s, 0.59 s long)
+    bolt_into_groove_04.flac  (from 3.27 s, 0.35 s long)
+    bolt_into_groove_05.flac  (from 4.10 s, 0.73 s long)
+    bolt_into_groove_06.flac  (from 4.84 s, 0.52 s long)
+    bolt_into_groove_07.flac  (from 5.76 s, 0.44 s long)
+    bolt_into_groove_08.flac  (from 6.33 s, 0.52 s long)
+    bolt_into_groove_09.flac  (from 7.00 s, 0.48 s long)
+    bolt_into_groove_10.flac  (from 7.53 s, 0.50 s long)
+    bolt_into_groove_11.flac  (from 8.27 s, 0.43 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Crossbow_Lever_Trigger
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    crossbow_lever_01.flac  (from 0.05 s, 0.27 s long)
+    crossbow_lever_02.flac  (from 0.62 s, 0.24 s long)
+    crossbow_lever_03.flac  (from 1.17 s, 0.19 s long)
+    crossbow_lever_04.flac  (from 1.68 s, 0.30 s long)
+    crossbow_lever_05.flac  (from 2.22 s, 0.26 s long)
+    crossbow_lever_06.flac  (from 2.75 s, 0.18 s long)
+    crossbow_lever_07.flac  (from 3.30 s, 0.20 s long)
+    crossbow_lever_08.flac  (from 3.80 s, 0.25 s long)
+    crossbow_lever_09.flac  (from 4.20 s, 0.28 s long)
+    crossbow_lever_10.flac  (from 4.74 s, 0.26 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Crossbow_Shoot
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    crossbow_shot_01.flac  (from 0.33 s, 0.19 s long)
+    crossbow_shot_02.flac  (from 0.85 s, 0.17 s long)
+    crossbow_shot_03.flac  (from 1.42 s, 0.17 s long)
+    crossbow_shot_04.flac  (from 1.94 s, 0.19 s long)
+    crossbow_shot_05.flac  (from 2.50 s, 0.14 s long)
+    crossbow_shot_06.flac  (from 2.98 s, 0.17 s long)
+
+mini crossbow foley.
+  Author:   nettimato
+  Original: https://freesound.org/people/nettimato/sounds/350345/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mini_crossbow_clack_01.flac  (from 0.46 s, 0.32 s long)
+    mini_crossbow_clack_02.flac  (from 7.24 s, 0.32 s long)
+    mini_crossbow_clack_03.flac  (from 11.66 s, 0.29 s long)
+    mini_crossbow_handled_01.flac  (from 1.20 s, 0.78 s long)
+    mini_crossbow_handled_02.flac  (from 2.14 s, 0.71 s long)
+    mini_crossbow_string_drawn_01.flac  (from 3.49 s, 0.81 s long)
+    mini_crossbow_string_drawn_02.flac  (from 8.80 s, 0.60 s long)
+    mini_crossbow_string_drawn_03.flac  (from 9.93 s, 0.69 s long)
+    mini_crossbow_string_drawn_04.flac  (from 4.95 s, 0.65 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Crossbow_Set_Nut_Against_Sear
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    string_onto_nut_01.flac  (from 0.19 s, 0.10 s long)
+    string_onto_nut_02.flac  (from 0.41 s, 0.12 s long)
+    string_onto_nut_03.flac  (from 0.66 s, 0.12 s long)
+    string_onto_nut_04.flac  (from 0.92 s, 0.15 s long)
+    string_onto_nut_05.flac  (from 1.15 s, 0.18 s long)
+    string_onto_nut_06.flac  (from 1.57 s, 0.18 s long)
+    string_onto_nut_07.flac  (from 1.89 s, 0.29 s long)
+    string_onto_nut_08.flac  (from 3.12 s, 0.18 s long)
+    string_onto_nut_09.flac  (from 4.02 s, 0.18 s long)

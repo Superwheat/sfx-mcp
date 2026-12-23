@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-hacksaw. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Metallsäge
+  Author:   ost-soundwerkstatt
+  Original: https://freesound.org/people/ost-soundwerkstatt/sounds/571145/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hacksaw_01.flac  (from 0.05 s, 7.50 s long)
+
+sawing a metal spindle
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/429987/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    junior_hacksaw_01.flac  (from 114.00 s, 20.00 s long)

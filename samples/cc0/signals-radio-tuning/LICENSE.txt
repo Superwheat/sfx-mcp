@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-radio-tuning. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Radio tuner
+  Author:   Mart1001
+  Original: https://freesound.org/people/Mart1001/sounds/61386/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shortwave_whistle_sweep_01.flac  (from 2.55 s, 2.75 s long)
+    shortwave_whistle_sweep_02.flac  (from 9.10 s, 3.50 s long)
+    shortwave_whistle_sweep_03.flac  (from 20.00 s, 2.40 s long)
+    shortwave_whistle_sweep_04.flac  (from 28.10 s, 2.80 s long)
+    shortwave_whistle_sweep_05.flac  (from 32.80 s, 2.40 s long)
+    shortwave_whistle_sweep_06.flac  (from 40.40 s, 3.40 s long)
+    shortwave_whistle_sweep_07.flac  (from 45.00 s, 3.20 s long)
+
+fm 1
+  Author:   arseniiv
+  Original: https://freesound.org/people/arseniiv/sounds/321512/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fm_wheel_01.flac  (from 22.60 s, 2.20 s long)
+    fm_wheel_02.flac  (from 11.60 s, 2.60 s long)
+    fm_wheel_03.flac  (from 32.50 s, 1.80 s long)
+
+Radio Noise
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50750/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_radio_band_01.flac  (from 52.60 s, 3.00 s long)
+    old_radio_band_02.flac  (from 34.00 s, 2.60 s long)
+
+cell beeps
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito%20perceptu/sounds/67360/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_radio_flip_01.flac  (from 0.00 s, 2.17 s long)

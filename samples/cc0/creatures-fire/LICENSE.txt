@@ -1,0 +1,120 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-fire. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Flames 3
+  Author:   shastrocks
+  Original: https://freesound.org/people/shastrocks/sounds/182121/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flame_burst_01.flac  (from 0.30 s, 0.48 s long)
+    flame_burst_02.flac  (from 0.79 s, 0.36 s long)
+    flame_burst_03.flac  (from 1.16 s, 0.39 s long)
+    flame_jet.flac  (from 1.54 s, 4.66 s long)
+
+spray fire bursts 1
+  Author:   Nic3_one
+  Original: https://freesound.org/people/Nic3_one/sounds/166553/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spray_fire_burst_01.flac  (from 0.81 s, 0.46 s long)
+    spray_fire_burst_02.flac  (from 1.28 s, 0.52 s long)
+    spray_fire_burst_03.flac  (from 1.84 s, 1.36 s long)
+    spray_fire_burst_04.flac  (from 3.79 s, 0.97 s long)
+    spray_fire_burst_05.flac  (from 4.78 s, 1.17 s long)
+    spray_fire_burst_06.flac  (from 5.96 s, 0.67 s long)
+    spray_fire_burst_07.flac  (from 6.64 s, 1.41 s long)
+    spray_fire_burst_08.flac  (from 8.07 s, 1.12 s long)
+    spray_fire_burst_09.flac  (from 9.21 s, 1.03 s long)
+    spray_fire_burst_10.flac  (from 10.24 s, 0.33 s long)
+    spray_fire_burst_11.flac  (from 10.95 s, 0.59 s long)
+    spray_fire_burst_12.flac  (from 17.00 s, 0.52 s long)
+    spray_fire_burst_13.flac  (from 17.55 s, 1.07 s long)
+    spray_fire_burst_14.flac  (from 18.68 s, 1.12 s long)
+    spray_fire_burst_15.flac  (from 22.02 s, 0.74 s long)
+    spray_fire_burst_16.flac  (from 23.21 s, 0.87 s long)
+    spray_fire_burst_17.flac  (from 24.10 s, 0.80 s long)
+    spray_fire_burst_18.flac  (from 25.19 s, 1.56 s long)
+    spray_fire_burst_19.flac  (from 26.77 s, 0.89 s long)
+    spray_fire_burst_20.flac  (from 27.67 s, 0.69 s long)
+    spray_fire_burst_21.flac  (from 28.69 s, 0.63 s long)
+    spray_fire_burst_22.flac  (from 30.19 s, 0.67 s long)
+    spray_fire_burst_23.flac  (from 30.87 s, 0.73 s long)
+    spray_fire_burst_24.flac  (from 31.62 s, 0.66 s long)
+    spray_flame_long.flac  (from 15.29 s, 1.71 s long)
+
+Gas Stove 01
+  Author:   aglinder
+  Original: https://freesound.org/people/aglinder/sounds/265581/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gas_stove_clicks_and_catches.flac  (from 0.60 s, 1.79 s long)
+
+Combust
+  Author:   GrimGrum
+  Original: https://freesound.org/people/GrimGrum/sounds/412558/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cardboard_catches_fire.flac  (from 0.32 s, 1.58 s long)
+
+FLAME THROWER
+  Author:   Guialgarve
+  Original: https://freesound.org/people/Guialgarve/sounds/572395/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flamethrower_burst.flac  (from 1.02 s, 2.00 s long)
+
+deo spray fire burst burn lighter gas flame
+  Author:   EricsSoundschmiede
+  Original: https://freesound.org/people/EricsSoundschmiede/sounds/514064/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deo_flame_01.flac  (from 11.29 s, 0.76 s long)
+    deo_flame_02.flac  (from 13.64 s, 1.21 s long)
+    deo_flame_03.flac  (from 17.16 s, 1.46 s long)
+    deo_flame_breath.flac  (from 20.40 s, 2.05 s long)
+
+torch rapid movements
+  Author:   Nic3_one
+  Original: https://freesound.org/people/Nic3_one/sounds/166554/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fire_swung_01.flac  (from 5.62 s, 0.73 s long)
+    fire_swung_02.flac  (from 6.66 s, 1.09 s long)
+    fire_swung_03.flac  (from 8.15 s, 0.47 s long)
+    fire_swung_04.flac  (from 9.70 s, 0.68 s long)
+    fire_swung_05.flac  (from 10.42 s, 0.68 s long)
+    fire_swung_06.flac  (from 11.30 s, 0.80 s long)
+    fire_swung_07.flac  (from 12.50 s, 0.56 s long)
+    fire_swung_08.flac  (from 13.08 s, 0.72 s long)
+    fire_swung_09.flac  (from 13.88 s, 0.92 s long)
+    fire_swung_10.flac  (from 14.86 s, 1.09 s long)
+    fire_swung_11.flac  (from 16.36 s, 1.39 s long)
+    fire_swung_12.flac  (from 17.86 s, 0.99 s long)
+    fire_swung_13.flac  (from 21.67 s, 0.78 s long)
+    fire_swung_14.flac  (from 22.50 s, 0.85 s long)
+    fire_swung_15.flac  (from 24.25 s, 1.10 s long)
+    fire_swung_16.flac  (from 25.54 s, 1.06 s long)
+    fire_swung_17.flac  (from 27.38 s, 1.02 s long)
+    fire_swung_18.flac  (from 29.08 s, 0.92 s long)
+    fire_swung_19.flac  (from 30.55 s, 1.15 s long)
+    fire_swung_20.flac  (from 32.05 s, 1.05 s long)
+    fire_swung_21.flac  (from 33.50 s, 0.78 s long)
+    fire_swung_22.flac  (from 35.00 s, 1.05 s long)
+
+12 Gunpowder
+  Author:   16FThumaF
+  Original: https://freesound.org/people/16FThumaF/sounds/499030/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gunpowder_flash.flac  (from 4.07 s, 0.57 s long)

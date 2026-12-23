@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-hoist. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+electric hoist
+  Author:   Micronin
+  Original: https://freesound.org/people/Micronin/sounds/184888/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_hoist_lifting_01.flac  (from 39.75 s, 14.4 s long)
+    electric_hoist_stop_01.flac  (from 54.30 s, 2.6 s long)
+    electric_hoist_short_run_01.flac  (from 11.20 s, 3.2 s long)
+
+Pulley 2
+  Author:   nome_diva
+  Original: https://freesound.org/people/nome_diva/sounds/585402/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chain_pulley_running_01.flac  (from 36.10 s, 14.2 s long)
+    chain_pulley_fast_01.flac  (from 15.00 s, 4.9 s long)
+    chain_pulley_pull_01.flac  (from 98.45 s, 2.2 s long)
+    chain_pulley_pull_02.flac  (from 100.70 s, 2.6 s long)
+    chain_pulley_pull_03.flac  (from 103.90 s, 2.2 s long)
+
+Large rope pulley operated
+  Author:   mikewest
+  Original: https://freesound.org/people/mikewest/sounds/394222/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_pulley_running_01.flac  (from 12.15 s, 5.6 s long)
+    rope_pulley_pull_01.flac  (from 7.55 s, 2.2 s long)
+
+RatchetStrap Tightening
+  Author:   MHockett
+  Original: https://freesound.org/people/MHockett/sounds/249159/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ratchet_strap_tightening_01.flac  (from 1.10 s, 4.2 s long)
+    ratchet_strap_tightening_02.flac  (from 5.05 s, 2.6 s long)
+
+Hand Crane On Off 1
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340709/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_crane_clunks_01.flac  (from 0.05 s, 2.3 s long)
+
+big pit winder
+  Author:   odilonmarcenaro
+  Original: https://freesound.org/people/odilonmarcenaro/sounds/101510/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mine_winding_engine_running_01.flac  (from 72.00 s, 11.5 s long)

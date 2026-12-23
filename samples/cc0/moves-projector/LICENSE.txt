@@ -1,0 +1,25 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: moves-projector. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+0532-cu-projector-film-8mm-super-8-reverse-switch-on-run-off
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  archive.org (the page above) (file dc/0532-cu-projector-film-8mm-super-8-reverse-switch-on-run-off.flac)
+  Files:
+    super8_on_01.flac  (from 0.07 s, 2.71 s long)
+    super8_run_up_01.flac  (from 1.58 s, 2.44 s long)
+
+0534-cu-projector-film-8mm-super-8-switch-toggle-forward-reverse
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  archive.org (the page above) (file dc/0534-cu-projector-film-8mm-super-8-switch-toggle-forward-reverse.flac)
+  Files:
+    super8_toggle_01.flac  (from 0.00 s, 2.59 s long)
+    super8_toggle_02.flac  (from 6.52 s, 2.57 s long)
+    super8_toggle_04.flac  (from 5.01 s, 0.37 s long)
+    super8_toggle_05.flac  (from 1.58 s, 0.37 s long)

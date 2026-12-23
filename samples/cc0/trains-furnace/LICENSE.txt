@@ -1,0 +1,72 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-furnace. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+boiler room, furnace, coal fire, open and close metal door, lock, latch, crack, squeak - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460774/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    furnace_door_close_01.flac  (from 23.98 s, 1.42 s long)
+    furnace_door_close_02.flac  (from 32.48 s, 1.12 s long)
+    furnace_door_close_03.flac  (from 43.05 s, 1.15 s long)
+    furnace_door_close_04.flac  (from 57.00 s, 1.20 s long)
+    furnace_door_close_05.flac  (from 63.95 s, 1.25 s long)
+    furnace_door_close_06.flac  (from 16.42 s, 1.18 s long)
+    furnace_door_open_01.flac  (from 45.24 s, 2.36 s long)
+    furnace_door_open_02.flac  (from 60.02 s, 2.58 s long)
+    furnace_door_open_03.flac  (from 35.03 s, 2.57 s long)
+    furnace_door_open_04.flac  (from 25.88 s, 2.72 s long)
+
+boiler room, furnace ambience, coal crackling through open door - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460775/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coal_fire_bed_01.flac  (from 2.00 s, 22.00 s long)
+
+Stove door1
+  Author:   babuhr
+  Original: https://freesound.org/people/babuhr/sounds/513337/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stove_door_open_01.flac  (from 1.46 s, 1.24 s long)
+    stove_door_shut_01.flac  (from 4.12 s, 1.08 s long)
+    stove_door_shut_02.flac  (from 7.92 s, 1.28 s long)
+    stove_door_open_02.flac  (from 10.12 s, 1.18 s long)
+    stove_door_creak_01.flac  (from 14.80 s, 0.90 s long)
+    stove_door_shut_03.flac  (from 16.10 s, 1.30 s long)
+    stove_door_shut_04.flac  (from 19.25 s, 1.55 s long)
+
+opening-stove-door-fire-just-catching
+  Author:   1888software
+  Original: https://freesound.org/people/1888software/sounds/554578/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stove_door_open_fire_01.flac  (from 5.45 s, 1.55 s long)
+    stove_fire_crackling_01.flac  (from 9.00 s, 16.00 s long)
+
+Foundry Furnace
+  Author:   Walter_Odington
+  Original: https://freesound.org/people/Walter_Odington/sounds/31566/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    foundry_furnace_01.flac  (from 6.50 s, 18.10 s long)
+
+Commercial Oven Door Mechanism and Open Close
+  Author:   lolamadeus
+  Original: https://freesound.org/people/lolamadeus/sounds/217176/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    oven_door_shut_01.flac  (from 1.55 s, 1.65 s long)
+    oven_door_shut_02.flac  (from 6.28 s, 1.62 s long)
+    oven_door_shut_03.flac  (from 10.46 s, 1.54 s long)
+    oven_door_latch_01.flac  (from 4.85 s, 0.65 s long)

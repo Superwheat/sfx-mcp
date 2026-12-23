@@ -1,0 +1,34 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-sea-lion. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sea lions screaming in the port of Iquique (Chile)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/146075/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    port_bark_01.flac  (from 5.45 s, 0.57 s long)
+    port_bark_02.flac  (from 7.10 s, 0.70 s long)
+    port_bark_03.flac  (from 16.95 s, 0.95 s long)
+    port_bark_04.flac  (from 12.42 s, 0.83 s long)
+    port_bark_05.flac  (from 4.80 s, 0.55 s long)
+    port_bellow_01.flac  (from 20.10 s, 1.50 s long)
+    port_bellow_02.flac  (from 15.05 s, 1.35 s long)
+
+Sea Lion screaming in Caleta Portales (Chile)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/499564/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    market_bark_01.flac  (from 0.05 s, 1.45 s long)
+    market_bark_02.flac  (from 1.95 s, 0.90 s long)
+    market_bark_03.flac  (from 3.50 s, 1.05 s long)
+    market_bark_04.flac  (from 4.75 s, 1.00 s long)
+    market_bark_05.flac  (from 7.35 s, 1.05 s long)
+    market_scream_01.flac  (from 14.15 s, 0.70 s long)
+    market_scream_02.flac  (from 16.55 s, 0.70 s long)
+    market_scream_03.flac  (from 41.80 s, 0.65 s long)

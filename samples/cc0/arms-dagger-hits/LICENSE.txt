@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-dagger-hits. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Medieval sound effects - Weapon impacts: medieval_sfx_weapon_on_weapon_1_of_2_Dagger_Axe_Blade_on_Blade
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    dagger_on_axe_01.flac  (from 0.58 s, 0.44 s long)
+    dagger_on_axe_02.flac  (from 1.02 s, 0.36 s long)
+    dagger_on_axe_03.flac  (from 2.34 s, 0.33 s long)
+    dagger_on_axe_04.flac  (from 2.67 s, 0.32 s long)
+    dagger_on_axe_05.flac  (from 3.97 s, 0.35 s long)
+    dagger_on_axe_06.flac  (from 4.33 s, 0.37 s long)
+
+Medieval sound effects - Weapon impacts: medieval_sfx_weapon_on_weapon_1_of_2_Dagger_Katana_Blade_on_Blade
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    dagger_on_katana_01.flac  (from 0.13 s, 0.43 s long)
+    dagger_on_katana_02.flac  (from 1.72 s, 0.30 s long)
+    dagger_on_katana_03.flac  (from 2.08 s, 0.31 s long)
+    dagger_on_katana_04.flac  (from 2.39 s, 0.32 s long)
+    dagger_on_katana_05.flac  (from 3.76 s, 0.34 s long)
+    dagger_on_katana_06.flac  (from 4.10 s, 0.75 s long)
+
+Medieval sound effects - Weapon impacts: medieval_sfx_weapon_on_weapon_1_of_2_Dagger_Spear_Blade_on_Blade
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    dagger_on_spear_01.flac  (from 0.07 s, 0.39 s long)
+    dagger_on_spear_02.flac  (from 0.47 s, 0.64 s long)
+    dagger_on_spear_03.flac  (from 1.11 s, 0.71 s long)
+
+Medieval sound effects - Weapon impacts: medieval_sfx_weapon_on_weapon_1_of_2_Dagger_Norse_Sword_Blade_on_Blade
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    dagger_on_sword_01.flac  (from 0.10 s, 0.39 s long)
+    dagger_on_sword_02.flac  (from 0.50 s, 0.70 s long)
+    dagger_on_sword_03.flac  (from 3.52 s, 0.50 s long)
+    dagger_on_sword_04.flac  (from 4.04 s, 0.37 s long)
+    dagger_on_sword_05.flac  (from 4.42 s, 0.44 s long)
+    dagger_on_sword_06.flac  (from 4.86 s, 0.51 s long)
+
+Medieval sound effects - Weapon impacts: medieval_sfx_weapon_on_weapon_2_of_2_Seax_Dagger_Blade_on_Blade
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    seax_on_dagger_01.flac  (from 0.31 s, 0.47 s long)
+    seax_on_dagger_02.flac  (from 0.90 s, 0.42 s long)
+    seax_on_dagger_03.flac  (from 2.24 s, 0.45 s long)
+    seax_on_dagger_04.flac  (from 2.79 s, 0.47 s long)
+    seax_on_dagger_05.flac  (from 9.85 s, 0.45 s long)

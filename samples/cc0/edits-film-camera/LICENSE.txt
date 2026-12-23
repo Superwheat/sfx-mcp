@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-film-camera. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+8mm Film Camera.
+  Author:   JamesMontour
+  Original: https://freesound.org/people/JamesMontour/sounds/151641/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bell_howell_8mm_rolling_01.flac  (from 4.60 s, 26.30 s long)
+
+Super 8mm Film Camera Rolling and Stop.
+  Author:   bmacphail
+  Original: https://freesound.org/people/bmacphail/sounds/569532/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    canon_super8_rolling_01.flac  (from 0.15 s, 5.75 s long)
+    canon_super8_stop_click_01.flac  (from 5.97 s, 0.40 s long)

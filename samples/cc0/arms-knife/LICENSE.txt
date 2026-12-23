@@ -1,0 +1,122 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-knife. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Knife.
+  Author:   jstan904
+  Original: https://freesound.org/people/jstan904/sounds/444028/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    butterfly_knife_open_01.flac  (from 0.57 s, 0.45 s long)
+    butterfly_knife_open_02.flac  (from 1.58 s, 0.56 s long)
+    butterfly_knife_open_03.flac  (from 2.67 s, 0.46 s long)
+    butterfly_knife_open_04.flac  (from 3.55 s, 0.57 s long)
+
+SW604 Knife Flick.
+  Author:   Rolly-SFX
+  Original: https://freesound.org/people/Rolly-SFX/sounds/528710/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    folding_knife_flick_01.flac  (from 0.07 s, 0.37 s long)
+
+lock blade knife open 01.
+  Author:   zavok
+  Original: https://freesound.org/people/zavok/sounds/189204/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lock_blade_open_01.flac  (from 0.02 s, 0.23 s long)
+
+The Designer's Choice: cu pocket knife flip open
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    pocket_knife_flip_01.flac  (from 0.06 s, 0.36 s long)
+
+Pocket Knife Opening.
+  Author:   mmasonghi
+  Original: https://freesound.org/people/mmasonghi/sounds/321811/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pocket_knife_open_01.flac  (from 0.09 s, 0.16 s long)
+    pocket_knife_open_02.flac  (from 0.45 s, 0.18 s long)
+    pocket_knife_open_03.flac  (from 0.74 s, 0.18 s long)
+
+Smol Mechanisms: Spring Loaded Blade 1
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    spring_blade_01.flac  (from 0.00 s, 0.42 s long)
+
+Smol Mechanisms: Spring Loaded Blade 2
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    spring_blade_02.flac  (from 0.00 s, 0.42 s long)
+
+Smol Mechanisms: Spring Loaded Blade 3
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    spring_blade_03.flac  (from 0.00 s, 0.42 s long)
+
+Smol Mechanisms: Spring Loaded Blade 4
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    spring_blade_04.flac  (from 0.00 s, 0.42 s long)
+
+Smol Mechanisms: Spring Loaded Blade 5
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    spring_blade_05.flac  (from 0.00 s, 0.42 s long)
+
+switchblade 1.
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/616427/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    switchblade_front_01.flac  (from 0.00 s, 0.12 s long)
+
+switchblade 5.
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/616430/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    switchblade_front_02.flac  (from 0.00 s, 0.12 s long)
+
+opening and closing switchblade.
+  Author:   170129
+  Original: https://freesound.org/people/170129/sounds/408259/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    switchblade_side_01.flac  (from 2.08 s, 0.47 s long)
+    switchblade_side_02.flac  (from 9.08 s, 0.47 s long)
+    switchblade_side_03.flac  (from 14.68 s, 0.47 s long)
+    switchblade_side_04.flac  (from 20.23 s, 0.47 s long)
+    switchblade_side_05.flac  (from 26.63 s, 0.47 s long)
+    switchblade_side_06.flac  (from 33.98 s, 0.47 s long)
+    switchblade_side_07.flac  (from 40.03 s, 0.47 s long)
+    switchblade_side_08.flac  (from 44.68 s, 0.47 s long)
+    switchblade_side_09.flac  (from 49.53 s, 0.47 s long)

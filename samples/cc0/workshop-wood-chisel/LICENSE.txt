@@ -1,0 +1,62 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-wood-chisel. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+paisaje-sonoro-uem-cincel de madera
+  Author:   nicco33
+  Original: https://freesound.org/people/nicco33/sounds/486012/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mallet_chisel_wood_01.flac  (from 4.74 s, 0.9 s long)
+    mallet_chisel_wood_02.flac  (from 10.20 s, 0.9 s long)
+    mallet_chisel_wood_03.flac  (from 13.33 s, 0.9 s long)
+    mallet_chisel_wood_04.flac  (from 16.45 s, 0.9 s long)
+    mallet_chisel_wood_05.flac  (from 18.52 s, 0.71 s long)
+    mallet_chisel_wood_06.flac  (from 25.69 s, 0.9 s long)
+    mallet_chisel_wood_07.flac  (from 31.07 s, 0.9 s long)
+    mallet_chisel_wood_08.flac  (from 32.85 s, 0.9 s long)
+    mallet_chisel_wood_09.flac  (from 37.08 s, 0.9 s long)
+    mallet_chisel_wood_10.flac  (from 41.96 s, 0.9 s long)
+    mallet_chisel_wood_11.flac  (from 48.64 s, 0.9 s long)
+    mallet_chisel_wood_12.flac  (from 51.52 s, 0.9 s long)
+    mallet_chisel_wood_13.flac  (from 57.06 s, 0.9 s long)
+    mallet_chisel_wood_14.flac  (from 60.36 s, 0.9 s long)
+
+chisels-on-wood
+  Author:   Simsym23
+  Original: https://freesound.org/people/Simsym23/sounds/256953/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gouge_push_wood_01.flac  (from 1.56 s, 0.75 s long)
+    gouge_push_wood_02.flac  (from 2.93 s, 0.17 s long)
+    gouge_push_wood_03.flac  (from 3.85 s, 0.6 s long)
+    gouge_push_wood_04.flac  (from 5.22 s, 0.68 s long)
+    gouge_push_wood_05.flac  (from 6.83 s, 0.65 s long)
+
+1 Tallando madera
+  Author:   checholio
+  Original: https://freesound.org/people/checholio/sounds/443534/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_carve_wood_01.flac  (from 0.00 s, 0.18 s long)
+
+3 Tallando madera
+  Author:   checholio
+  Original: https://freesound.org/people/checholio/sounds/443536/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_carve_wood_02.flac  (from 0.00 s, 0.23 s long)
+
+Door ChiselingIn
+  Author:   zatar
+  Original: https://freesound.org/people/zatar/sounds/541910/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chisel_door_wood_run_01.flac  (from 0.25 s, 4.97 s long)

@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-clapping. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Slow Clapping
+  Author:   UdoS
+  Original: https://freesound.org/people/UdoS/sounds/511483/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lone_man_very_slow_01.flac  (from 3.38 s, 5.57 s long)
+    lone_man_very_slow_02.flac  (from 9.07 s, 5.13 s long)
+    lone_man_very_slow_03.flac  (from 5.87 s, 5.73 s long)
+
+golfclap
+  Author:   mattheos
+  Original: https://freesound.org/people/mattheos/sounds/116769/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    three_unimpressed_01.flac  (from 4.35 s, 4.70 s long)
+    three_unimpressed_03.flac  (from 12.98 s, 5.22 s long)
+
+Clapping, Medium Audience, slow to fast
+  Author:   issalcake
+  Original: https://freesound.org/people/issalcake/sounds/115920/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    audience_slow_build_01.flac  (from 1.13 s, 5.92 s long)
+    audience_slow_build_02.flac  (from 3.76 s, 5.94 s long)
+
+cu claps slaps multiple (file 1038)
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete (lossless FLAC)
+  Files:
+    one_man_slow_01.flac  (from 0.02 s, 6.18 s long)
+    one_man_slow_03.flac  (from 13.31 s, 5.89 s long)
+    one_man_slow_04.flac  (from 32.23 s, 5.77 s long)
+    one_man_slow_05.flac  (from 47.90 s, 6.05 s long)

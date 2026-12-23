@@ -1,0 +1,69 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-planks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Wood Break Planks Single 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_a_01.flac  (from 0.02 s, 0.78 s long)
+
+Wood Break Planks Single 3
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569460/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_b_01.flac  (from 0.04 s, 0.92 s long)
+
+Wood Break Planks Single 5
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569462/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_c_01.flac  (from 0.01 s, 0.46 s long)
+
+Wood Break Planks Multiple 3
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569688/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    planks_break_a_01.flac  (from 0.26 s, 1.35 s long)
+
+Wood Break Planks Multiple 7
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569692/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    planks_break_b_01.flac  (from 0.44 s, 1.70 s long)
+
+Foley Elements Wood Breaking-Ply StereoSP 192000
+  Author:   Sonicquinn
+  Original: https://freesound.org/people/Sonicquinn/sounds/518791/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plywood_snap_01.flac  (from 2.27 s, 0.36 s long)
+    plywood_snap_02.flac  (from 14.98 s, 0.36 s long)
+    plywood_snap_03.flac  (from 20.67 s, 0.36 s long)
+    plywood_snap_04.flac  (from 39.26 s, 0.36 s long)
+    plywood_snap_05.flac  (from 45.24 s, 0.36 s long)
+
+Wood panel board cracking snapping long
+  Author:   LampEight
+  Original: https://freesound.org/people/LampEight/sounds/400645/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    panel_crack_01.flac  (from 2.38 s, 0.58 s long)
+    panel_crack_02.flac  (from 15.21 s, 0.66 s long)
+    panel_crack_03.flac  (from 18.04 s, 0.36 s long)
+    panel_crack_04.flac  (from 6.82 s, 0.56 s long)
+    panel_crack_05.flac  (from 58.17 s, 0.56 s long)

@@ -1,0 +1,172 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: transitions-paper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+PaperSlide
+  Author:   eyesonlegs
+  Original: https://freesound.org/people/eyesonlegs/sounds/464302/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paper_slide_01.flac  (from 0.01 s, 1.55 s long)
+
+Sliding Envelope
+  Author:   MTJohnson
+  Original: https://freesound.org/people/MTJohnson/sounds/444431/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_slide_01.flac  (from 0.04 s, 0.8 s long)
+
+paper movement and sliding - semi-rigid paper and normal paper
+  Author:   DrDufus
+  Original: https://freesound.org/people/DrDufus/sounds/550862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stiff_paper_sweep_01.flac  (from 1.30 s, 0.9 s long)
+    stiff_paper_sweep_02.flac  (from 3.66 s, 0.8 s long)
+    stiff_paper_sweep_03.flac  (from 8.27 s, 0.65 s long)
+    stiff_paper_sweep_04.flac  (from 9.73 s, 0.95 s long)
+    stiff_paper_sweep_05.flac  (from 23.38 s, 1.45 s long)
+    stiff_paper_sweep_06.flac  (from 30.10 s, 0.95 s long)
+    stiff_paper_sweep_07.flac  (from 31.77 s, 1.05 s long)
+
+Unrolling a paper map
+  Author:   Lewooz
+  Original: https://freesound.org/people/Lewooz/sounds/580586/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paper_map_open_01.flac  (from 16.26 s, 1.1 s long)
+    paper_map_open_02.flac  (from 24.22 s, 1.15 s long)
+    paper_map_open_03.flac  (from 2.89 s, 0.55 s long)
+    paper_map_open_04.flac  (from 7.38 s, 0.6 s long)
+    paper_map_open_05.flac  (from 23.23 s, 0.6 s long)
+
+Paper Noises - Waving and Whipping Down
+  Author:   thomas_weakley
+  Original: https://freesound.org/people/thomas_weakley/sounds/475679/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paper_wave_01.flac  (from 4.79 s, 0.65 s long)
+    paper_wave_02.flac  (from 6.44 s, 0.7 s long)
+    paper_wave_03.flac  (from 7.86 s, 0.7 s long)
+    paper_wave_04.flac  (from 9.19 s, 0.65 s long)
+    paper_wave_05.flac  (from 10.89 s, 0.52 s long)
+    paper_wave_06.flac  (from 11.99 s, 0.65 s long)
+    paper_wave_07.flac  (from 15.44 s, 0.6 s long)
+    paper_wave_08.flac  (from 18.05 s, 0.65 s long)
+    paper_wave_09.flac  (from 19.30 s, 0.65 s long)
+
+throwing a pile of paper series
+  Author:   DrMaysta
+  Original: https://freesound.org/people/DrMaysta/sounds/418634/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paper_stack_throw_01.flac  (from 1.52 s, 1.45 s long)
+    paper_stack_throw_02.flac  (from 6.73 s, 1.2 s long)
+    paper_stack_throw_03.flac  (from 11.40 s, 0.85 s long)
+    paper_stack_throw_04.flac  (from 16.51 s, 1.3 s long)
+    paper_stack_throw_05.flac  (from 21.52 s, 1.5 s long)
+    paper_stack_throw_06.flac  (from 4.26 s, 0.47 s long)
+
+fh Paper Swipe Surface2 Short 01
+  Author:   Frank1100
+  Original: https://freesound.org/people/Frank1100/sounds/147285/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paper_swipe_01.flac  (from 0.01 s, 0.66 s long)
+
+Fast Page Turn - 2
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484908/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_01.flac  (from 0.17 s, 0.58 s long)
+
+Fast Page Turn - 6
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484912/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_02.flac  (from 0.63 s, 0.58 s long)
+
+Fast Page Turn - 3
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484909/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_03.flac  (from 0.34 s, 0.58 s long)
+
+Fast Page Turn - 1
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484907/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_04.flac  (from 0.38 s, 0.59 s long)
+
+Large Thin Soft 01 Turn 05
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552916/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_05.flac  (from 0.86 s, 0.72 s long)
+
+Large Thin Soft 01 Turn 10
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552909/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_06.flac  (from 0.70 s, 0.82 s long)
+
+Med Soft 1 Turn 25
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552172/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_07.flac  (from 0.24 s, 0.64 s long)
+
+Huge Thick Hard 01 Turn 05
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552948/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_08.flac  (from 1.29 s, 0.63 s long)
+
+Huge Thick Hard 01 Turn 01
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552992/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_09.flac  (from 1.21 s, 0.63 s long)
+
+Huge Thick Hard 02 Turn 08
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552829/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_10.flac  (from 1.44 s, 0.63 s long)
+
+Huge Thick Hard 02 Turn 04
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/552741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    book_page_turn_11.flac  (from 0.88 s, 0.63 s long)

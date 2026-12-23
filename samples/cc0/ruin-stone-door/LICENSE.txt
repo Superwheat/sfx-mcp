@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-stone-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Heavy stone door opens
+  Author:   PostProdDog
+  Original: https://freesound.org/people/PostProdDog/sounds/578490/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_stone_slab_a_01.flac  (from 1.35 s, 4.00 s long)
+    heavy_stone_slab_a_02.flac  (from 5.30 s, 3.90 s long)
+    heavy_stone_slab_a_03.flac  (from 9.15 s, 3.80 s long)
+
+Heavy stone door opens 2
+  Author:   PostProdDog
+  Original: https://freesound.org/people/PostProdDog/sounds/578491/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_stone_slab_b_01.flac  (from 0.18 s, 5.37 s long)
+    heavy_stone_slab_b_02.flac  (from 5.60 s, 3.75 s long)
+    heavy_stone_slab_b_03.flac  (from 9.30 s, 4.42 s long)
+
+Stone slab
+  Author:   Scottrex05
+  Original: https://freesound.org/people/Scottrex05/sounds/593489/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_slab_moved_01.flac  (from 0.55 s, 0.87 s long)
+    stone_slab_moved_02.flac  (from 1.42 s, 0.78 s long)
+    stone_slab_moved_03.flac  (from 2.22 s, 1.00 s long)
+    stone_slab_moved_04.flac  (from 3.22 s, 0.80 s long)
+    stone_slab_moved_05.flac  (from 5.55 s, 2.17 s long)
+    stone_slab_moved_06.flac  (from 7.70 s, 1.15 s long)
+
+Heavy Stone Push
+  Author:   msavioti
+  Original: https://freesound.org/people/msavioti/sounds/558254/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_stone_push_01.flac  (from 0.03 s, 0.92 s long)

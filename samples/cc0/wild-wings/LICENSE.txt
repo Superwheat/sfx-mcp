@@ -1,0 +1,72 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-wings. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+pigeon take off
+  Author:   sinewave1kHz
+  Original: https://freesound.org/people/sinewave1kHz/sounds/207387/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeon_take_off_01.flac  (from 0.30 s, 2.0 s long)
+
+pigeon flying wing whistle
+  Author:   5ro4
+  Original: https://freesound.org/people/5ro4/sounds/611106/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeon_wing_beats_01.flac  (from 0.21 s, 1.47 s long)
+
+Bird Wings
+  Author:   TOC1
+  Original: https://freesound.org/people/TOC1/sounds/120107/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeon_wings_close_01.flac  (from 0.90 s, 1.2 s long)
+    pigeon_wings_close_02.flac  (from 3.09 s, 0.71 s long)
+
+bird flapping 12
+  Author:   Clusman
+  Original: https://freesound.org/people/Clusman/sounds/543107/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_bird_flapping_01.flac  (from 0.14 s, 2.01 s long)
+
+pigeons fly away  wing flaps CsG
+  Author:   csaszi
+  Original: https://freesound.org/people/csaszi/sounds/528250/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeons_fly_away_01.flac  (from 0.05 s, 1.96 s long)
+    pigeons_fly_away_02.flac  (from 2.05 s, 1.55 s long)
+
+121003 Pigeon flock fly away, wing flaps, Toronto
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/616623/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeon_flock_take_off_01.flac  (from 1.16 s, 6.14 s long)
+
+(suddenly) flying pigeons in Istanbul
+  Author:   radiofm
+  Original: https://freesound.org/people/radiofm/sounds/231270/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pigeons_burst_up_01.flac  (from 4.88 s, 4.02 s long)
+
+Wing flaps doves fly away NOTL 181225
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574656/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    doves_fly_up_01.flac  (from 1.14 s, 1.76 s long)
+    doves_fly_up_02.flac  (from 4.31 s, 1.09 s long)

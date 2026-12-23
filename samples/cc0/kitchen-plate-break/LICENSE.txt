@@ -1,0 +1,84 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-plate-break. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+pottery-dish-smash-4x-samples
+  Author:   ragamuffin
+  Original: https://freesound.org/people/ragamuffin/sounds/186363/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pottery_dish_smash_01.flac  (from 0.00 s, 1.62 s long)
+    pottery_dish_smash_02.flac  (from 2.74 s, 1.66 s long)
+    pottery_dish_smash_03.flac  (from 5.92 s, 1.68 s long)
+    pottery_dish_smash_04.flac  (from 10.52 s, 1.07 s long)
+
+Plate Break 3
+  Author:   jc.sg
+  Original: https://freesound.org/people/jc.sg/sounds/565640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plate_dropped_break_01.flac  (from 0.03 s, 1.87 s long)
+
+break01
+  Author:   Johnny97
+  Original: https://freesound.org/people/Johnny97/sounds/566448/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_plate_break_01.flac  (from 0.33 s, 0.82 s long)
+
+break02
+  Author:   Johnny97
+  Original: https://freesound.org/people/Johnny97/sounds/566447/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_plate_break_02.flac  (from 0.20 s, 1.65 s long)
+
+break03
+  Author:   Johnny97
+  Original: https://freesound.org/people/Johnny97/sounds/566446/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_plate_break_03.flac  (from 0.08 s, 0.92 s long)
+
+break04
+  Author:   Johnny97
+  Original: https://freesound.org/people/Johnny97/sounds/566453/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_plate_break_04.flac  (from 0.08 s, 2.02 s long)
+
+Breaking porcelain
+  Author:   13FPanska_Cerny_Jan
+  Original: https://freesound.org/people/13FPanska_Cerny_Jan/sounds/378923/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    porcelain_crack_01.flac  (from 0.90 s, 0.4 s long)
+    porcelain_crack_02.flac  (from 1.67 s, 0.53 s long)
+    porcelain_crack_03.flac  (from 3.28 s, 0.32 s long)
+    porcelain_crack_04.flac  (from 4.05 s, 0.35 s long)
+    porcelain_crack_05.flac  (from 5.42 s, 0.58 s long)
+    porcelain_crack_06.flac  (from 6.17 s, 0.33 s long)
+    porcelain_crack_07.flac  (from 7.60 s, 0.5 s long)
+    porcelain_crack_08.flac  (from 8.34 s, 0.31 s long)
+    porcelain_crack_09.flac  (from 9.55 s, 0.3 s long)
+    porcelain_crack_10.flac  (from 10.15 s, 0.3 s long)
+    porcelain_crack_11.flac  (from 12.25 s, 0.73 s long)
+    porcelain_crack_12.flac  (from 13.07 s, 0.38 s long)
+    porcelain_crack_13.flac  (from 13.76 s, 0.53 s long)
+
+Plate Break 1
+  Author:   jc.sg
+  Original: https://freesound.org/people/jc.sg/sounds/565642/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plate_dropped_break_02.flac  (from 0.02 s, 1.88 s long)

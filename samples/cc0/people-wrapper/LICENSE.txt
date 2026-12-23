@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-wrapper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Crinkle Plastic 2 (BB_Retail Therapy Sample Pack)
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    crisp_wrapper_01.flac  (from 0.12 s, 1.33 s long)
+
+Crinkle Plastic 8 (BB_Retail Therapy Sample Pack)
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    crisp_wrapper_03.flac  (from 0.45 s, 1.85 s long)
+
+Crinkle Plastic 9 (BB_Retail Therapy Sample Pack)
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    crisp_wrapper_04.flac  (from 0.42 s, 1.78 s long)
+
+Unwrapping a candy
+  Author:   Urkki69
+  Original: https://freesound.org/people/Urkki69/sounds/628262/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chocolate_in_foil_01.flac  (from 0.90 s, 2.05 s long)
+    chocolate_in_foil_02.flac  (from 4.38 s, 1.88 s long)
+
+Peppermint Sweet
+  Author:   ruthdt98
+  Original: https://freesound.org/people/ruthdt98/sounds/406796/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peppermint_01.flac  (from 4.40 s, 1.92 s long)
+    peppermint_02.flac  (from 0.02 s, 1.63 s long)
+    peppermint_03.flac  (from 2.28 s, 1.72 s long)

@@ -1,0 +1,77 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-saw. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Wobble 01
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_01.flac  (from 0.00 s, 2.20 s long)
+
+Wobble 03
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_02.flac  (from 0.00 s, 2.40 s long)
+
+Wobble 05
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_03.flac  (from 0.00 s, 2.60 s long)
+
+Wobble 07
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_04.flac  (from 0.00 s, 2.40 s long)
+
+Wobble 08
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_05.flac  (from 0.00 s, 2.60 s long)
+
+Wobble 04
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wobble_06.flac  (from 0.00 s, 2.20 s long)
+
+Wop 01
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wop_01.flac  (from 0.00 s, 1.60 s long)
+
+Wop 02
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wop_02.flac  (from 0.00 s, 1.50 s long)
+
+Wop 03
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    saw_wop_03.flac  (from 0.00 s, 1.60 s long)

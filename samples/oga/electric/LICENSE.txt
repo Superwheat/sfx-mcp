@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/electricity-sound-effects-0
+Author: BMacZero
+License: Creative Commons Zero (CC0 1.0) — public domain dedication
+Downloaded: 2026-09-25 from https://opengameart.org/sites/default/files/continuousspark.wav , https://opengameart.org/sites/default/files/spark.wav

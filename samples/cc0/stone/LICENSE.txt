@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: stone. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Foley Rocks&Stones Impacts Mono
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/567701/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_throw_on_rock_pile_01.flac  (from 1.55 s, 0.85 s long)
+    rock_throw_on_rock_pile_02.flac  (from 2.88 s, 0.52 s long)
+    rock_throw_on_rock_pile_03.flac  (from 4.11 s, 0.58 s long)
+    rock_throw_on_rock_pile_04.flac  (from 5.35 s, 0.48 s long)
+    rock_throw_on_rock_pile_05.flac  (from 6.41 s, 0.96 s long)
+    rock_throw_on_rock_pile_06.flac  (from 8.00 s, 0.5 s long)
+    rock_throw_on_rock_pile_07.flac  (from 9.41 s, 0.73 s long)
+    rock_throw_on_rock_pile_08.flac  (from 12.39 s, 0.63 s long)
+    rock_throw_on_rock_pile_09.flac  (from 13.61 s, 0.39 s long)
+    rock_throw_on_rock_pile_10.flac  (from 14.81 s, 0.44 s long)
+    rock_throw_on_rock_pile_11.flac  (from 17.91 s, 0.59 s long)
+    rock_throw_on_rock_pile_12.flac  (from 19.16 s, 0.43 s long)
+    rock_throw_on_rock_pile_13.flac  (from 23.01 s, 0.58 s long)
+    rock_throw_on_rock_pile_14.flac  (from 30.50 s, 0.91 s long)
+
+stone sphere session
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/704300/ (account since removed)
+  Licence:  CC0 1.0 stated as licenceurl of the archive.org item
+  Fetched:  https://archive.org/details/710593-strangehorizon-giltbronze-rain-2-13nov-2023
+  Files:
+    stone_sphere_hit_01.flac  (from 2.31 s, 0.2 s long)
+    stone_sphere_hit_02.flac  (from 2.71 s, 0.2 s long)
+    stone_sphere_hit_03.flac  (from 3.92 s, 0.2 s long)
+    stone_sphere_hit_04.flac  (from 4.36 s, 0.2 s long)
+    stone_sphere_hit_05.flac  (from 4.74 s, 0.2 s long)
+    stone_sphere_hit_06.flac  (from 5.11 s, 0.2 s long)
+
+Rock Movement Friction 2
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/473582/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_slide_friction_01.flac  (from 0.10 s, 1.5 s long)
+
+Rock Movement Friction 1
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/473575/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_slide_friction_02.flac  (from 0.06 s, 1.06 s long)
+
+Foley Impact Stone Water 01
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/479071/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_drop_in_water_01.flac  (from 0.05 s, 1.55 s long)

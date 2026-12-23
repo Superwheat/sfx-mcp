@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kalimba. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VCSL: Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav
+  Author:   Versilian Studios LLC (Versilian Community Sample Library)
+  Original: https://github.com/sgossner/VCSL/blob/master/Idiophones/Plucked%20Idiophones/Kalimba,%20Kenya/Mbira6_Normal_MainSpirit_D%234_k13_vl3_rr2.wav
+  Licence:  repository licence is CC0 1.0 (https://github.com/sgossner/VCSL)
+  Fetched:  the original GitHub repository
+  Files:
+    kalimba_ds4.flac  (from 0.00 s, 1.21 s long)
+
+VCSL: Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav
+  Author:   Versilian Studios LLC (Versilian Community Sample Library)
+  Original: https://github.com/sgossner/VCSL/blob/master/Idiophones/Plucked%20Idiophones/Kalimba,%20Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav
+  Licence:  repository licence is CC0 1.0 (https://github.com/sgossner/VCSL)
+  Fetched:  the original GitHub repository
+  Files:
+    kalimba_b4.flac  (from 0.00 s, 0.73 s long)

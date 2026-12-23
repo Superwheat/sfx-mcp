@@ -1,0 +1,59 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-poker-chips. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+casino chips
+  Author:   reg7783
+  Original: https://freesound.org/people/reg7783/sounds/633997/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stack_a1.flac  (from 0.61 s, 0.9 s long)
+    stack_a2.flac  (from 3.05 s, 1.1 s long)
+    stack_a3.flac  (from 5.87 s, 1.35 s long)
+    stack_a4.flac  (from 8.63 s, 0.8 s long)
+    stack_a5.flac  (from 11.35 s, 0.9 s long)
+
+PokerChipsDropping
+  Author:   Joma86
+  Original: https://freesound.org/people/Joma86/sounds/532866/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    drop_b1.flac  (from 0.05 s, 0.95 s long)
+    drop_b2.flac  (from 1.42 s, 1.1 s long)
+    drop_b3.flac  (from 2.71 s, 0.65 s long)
+    drop_b4.flac  (from 4.38 s, 0.23 s long)
+    drop_b5.flac  (from 4.60 s, 0.9 s long)
+    drop_b6.flac  (from 6.19 s, 0.55 s long)
+
+AllInPushChips2
+  Author:   Joma86
+  Original: https://freesound.org/people/Joma86/sounds/532860/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    push_c1.flac  (from 0.14 s, 0.68 s long)
+
+poker chips1
+  Author:   fartheststar
+  Original: https://freesound.org/people/fartheststar/sounds/201807/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    splash_d1.flac  (from 0.00 s, 0.6 s long)
+
+DRY POKER CHIPS
+  Author:   escobarrb26
+  Original: https://freesound.org/people/escobarrb26/sounds/538522/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    clack_f1.flac  (from 1.56 s, 0.35 s long)
+    clack_f2.flac  (from 3.48 s, 0.4 s long)
+    clack_f3.flac  (from 4.44 s, 0.35 s long)
+    clack_f4.flac  (from 10.78 s, 0.35 s long)
+    clack_f5.flac  (from 11.38 s, 0.4 s long)
+    clack_f6.flac  (from 12.46 s, 0.35 s long)

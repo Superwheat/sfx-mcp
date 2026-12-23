@@ -1,0 +1,182 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-horse. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Horse
+  Author:   poodaddy69
+  Original: https://freesound.org/people/poodaddy69/sounds/521246/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whinny_01.flac  (from 0.40 s, 1.22 s long)
+
+Horse neighing
+  Author:   Lydmakeren
+  Original: https://freesound.org/people/Lydmakeren/sounds/510903/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whinny_02.flac  (from 0.36 s, 1.42 s long)
+    whinny_03.flac  (from 1.80 s, 1.65 s long)
+    whinny_04.flac  (from 5.06 s, 1.39 s long)
+    whinny_05.flac  (from 8.78 s, 1.16 s long)
+
+Horse Whinny
+  Author:   foxen10
+  Original: https://freesound.org/people/foxen10/sounds/149024/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_neigh_02.flac  (from 3.30 s, 3.59 s long)
+
+G38-15-Perfect Horse Whinny
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/437110/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_neigh_03.flac  (from 10.65 s, 1.95 s long)
+
+horse snort
+  Author:   bruno.auzet
+  Original: https://freesound.org/people/bruno.auzet/sounds/538697/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snort_01.flac  (from 0.13 s, 0.82 s long)
+    snort_02.flac  (from 1.54 s, 0.81 s long)
+    snort_03.flac  (from 4.72 s, 1.23 s long)
+    snort_04.flac  (from 7.72 s, 1.00 s long)
+    snort_05.flac  (from 8.78 s, 1.17 s long)
+
+Horse(snort) 1
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475480/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snort_06.flac  (from 0.09 s, 0.48 s long)
+
+Horse(snort) 3
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475483/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snort_07.flac  (from 0.00 s, 0.45 s long)
+
+Horse walk with shoes
+  Author:   saeho90
+  Original: https://freesound.org/people/saeho90/sounds/345656/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shod_hoof_on_stone_01.flac  (from 4.21 s, 0.22 s long)
+    shod_hoof_on_stone_02.flac  (from 4.43 s, 0.22 s long)
+    shod_hoof_on_stone_03.flac  (from 7.29 s, 0.15 s long)
+    shod_hoof_on_stone_04.flac  (from 7.86 s, 0.15 s long)
+    shod_hoof_on_stone_05.flac  (from 8.17 s, 0.25 s long)
+    shod_hoof_on_stone_06.flac  (from 9.00 s, 0.20 s long)
+    shod_hoof_on_stone_07.flac  (from 9.56 s, 0.11 s long)
+    shod_hoof_on_stone_08.flac  (from 10.13 s, 0.21 s long)
+    shod_hoof_on_stone_09.flac  (from 10.50 s, 0.15 s long)
+    shod_hoof_on_stone_10.flac  (from 10.75 s, 0.23 s long)
+    shod_hoof_on_stone_11.flac  (from 11.13 s, 0.15 s long)
+    shod_hoof_on_stone_12.flac  (from 11.68 s, 0.14 s long)
+    shod_hoof_on_stone_13.flac  (from 11.90 s, 0.26 s long)
+    shod_hoof_on_stone_14.flac  (from 12.46 s, 0.12 s long)
+    shod_hoof_on_stone_15.flac  (from 13.06 s, 0.26 s long)
+    shod_hoof_on_stone_16.flac  (from 13.65 s, 0.18 s long)
+    shod_hoof_on_stone_17.flac  (from 13.83 s, 0.26 s long)
+
+horse galloping
+  Author:   telezon
+  Original: https://freesound.org/people/telezon/sounds/368583/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gallop_stride_01.flac  (from 10.88 s, 0.58 s long)
+    gallop_stride_02.flac  (from 11.38 s, 0.58 s long)
+    gallop_stride_03.flac  (from 11.87 s, 0.58 s long)
+    gallop_stride_04.flac  (from 12.37 s, 0.58 s long)
+    gallop_stride_05.flac  (from 12.86 s, 0.58 s long)
+    gallop_stride_06.flac  (from 13.36 s, 0.58 s long)
+    gallop_stride_07.flac  (from 13.86 s, 0.58 s long)
+    gallop_stride_08.flac  (from 14.35 s, 0.58 s long)
+    gallop_stride_09.flac  (from 14.85 s, 0.58 s long)
+    gallop_stride_10.flac  (from 15.34 s, 0.58 s long)
+    gallop_stride_11.flac  (from 15.84 s, 0.58 s long)
+    gallop_stride_12.flac  (from 16.34 s, 0.58 s long)
+
+Horse running
+  Author:   tedluberg
+  Original: https://freesound.org/people/tedluberg/sounds/463962/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gallop_dirt_track_01.flac  (from 6.50 s, 10.80 s long)
+    gallop_dirt_stride_01.flac  (from 8.54 s, 0.56 s long)
+    gallop_dirt_stride_02.flac  (from 9.06 s, 0.56 s long)
+    gallop_dirt_stride_03.flac  (from 9.64 s, 0.56 s long)
+    gallop_dirt_stride_04.flac  (from 10.14 s, 0.56 s long)
+    gallop_dirt_stride_05.flac  (from 10.68 s, 0.56 s long)
+    gallop_dirt_stride_06.flac  (from 11.21 s, 0.56 s long)
+    gallop_dirt_stride_07.flac  (from 12.28 s, 0.56 s long)
+    gallop_dirt_stride_08.flac  (from 12.80 s, 0.56 s long)
+    gallop_dirt_stride_09.flac  (from 13.35 s, 0.56 s long)
+    gallop_dirt_stride_10.flac  (from 14.02 s, 0.56 s long)
+    gallop_dirt_stride_11.flac  (from 14.48 s, 0.56 s long)
+    gallop_dirt_stride_12.flac  (from 14.98 s, 0.56 s long)
+    gallop_dirt_stride_13.flac  (from 16.04 s, 0.56 s long)
+
+R23-56-Horse Galloping
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/479799/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gallop_hard_ground_01.flac  (from 8.30 s, 14.90 s long)
+
+clatter of hooves 2
+  Author:   maciejadach
+  Original: https://freesound.org/people/maciejadach/sounds/571312/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    walk_on_street_01.flac  (from 0.10 s, 10.85 s long)
+
+Horse Clip Clopping Downhill (stereo)
+  Author:   swiftoid
+  Original: https://freesound.org/people/swiftoid/sounds/182504/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    clip_clop_downhill_01.flac  (from 5.10 s, 10.90 s long)
+
+Silencyo FOREST DAY 4 Horses Walk 3X MSd
+  Author:   silencyo
+  Original: https://freesound.org/people/silencyo/sounds/81724/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    four_horses_forest_walk_01.flac  (from 11.50 s, 12.50 s long)
+
+HORSE BLOWS FARM AMBIANCE
+  Author:   ohmypro
+  Original: https://freesound.org/people/ohmypro/sounds/400702/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    relaxed_blow_01.flac  (from 6.17 s, 0.63 s long)
+    relaxed_blow_02.flac  (from 17.72 s, 0.60 s long)
+
+Horse Snort
+  Author:   black_trillium
+  Original: https://freesound.org/people/black_trillium/sounds/397236/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_blow_01.flac  (from 0.41 s, 0.51 s long)
+    soft_blow_02.flac  (from 1.84 s, 0.53 s long)

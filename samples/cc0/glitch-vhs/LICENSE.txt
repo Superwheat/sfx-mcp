@@ -1,0 +1,105 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-vhs. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, stereo mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Vhs Tape Break
+  Author:   Arq1998
+  Original: https://freesound.org/people/Arq1998/sounds/408292/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tape_break_01.flac  (from 3.00 s, 11.5 s long)
+    tape_break_02.flac  (from 17.64 s, 1.26 s long)
+
+VHS tape tracking and hiss
+  Author:   raymonster
+  Original: https://freesound.org/people/raymonster/sounds/134779/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tape_hiss_01.flac  (from 41.00 s, 12 s long)
+    tracking_noise_01.flac  (from 0.00 s, 7.12 s long)
+    tracking_noise_02.flac  (from 90.00 s, 9.74 s long)
+    tracking_noise_03.flac  (from 101.50 s, 12.18 s long)
+    tracking_rise_01.flac  (from 12.73 s, 4.14 s long)
+    tracking_rise_02.flac  (from 32.62 s, 5.46 s long)
+
+21 EJECTING VHS
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613347/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_eject_01.flac  (from 0.10 s, 3.1 s long)
+
+03 PLAY START
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613333/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_01.flac  (from 0.78 s, 0.52 s long)
+    vcr_play_01.flac  (from 0.02 s, 3.27 s long)
+
+02 INJECTING VHS
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613334/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_02.flac  (from 0.14 s, 0.24 s long)
+    vcr_stop_01.flac  (from 0.14 s, 1.46 s long)
+
+08 REVIEW START
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613342/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_03.flac  (from 0.53 s, 0.42 s long)
+
+10 REVIEW STOP
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613351/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_04.flac  (from 0.42 s, 0.24 s long)
+
+14 STOP
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613355/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_05.flac  (from 0.72 s, 0.46 s long)
+    vcr_key_06.flac  (from 3.85 s, 0.55 s long)
+    vcr_stop_02.flac  (from 2.95 s, 1.82 s long)
+
+VHS tape clicks rewind play mechanical 05
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574865/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_key_07.flac  (from 22.70 s, 0.6 s long)
+    vcr_rewind_short_01.flac  (from 5.46 s, 1.26 s long)
+    vcr_rewind_short_02.flac  (from 10.28 s, 1.24 s long)
+
+VHS Glitch
+  Author:   Sassaby
+  Original: https://freesound.org/people/Sassaby/sounds/264935/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_dropout_01.flac  (from 0.00 s, 1.2 s long)
+
+VHS Startup
+  Author:   Sassaby
+  Original: https://freesound.org/people/Sassaby/sounds/264934/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_picture_starts_01.flac  (from 0.21 s, 2.29 s long)

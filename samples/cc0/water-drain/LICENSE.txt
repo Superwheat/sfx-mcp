@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-drain. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+200088 RossJuterbock Bath Draining Plug Gurgle
+  Author:   RossJuterbock
+  Original: https://freesound.org/people/RossJuterbock/sounds/543465/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_drain_end_1.flac  (from 5.90 s, 4.0 s long)
+
+Emptying the Bath Gurgle
+  Author:   swiftoid
+  Original: https://freesound.org/people/swiftoid/sounds/184304/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_gurgle_1.flac  (from 16.35 s, 5.25 s long)
+    bath_gurgle_2.flac  (from 9.00 s, 4.0 s long)
+
+Drain glug
+  Author:   majorasflask
+  Original: https://freesound.org/people/majorasflask/sounds/137028/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sink_glug_1.flac  (from 0.00 s, 0.95 s long)
+
+bath draining
+  Author:   odilonmarcenaro
+  Original: https://freesound.org/people/odilonmarcenaro/sounds/121540/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_slurp_1.flac  (from 35.15 s, 3.85 s long)
+
+Basin Draining Water 1 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/478674/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    basin_drain_1.flac  (from 0.05 s, 1.9 s long)

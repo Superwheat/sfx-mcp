@@ -1,0 +1,104 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-heels. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+concrete 09a highheels walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272262/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_heel_concrete_01.flac  (from 0.32 s, 0.29 s long)
+    high_heel_concrete_02.flac  (from 2.78 s, 0.25 s long)
+    high_heel_concrete_03.flac  (from 5.03 s, 0.25 s long)
+    high_heel_concrete_04.flac  (from 8.23 s, 0.71 s long)
+    high_heel_concrete_05.flac  (from 11.30 s, 0.41 s long)
+    high_heel_concrete_06.flac  (from 12.75 s, 0.71 s long)
+    high_heel_concrete_07.flac  (from 14.19 s, 0.43 s long)
+    high_heel_concrete_08.flac  (from 14.94 s, 0.28 s long)
+    high_heel_concrete_09.flac  (from 16.40 s, 0.30 s long)
+    high_heel_concrete_10.flac  (from 17.84 s, 0.51 s long)
+    high_heel_concrete_11.flac  (from 19.25 s, 0.27 s long)
+    high_heel_concrete_12.flac  (from 20.77 s, 0.31 s long)
+    high_heel_concrete_13.flac  (from 20.03 s, 0.71 s long)
+    high_heel_concrete_14.flac  (from 23.04 s, 0.25 s long)
+    high_heel_concrete_15.flac  (from 30.06 s, 0.27 s long)
+    high_heel_concrete_16.flac  (from 39.70 s, 0.25 s long)
+    high_heel_concrete_17.flac  (from 48.82 s, 0.47 s long)
+    high_heel_concrete_18.flac  (from 49.46 s, 0.56 s long)
+    high_heel_concrete_19.flac  (from 50.12 s, 0.45 s long)
+    high_heel_concrete_20.flac  (from 51.31 s, 0.26 s long)
+
+ceramic 09a highheels walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_heel_tile_01.flac  (from 5.65 s, 0.49 s long)
+    high_heel_tile_02.flac  (from 11.43 s, 0.49 s long)
+    high_heel_tile_03.flac  (from 13.63 s, 0.49 s long)
+    high_heel_tile_04.flac  (from 15.91 s, 0.49 s long)
+    high_heel_tile_05.flac  (from 18.76 s, 0.46 s long)
+    high_heel_tile_06.flac  (from 21.68 s, 0.49 s long)
+    high_heel_tile_07.flac  (from 23.21 s, 0.49 s long)
+    high_heel_tile_08.flac  (from 23.89 s, 0.49 s long)
+    high_heel_tile_09.flac  (from 24.63 s, 0.49 s long)
+    high_heel_tile_10.flac  (from 26.05 s, 0.49 s long)
+    high_heel_tile_11.flac  (from 31.03 s, 0.49 s long)
+    high_heel_tile_12.flac  (from 33.31 s, 0.49 s long)
+    high_heel_tile_13.flac  (from 19.47 s, 0.49 s long)
+    high_heel_tile_14.flac  (from 20.88 s, 0.49 s long)
+    high_heel_tile_15.flac  (from 26.75 s, 0.49 s long)
+    high_heel_tile_16.flac  (from 28.23 s, 0.49 s long)
+    high_heel_tile_17.flac  (from 29.59 s, 0.49 s long)
+    high_heel_tile_18.flac  (from 30.29 s, 0.49 s long)
+    high_heel_tile_19.flac  (from 31.72 s, 0.49 s long)
+    high_heel_tile_20.flac  (from 35.51 s, 0.49 s long)
+    high_heel_tile_21.flac  (from 36.17 s, 0.49 s long)
+    high_heel_tile_22.flac  (from 36.90 s, 0.49 s long)
+    high_heel_tile_23.flac  (from 37.56 s, 0.49 s long)
+    high_heel_tile_24.flac  (from 38.32 s, 0.49 s long)
+    high_heel_tile_25.flac  (from 39.10 s, 0.49 s long)
+
+wood 09a highheels walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/273364/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_heel_wood_01.flac  (from 17.01 s, 0.31 s long)
+    high_heel_wood_02.flac  (from 12.72 s, 0.27 s long)
+    high_heel_wood_03.flac  (from 29.29 s, 0.43 s long)
+    high_heel_wood_04.flac  (from 34.04 s, 0.26 s long)
+    high_heel_wood_05.flac  (from 31.19 s, 0.43 s long)
+    high_heel_wood_06.flac  (from 25.37 s, 0.43 s long)
+    high_heel_wood_07.flac  (from 39.45 s, 0.25 s long)
+    high_heel_wood_08.flac  (from 28.35 s, 0.26 s long)
+    high_heel_wood_09.flac  (from 13.71 s, 0.43 s long)
+    high_heel_wood_10.flac  (from 10.67 s, 0.31 s long)
+    high_heel_wood_11.flac  (from 37.70 s, 0.26 s long)
+    high_heel_wood_12.flac  (from 11.67 s, 0.28 s long)
+
+Womens Shoes (2)
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/151208/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    womens_heel_01.flac  (from 0.18 s, 0.24 s long)
+    womens_heel_02.flac  (from 0.78 s, 0.29 s long)
+    womens_heel_03.flac  (from 1.37 s, 0.28 s long)
+    womens_heel_04.flac  (from 1.91 s, 0.26 s long)
+    womens_heel_05.flac  (from 2.61 s, 0.26 s long)
+    womens_heel_06.flac  (from 3.30 s, 0.27 s long)
+    womens_heel_07.flac  (from 3.95 s, 0.26 s long)
+    womens_heel_08.flac  (from 4.60 s, 0.31 s long)
+    womens_heel_09.flac  (from 5.28 s, 0.28 s long)
+    womens_heel_10.flac  (from 5.88 s, 0.36 s long)
+    womens_heel_11.flac  (from 6.55 s, 0.32 s long)
+    womens_heel_12.flac  (from 7.18 s, 0.28 s long)
+    womens_heel_13.flac  (from 7.78 s, 0.33 s long)
+    womens_heel_14.flac  (from 9.03 s, 0.29 s long)

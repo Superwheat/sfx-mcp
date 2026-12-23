@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: match-strike. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Match - Strike and Light 01
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/248237/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    match_strike_flare_01.flac  (from 3.25 s, 1.44 s long)
+
+20180112 Lighting a match
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/489591/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    match_strike_box_01.flac  (from 6.88 s, 1.12 s long)
+    match_strike_box_02.flac  (from 10.14 s, 0.97 s long)
+    match_strike_box_03.flac  (from 12.52 s, 1.02 s long)
+    match_strike_box_04.flac  (from 17.74 s, 0.92 s long)
+    match_strike_box_05.flac  (from 22.73 s, 0.87 s long)
+
+Match Lighting
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/496074/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    match_strike_scrape_01.flac  (from 5.09 s, 1.62 s long)
+    match_strike_scrape_02.flac  (from 10.02 s, 0.77 s long)
+    match_strike_scrape_03.flac  (from 15.11 s, 1.52 s long)
+    match_strike_scrape_04.flac  (from 20.07 s, 1.42 s long)
+    match_strike_scrape_05.flac  (from 30.16 s, 1.32 s long)
+
+Match strike 01
+  Author:   scalywhale
+  Original: https://freesound.org/people/scalywhale/sounds/423809/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    match_strike_studio_01.flac  (from 0.09 s, 0.80 s long)
+
+Match - Lighting and burning close stereo
+  Author:   ldezem
+  Original: https://freesound.org/people/ldezem/sounds/386201/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    match_flare_burn_01.flac  (from 0.01 s, 1.36 s long)

@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-sword-knife. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-01
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_01.flac  (from 0.03 s, 0.70 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-02
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_02.flac  (from 0.04 s, 0.80 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-03
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_03.flac  (from 0.04 s, 0.55 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-04
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_04.flac  (from 0.06 s, 1.60 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-05
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_05.flac  (from 0.05 s, 1.40 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-13
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_08.flac  (from 0.02 s, 0.55 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-15
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_09.flac  (from 0.01 s, 0.48 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-28
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_13.flac  (from 0.03 s, 0.55 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-32
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_16.flac  (from 0.04 s, 0.55 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_sword-knife-clash-34
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    sword_on_knife_18.flac  (from 0.02 s, 0.55 s long)

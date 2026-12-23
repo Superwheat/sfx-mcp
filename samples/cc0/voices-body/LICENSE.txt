@@ -1,0 +1,277 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-body. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cough
+  Author:   Igor1998
+  Original: https://freesound.org/people/Igor1998/sounds/391284/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_q_cough_01.flac  (from 1.27 s, 1.12 s long)
+    man_q_cough_02.flac  (from 0.18 s, 0.88 s long)
+
+Woman, female, coughing, sniffing
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/218306/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_l_cough_01.flac  (from 0.66 s, 0.61 s long)
+    woman_l_cough_02.flac  (from 4.47 s, 0.67 s long)
+    woman_l_cough_03.flac  (from 2.49 s, 0.37 s long)
+    woman_l_cough_04.flac  (from 7.08 s, 0.87 s long)
+    woman_l_cough_05.flac  (from 9.50 s, 0.48 s long)
+    woman_l_cough_06.flac  (from 10.88 s, 0.55 s long)
+    woman_l_sniff_01.flac  (from 12.70 s, 0.43 s long)
+    woman_l_sniff_02.flac  (from 15.00 s, 0.53 s long)
+    woman_l_sniff_03.flac  (from 17.05 s, 0.35 s long)
+
+man coughing
+  Author:   JD_Brick_Productions
+  Original: https://freesound.org/people/JD_Brick_Productions/sounds/620475/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_r_cough_01.flac  (from 4.40 s, 0.81 s long)
+    man_r_cough_02.flac  (from 0.43 s, 0.65 s long)
+    man_r_cough_03.flac  (from 3.10 s, 0.78 s long)
+    man_r_cough_04.flac  (from 1.86 s, 0.54 s long)
+    man_r_cough_05.flac  (from 6.39 s, 0.64 s long)
+
+Sneeze Female x3 JGray
+  Author:   JGrayArt
+  Original: https://freesound.org/people/JGrayArt/sounds/156844/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_m_sneeze_01.flac  (from 1.31 s, 0.99 s long)
+    woman_m_sneeze_02.flac  (from 3.30 s, 0.68 s long)
+    woman_m_sneeze_03.flac  (from 5.80 s, 0.98 s long)
+
+Sneeze 1 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/504151/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_s_sneeze_01.flac  (from 1.06 s, 0.81 s long)
+
+Male Yawn Yawning Stretch Stretching Lifting Grunt
+  Author:   benniknop
+  Original: https://freesound.org/people/benniknop/sounds/317845/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_t_yawn_01.flac  (from 18.51 s, 2.51 s long)
+    man_t_yawn_02.flac  (from 9.41 s, 1.70 s long)
+    man_t_yawn_03.flac  (from 13.33 s, 1.64 s long)
+    man_t_yawn_04.flac  (from 7.21 s, 1.19 s long)
+    man_t_yawn_05.flac  (from 16.30 s, 1.32 s long)
+    man_t_yawn_06.flac  (from 21.93 s, 1.06 s long)
+
+Bocejo Feminino
+  Author:   EdinaldoApSantos
+  Original: https://freesound.org/people/EdinaldoApSantos/sounds/391896/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_n_yawn_01.flac  (from 0.03 s, 1.13 s long)
+
+A lot of yawning
+  Author:   safadancer
+  Original: https://freesound.org/people/safadancer/sounds/182031/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_u_yawn_01.flac  (from 42.81 s, 3.52 s long)
+    person_u_yawn_02.flac  (from 38.56 s, 2.87 s long)
+    person_u_yawn_03.flac  (from 57.69 s, 1.74 s long)
+
+belch and exhale
+  Author:   EverydayEldritch.com
+  Original: https://freesound.org/people/EverydayEldritch.com/sounds/627923/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_v_burp_01.flac  (from 0.13 s, 0.48 s long)
+    man_v_burp_02.flac  (from 0.13 s, 1.59 s long)
+
+Hiccups
+  Author:   eZZin
+  Original: https://freesound.org/people/eZZin/sounds/619255/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_x_hiccup_01.flac  (from 15.50 s, 0.45 s long)
+    man_x_hiccup_02.flac  (from 25.08 s, 0.32 s long)
+    man_x_hiccup_03.flac  (from 0.09 s, 0.50 s long)
+    man_x_hiccup_04.flac  (from 42.88 s, 0.44 s long)
+    man_x_hiccup_05.flac  (from 65.72 s, 0.43 s long)
+    man_x_hiccup_06.flac  (from 91.02 s, 0.42 s long)
+    man_x_hiccup_07.flac  (from 102.66 s, 0.43 s long)
+    man_x_hiccup_08.flac  (from 112.45 s, 0.43 s long)
+    man_x_hiccup_09.flac  (from 147.47 s, 0.36 s long)
+    man_x_hiccup_10.flac  (from 54.53 s, 0.45 s long)
+
+famale hiccup
+  Author:   amoyssiadis
+  Original: https://freesound.org/people/amoyssiadis/sounds/438902/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_o_hiccup_01.flac  (from 5.52 s, 0.46 s long)
+    woman_o_hiccup_02.flac  (from 4.31 s, 0.22 s long)
+    woman_o_hiccup_03.flac  (from 0.37 s, 0.28 s long)
+    woman_o_hiccup_04.flac  (from 7.91 s, 0.32 s long)
+    woman_o_hiccup_05.flac  (from 2.45 s, 0.30 s long)
+
+Adult Male Hiccup
+  Author:   Hephaestus
+  Original: https://freesound.org/people/Hephaestus/sounds/250140/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_y_hiccup_01.flac  (from 0.06 s, 0.16 s long)
+
+SHHHH SHHH Shush sound
+  Author:   JohnsonBrandEditing
+  Original: https://freesound.org/people/JohnsonBrandEditing/sounds/243374/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_k_shush_01.flac  (from 4.41 s, 1.41 s long)
+    man_k_shush_02.flac  (from 8.42 s, 1.46 s long)
+    man_k_shush_03.flac  (from 11.14 s, 0.39 s long)
+    man_k_shush_04.flac  (from 12.43 s, 0.40 s long)
+    man_k_shush_05.flac  (from 13.95 s, 0.43 s long)
+
+Shhhhh
+  Author:   PlumForestPodcast
+  Original: https://freesound.org/people/PlumForestPodcast/sounds/519659/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_a_shush_01.flac  (from 0.74 s, 1.70 s long)
+
+Shush!
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/151224/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_b_shush_01.flac  (from 0.07 s, 0.40 s long)
+
+Sniffing
+  Author:   padpad
+  Original: https://freesound.org/people/padpad/sounds/516473/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_c_sniff_01.flac  (from 0.73 s, 0.59 s long)
+    person_c_sniff_02.flac  (from 4.44 s, 0.78 s long)
+    person_c_sniff_03.flac  (from 2.85 s, 0.49 s long)
+    person_c_sniff_04.flac  (from 2.56 s, 0.84 s long)
+
+Various Sniffing Sounds
+  Author:   FlatHill
+  Original: https://freesound.org/people/FlatHill/sounds/211952/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_z_sniff_01.flac  (from 6.18 s, 0.64 s long)
+    man_z_sniff_02.flac  (from 9.55 s, 0.33 s long)
+    man_z_sniff_03.flac  (from 7.01 s, 0.32 s long)
+    man_z_sniff_04.flac  (from 1.78 s, 0.25 s long)
+
+Spitting
+  Author:   tvlaudio
+  Original: https://freesound.org/people/tvlaudio/sounds/267897/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_d1_spit_01.flac  (from 24.44 s, 0.29 s long)
+    man_d1_spit_02.flac  (from 52.82 s, 0.25 s long)
+    man_d1_spit_03.flac  (from 40.07 s, 0.37 s long)
+    man_d1_spit_04.flac  (from 55.84 s, 0.21 s long)
+    man_d1_spit_05.flac  (from 48.26 s, 0.43 s long)
+    man_d1_spit_06.flac  (from 58.71 s, 0.26 s long)
+    man_d1_spit_07.flac  (from 87.49 s, 0.39 s long)
+    man_d1_spit_08.flac  (from 29.28 s, 0.39 s long)
+    man_d1_spit_09.flac  (from 90.48 s, 0.43 s long)
+    man_d1_spit_10.flac  (from 44.36 s, 0.43 s long)
+    man_d1_spit_11.flac  (from 98.58 s, 0.43 s long)
+    man_d1_spit_12.flac  (from 81.89 s, 0.43 s long)
+    man_d1_hawk_01.flac  (from 12.54 s, 0.68 s long)
+    man_d1_hawk_02.flac  (from 6.64 s, 0.65 s long)
+    man_d1_hawk_03.flac  (from 18.96 s, 0.74 s long)
+
+Loogie
+  Author:   SkeetMasterFunk69
+  Original: https://freesound.org/people/SkeetMasterFunk69/sounds/235547/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_e1_spit_01.flac  (from 3.06 s, 0.47 s long)
+    man_e1_hawk_01.flac  (from 1.08 s, 0.97 s long)
+    man_e1_hawk_02.flac  (from 0.35 s, 1.69 s long)
+
+Beijo no Rosto
+  Author:   EdinaldoApSantos
+  Original: https://freesound.org/people/EdinaldoApSantos/sounds/391895/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_f1_kiss_01.flac  (from 0.07 s, 0.23 s long)
+
+HAND CLAPS
+  Author:   stevielematt
+  Original: https://freesound.org/people/stevielematt/sounds/538068/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_j1_single_clap_01.flac  (from 1.57 s, 0.34 s long)
+    person_j1_single_clap_02.flac  (from 2.31 s, 0.31 s long)
+    person_j1_single_clap_03.flac  (from 0.14 s, 0.49 s long)
+    person_j1_single_clap_04.flac  (from 0.82 s, 0.58 s long)
+    person_j1_single_clap_05.flac  (from 3.08 s, 0.41 s long)
+
+Kiss 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/524751/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_g1_kiss_01.flac  (from 27.02 s, 0.18 s long)
+    person_g1_kiss_02.flac  (from 13.09 s, 0.39 s long)
+    person_g1_kiss_03.flac  (from 26.01 s, 0.17 s long)
+    person_g1_kiss_04.flac  (from 28.03 s, 0.30 s long)
+    person_g1_kiss_05.flac  (from 25.02 s, 0.20 s long)
+    person_g1_kiss_06.flac  (from 24.00 s, 0.26 s long)
+    person_g1_kiss_07.flac  (from 30.03 s, 0.18 s long)
+    person_g1_kiss_08.flac  (from 31.07 s, 0.18 s long)
+    person_g1_kiss_09.flac  (from 10.11 s, 0.39 s long)
+    person_g1_kiss_10.flac  (from 8.14 s, 0.44 s long)
+    person_g1_kiss_11.flac  (from 15.08 s, 0.54 s long)
+    person_g1_kiss_12.flac  (from 12.09 s, 0.57 s long)
+    person_g1_kiss_13.flac  (from 20.09 s, 0.56 s long)
+    person_g1_kiss_14.flac  (from 34.03 s, 0.71 s long)
+    person_g1_kiss_15.flac  (from 16.22 s, 0.29 s long)
+
+Short kiss
+  Author:   Vospi
+  Original: https://freesound.org/people/Vospi/sounds/344209/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_k1_kiss_01.flac  (from 0.01 s, 0.20 s long)
+
+Kiss 01
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/166128/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    person_h1_kiss_01.flac  (from 1.38 s, 0.10 s long)

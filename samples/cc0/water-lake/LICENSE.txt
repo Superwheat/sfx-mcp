@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-lake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Gentle lapping lake water waves cottage 24 96 180721
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/573163/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cottage_laps_1.flac  (from 8.00 s, 11.1 s long)
+    cottage_laps_2.flac  (from 41.00 s, 11.1 s long)
+
+Waves on a gravel lakeshore - recorded at the Bodensee (Lake Constance)
+  Author:   DroneAudio
+  Original: https://freesound.org/people/DroneAudio/sounds/399232/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gravel_shore_1.flac  (from 13.50 s, 11.1 s long)
+    gravel_shore_2.flac  (from 44.50 s, 11.1 s long)
+
+Lapping Water at Shore - Zoom H6
+  Author:   lunchmoney
+  Original: https://freesound.org/people/lunchmoney/sounds/378724/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    park_shore_1.flac  (from 7.00 s, 11.1 s long)
+    park_shore_2.flac  (from 28.50 s, 11.1 s long)
+
+Waves on the bay
+  Author:   miklovan
+  Original: https://freesound.org/people/miklovan/sounds/195889/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bay_gurgle_1.flac  (from 6.00 s, 11.1 s long)
+    bay_gurgle_2.flac  (from 25.00 s, 11.1 s long)

@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-spit-take. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+gargles various spit into sink after brushing teeth (file 1035)
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete (lossless FLAC)
+  Files:
+    into_the_sink_01.flac  (from 26.26 s, 1.19 s long)
+
+Spitting
+  Author:   haydenswift_1030
+  Original: https://freesound.org/people/haydenswift_1030/sounds/508387/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sprayed_01.flac  (from 0.55 s, 0.51 s long)
+    sprayed_02.flac  (from 1.70 s, 0.18 s long)

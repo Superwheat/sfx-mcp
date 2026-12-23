@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-flashlight. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Torch Click 1.
+  Author:   BenjaminNelan
+  Original: https://freesound.org/people/BenjaminNelan/sounds/410359/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    torch_click_01.flac  (from 0.03 s, 0.17 s long)
+    torch_click_02.flac  (from 0.20 s, 0.22 s long)
+
+Foley Object Flashlight Headlamp SingleButton Mono.
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/557505/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    headlamp_click_01.flac  (from 0.00 s, 0.12 s long)
+    headlamp_click_02.flac  (from 0.20 s, 0.12 s long)
+
+Mag-light - On: OFF.
+  Author:   Vampirella17
+  Original: https://freesound.org/people/Vampirella17/sounds/82423/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mag_light_switch_01.flac  (from 1.33 s, 0.23 s long)
+    mag_light_switch_02.flac  (from 1.73 s, 0.25 s long)
+    mag_light_switch_03.flac  (from 3.66 s, 0.24 s long)
+    mag_light_switch_04.flac  (from 4.08 s, 0.19 s long)
+    mag_light_switch_05.flac  (from 7.04 s, 0.26 s long)
+    mag_light_switch_06.flac  (from 7.64 s, 0.21 s long)
+
+Small Flashlight Click on 01.
+  Author:   Rudmer_Rotteveel
+  Original: https://freesound.org/people/Rudmer_Rotteveel/sounds/457458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_flashlight_click_01.flac  (from 0.15 s, 0.07 s long)

@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-bonk. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: bonks.
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, per the collection page
+  Fetched:  the Internet Archive (FLAC)
+  Files:
+    hollow_bonk_01.flac  (from 1.42 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_02.flac  (from 2.67 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_03.flac  (from 5.34 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_04.flac  (from 7.69 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_05.flac  (from 8.83 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_06.flac  (from 9.83 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_07.flac  (from 10.90 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_08.flac  (from 25.57 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_09.flac  (from 28.46 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_10.flac  (from 29.28 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_11.flac  (from 31.82 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_12.flac  (from 33.42 s of 1628-cu-bonks.flac, 0.42 s long)
+    hollow_bonk_13.flac  (from 35.00 s of 1628-cu-bonks.flac, 0.42 s long)
+
+Micro Pack - CaptSubtle - Melon.
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, per the maker's readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds (WAV)
+  Files:
+    melon_knock_01.flac  (from 0.30 s of Knock the Melon 1.wav, 0.16 s long)
+    melon_knock_02.flac  (from 1.11 s of Knock the Melon 1.wav, 0.16 s long)
+    melon_knock_03.flac  (from 2.25 s of Knock the Melon 1.wav, 0.16 s long)
+    melon_knock_04.flac  (from 2.65 s of Knock the Melon 1.wav, 0.16 s long)
+    melon_knock_05.flac  (from 0.36 s of Knock the Melon 2.wav, 0.16 s long)
+    melon_knock_06.flac  (from 0.73 s of Knock the Melon 2.wav, 0.16 s long)
+    melon_knock_07.flac  (from 2.07 s of Knock the Melon 2.wav, 0.16 s long)

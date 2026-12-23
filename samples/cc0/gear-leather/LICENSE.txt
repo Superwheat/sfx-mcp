@@ -1,0 +1,43 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-leather. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Leather Noise.
+  Author:   Ram_boli
+  Original: https://freesound.org/people/Ram_boli/sounds/620096/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leather_stretch_01.flac  (from 4.05 s, 1.30 s long)
+    leather_stretch_02.flac  (from 14.70 s, 0.65 s long)
+    leather_stretch_03.flac  (from 16.10 s, 0.75 s long)
+    leather_stretch_04.flac  (from 17.35 s, 0.70 s long)
+    leather_stretch_05.flac  (from 22.10 s, 1.65 s long)
+    leather_stretch_06.flac  (from 25.40 s, 0.60 s long)
+    leather_stretch_07.flac  (from 28.60 s, 0.70 s long)
+    leather_stretch_08.flac  (from 33.40 s, 0.85 s long)
+    leather_stretch_09.flac  (from 40.45 s, 0.60 s long)
+    leather_stretch_10.flac  (from 44.63 s, 0.62 s long)
+    leather_stretch_11.flac  (from 48.77 s, 0.93 s long)
+    leather_stretch_12.flac  (from 63.64 s, 1.31 s long)
+
+Leather Creak / Stretching.
+  Author:   IENBA
+  Original: https://freesound.org/people/IENBA/sounds/536187/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_twist_01.flac  (from 0.26 s, 1.19 s long)
+    belt_twist_02.flac  (from 1.70 s, 1.30 s long)
+    belt_twist_03.flac  (from 6.00 s, 1.20 s long)
+    belt_twist_04.flac  (from 7.40 s, 1.35 s long)
+
+Belt Squeeze Tight.
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574143/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_squeeze_01.flac  (from 2.54 s, 1.51 s long)

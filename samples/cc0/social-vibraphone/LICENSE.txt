@@ -1,0 +1,34 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-vibraphone. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library.
+  Author:   Versilian Studios and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    vibraphone_soft_f3_01.flac  (from 0.00 s of Vibes_soft_F2_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_f3_01.flac  (from 0.00 s of Vibes_hard_F2_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_a3_01.flac  (from 0.00 s of Vibes_soft_A2_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_a3_01.flac  (from 0.00 s of Vibes_hard_A2_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_c4_01.flac  (from 0.00 s of Vibes_soft_C3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_c4_01.flac  (from 0.00 s of Vibes_hard_C3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_e4_01.flac  (from 0.00 s of Vibes_soft_E3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_e4_01.flac  (from 0.00 s of Vibes_hard_E3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_g4_01.flac  (from 0.00 s of Vibes_soft_G3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_g4_01.flac  (from 0.00 s of Vibes_hard_G3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_b4_01.flac  (from 0.00 s of Vibes_soft_B3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_b4_01.flac  (from 0.00 s of Vibes_hard_B3_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_d5_01.flac  (from 0.00 s of Vibes_soft_D4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_d5_01.flac  (from 0.00 s of Vibes_hard_D4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_f5_01.flac  (from 0.00 s of Vibes_soft_F4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_f5_01.flac  (from 0.00 s of Vibes_hard_F4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_a5_01.flac  (from 0.00 s of Vibes_soft_A4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_a5_01.flac  (from 0.00 s of Vibes_hard_A4_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_c6_01.flac  (from 0.00 s of Vibes_soft_C5_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_c6_01.flac  (from 0.00 s of Vibes_hard_C5_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_soft_e6_01.flac  (from 0.00 s of Vibes_soft_E5_v2_rr1_Main.wav, 2.20 s long)
+    vibraphone_hard_e6_01.flac  (from 0.00 s of Vibes_hard_E5_v2_rr1_Main.wav, 2.20 s long)

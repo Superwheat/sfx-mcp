@@ -1,0 +1,54 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-hoe. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+15HPechaM hoe
+  Author:   15HPechaM
+  Original: https://freesound.org/people/15HPechaM/sounds/461921/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hoe_soil_run_01.flac  (from 1.07 s, 2.66 s long)
+    hoe_soil_run_02.flac  (from 10.51 s, 8.51 s long)
+
+dig
+  Author:   maxthrower
+  Original: https://freesound.org/people/maxthrower/sounds/168810/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mattock_chop_02.flac  (from 11.91 s, 0.7 s long)
+    mattock_chop_06.flac  (from 33.64 s, 0.7 s long)
+    mattock_chop_08.flac  (from 43.04 s, 0.7 s long)
+    mattock_chop_10.flac  (from 56.66 s, 0.7 s long)
+
+Digging dirt chopping 05
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574860/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shovel_chop_dirt_01.flac  (from 6.17 s, 0.6 s long)
+    shovel_chop_dirt_02.flac  (from 8.01 s, 0.6 s long)
+    shovel_chop_dirt_03.flac  (from 11.02 s, 0.6 s long)
+    shovel_chop_dirt_04.flac  (from 21.08 s, 0.6 s long)
+    shovel_chop_dirt_05.flac  (from 34.34 s, 0.6 s long)
+    shovel_chop_dirt_06.flac  (from 52.69 s, 0.6 s long)
+    shovel_chop_dirt_07.flac  (from 58.08 s, 0.6 s long)
+    shovel_chop_dirt_08.flac  (from 61.18 s, 0.6 s long)
+    shovel_chop_dirt_09.flac  (from 68.37 s, 0.6 s long)
+    shovel_chop_dirt_10.flac  (from 88.28 s, 0.6 s long)
+
+Shovel dirt
+  Author:   dr19
+  Original: https://freesound.org/people/dr19/sounds/353907/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shovel_into_turf_01.flac  (from 0.32 s, 1.1 s long)
+    shovel_into_turf_02.flac  (from 1.63 s, 1.1 s long)
+    shovel_into_turf_03.flac  (from 3.25 s, 1 s long)
+    shovel_into_turf_04.flac  (from 4.98 s, 1 s long)
+    shovel_into_turf_05.flac  (from 6.95 s, 1.1 s long)

@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-tennis. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Tennis Ball being hit
+  Author:   jacklilley
+  Original: https://freesound.org/people/jacklilley/sounds/338122/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_a1.flac  (from 4.00 s, 0.6 s long)
+    hit_a2.flac  (from 7.80 s, 0.7 s long)
+    hit_a3.flac  (from 11.66 s, 0.7 s long)
+
+Tennis smash
+  Author:   gprosser
+  Original: https://freesound.org/people/gprosser/sounds/412863/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smash_b1.flac  (from 0.00 s, 0.4 s long)
+
+Impact: Tennisball
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/523252/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    clean_c1.flac  (from 1.48 s, 0.4 s long)
+    clean_c2.flac  (from 3.90 s, 0.4 s long)
+    clean_c3.flac  (from 8.36 s, 0.4 s long)
+    clean_c4.flac  (from 10.00 s, 0.4 s long)
+    clean_c5.flac  (from 10.87 s, 0.4 s long)
+    clean_c6.flac  (from 12.09 s, 0.4 s long)
+    clean_c7.flac  (from 16.55 s, 0.4 s long)
+    clean_c8.flac  (from 9.16 s, 0.4 s long)
+
+Tennis hit
+  Author:   14FPanskaBubik_Lukas
+  Original: https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418547/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_e1.flac  (from 0.57 s, 0.5 s long)
+
+tennis ball
+  Author:   rasskot
+  Original: https://freesound.org/people/rasskot/sounds/245428/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    racket_f1.flac  (from 8.91 s, 0.35 s long)
+    racket_f2.flac  (from 22.38 s, 0.35 s long)

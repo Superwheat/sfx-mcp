@@ -1,0 +1,26 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-glass-ding. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+larger wine glass.
+  Author:   Tairblenn
+  Original: https://freesound.org/people/Tairblenn/sounds/549896/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wine_glass_spoon_01.flac  (from 0.00 s, 1.35 s long)
+
+Glass Knock Ding Cutlery Fork Dinner Pack.
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/565723/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glass_fork_tap_01.flac  (from 0.38 s, 0.32 s long)
+    glass_fork_tap_02.flac  (from 3.33 s, 0.25 s long)
+    glass_fork_tap_03.flac  (from 10.83 s, 0.71 s long)
+    glass_fork_tap_04.flac  (from 15.28 s, 0.51 s long)
+    glass_fork_tap_05.flac  (from 17.42 s, 0.61 s long)
+    glass_fork_tap_06.flac  (from 22.17 s, 0.91 s long)

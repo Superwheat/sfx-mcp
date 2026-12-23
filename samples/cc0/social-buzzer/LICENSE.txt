@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-buzzer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+A Berlin Door Bell.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/183995/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    berlin_door_buzz_01.flac  (from 3.85 s, 0.90 s long)
+    berlin_door_buzz_02.flac  (from 6.44 s, 0.88 s long)
+    berlin_door_buzz_short_01.flac  (from 1.33 s, 0.61 s long)
+
+R04-26-Apartment Buzzer.
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/479977/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    apartment_buzzer_01.flac  (from 4.80 s, 0.84 s long)
+    apartment_buzzer_02.flac  (from 6.55 s, 0.91 s long)
+    apartment_buzzer_03.flac  (from 24.73 s, 0.89 s long)
+    apartment_buzzer_long_01.flac  (from 8.60 s, 1.45 s long)
+
+R09-13-Apartment Buzzer.
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/479992/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    small_apartment_buzzer_01.flac  (from 1.75 s, 1.35 s long)
+    small_apartment_buzzer_02.flac  (from 5.00 s, 2.05 s long)
+
+Buzzer.
+  Author:   mefrancis13
+  Original: https://freesound.org/people/mefrancis13/sounds/131197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    entry_buzzer_01.flac  (from 6.98 s, 2.22 s long)
+    entry_buzzer_end_01.flac  (from 12.00 s, 2.20 s long)
+
+door buzzzzer.
+  Author:   scarfield
+  Original: https://freesound.org/people/scarfield/sounds/52004/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    door_buzzer_01.flac  (from 0.72 s, 2.58 s long)
+    door_buzzer_02.flac  (from 5.95 s, 2.75 s long)
+
+buzzer.
+  Author:   guitarguy1985
+  Original: https://freesound.org/people/guitarguy1985/sounds/54047/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    standard_buzzer_01.flac  (from 0.05 s, 1.85 s long)
+
+school bus truck int buzzer alarm3.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451674/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bus_buzzer_01.flac  (from 8.60 s, 2.15 s long)
+
+school bus truck int buzzer alarm1.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bus_buzzer_02.flac  (from 6.40 s, 2.20 s long)
+
+G20-36-Short Buzz.
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/438251/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    short_buzz_01.flac  (from 4.72 s, 1.18 s long)

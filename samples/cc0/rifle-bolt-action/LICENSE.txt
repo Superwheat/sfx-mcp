@@ -1,0 +1,65 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: rifle-bolt-action. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bolt Action Rifle Reload
+  Author:   AugustSandberg
+  Original: https://freesound.org/people/AugustSandberg/sounds/508747/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mauser_k98_open_01.flac  (from 3.07 s, 0.98 s long)
+    mauser_k98_close_01.flac  (from 20.07 s, 0.93 s long)
+
+Russian Mosin-Nagant Loaded With Stripper Clip
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/508248/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mosin_nagant_open_01.flac  (from 6.24 s, 0.88 s long)
+    mosin_nagant_close_01.flac  (from 19.83 s, 1.29 s long)
+
+British303EmptyCaseEject
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/505199/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    enfield_303_open_01.flac  (from 7.56 s, 1.37 s long)
+    enfield_303_close_01.flac  (from 10.36 s, 1.09 s long)
+
+Bolt Sliding Back - Sniper Rifle (2)
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522287/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sniper_rifle_bolt_back_01.flac  (from 0.04 s, 0.4 s long)
+
+Bolt Sliding Back (3) - Sniper Rifle
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522292/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sniper_rifle_bolt_back_02.flac  (from 0.20 s, 0.4 s long)
+
+Bolt Sliding Forward (1) - Sniper Rifle
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522249/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sniper_rifle_bolt_forward_01.flac  (from 0.13 s, 0.53 s long)
+
+Reloading Sauer 404 mag
+  Author:   moosegravy
+  Original: https://freesound.org/people/moosegravy/sounds/431829/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sauer_404_magazine_click_01.flac  (from 6.09 s, 0.12 s long)
+    sauer_404_magazine_click_02.flac  (from 0.55 s, 0.15 s long)

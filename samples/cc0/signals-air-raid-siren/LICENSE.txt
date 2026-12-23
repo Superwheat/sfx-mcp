@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-air-raid-siren. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+funkehuster
+  Author:   dcf77
+  Original: https://freesound.org/people/dcf77/sounds/208626/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    factory_siren_rise_01.flac  (from 36.60 s, 7.60 s long)
+    factory_siren_fall_01.flac  (from 56.60 s, 10.30 s long)
+
+Air Raid Siren
+  Author:   cocaine
+  Original: https://freesound.org/people/cocaine/sounds/157463/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    civil_defence_wail_01.flac  (from 0.02 s, 17.08 s long)
+
+Sentry 15V2T Tornado Siren Test
+  Author:   deleted_user_3398864
+  Original: https://freesound.org/people/deleted_user_3398864/sounds/372187/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tornado_siren_rise_01.flac  (from 3.80 s, 5.80 s long)
+    tornado_siren_fall_01.flac  (from 18.70 s, 12.00 s long)
+
+Hand cranked siren
+  Author:   mikewest
+  Original: https://freesound.org/people/mikewest/sounds/239498/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_cranked_siren_01.flac  (from 2.40 s, 16.80 s long)
+
+Civil Defence Siren
+  Author:   druidus
+  Original: https://freesound.org/people/druidus/sounds/22370/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swedish_pressure_siren_01.flac  (from 3.30 s, 9.00 s long)

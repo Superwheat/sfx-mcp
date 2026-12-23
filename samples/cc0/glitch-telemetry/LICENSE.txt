@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-telemetry. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    broken_telemetry_001.flac  (COMTelm_Telemetry Broken 001_VZ_GN.wav, from 0.00 s, 9.52 s long)
+    broken_telemetry_002.flac  (COMTelm_Telemetry Broken 002_VZ_GN.wav, from 0.00 s, 6.25 s long)
+    broken_telemetry_003.flac  (COMTelm_Telemetry Broken 003_VZ_GN.wav, from 0.00 s, 9.99 s long)
+    broken_telemetry_005.flac  (COMTelm_Telemetry Broken 005_VZ_GN.wav, from 0.00 s, 9.88 s long)
+    broken_telemetry_007.flac  (COMTelm_Telemetry Broken 007_VZ_GN.wav, from 0.00 s, 1.64 s long)
+    broken_telemetry_008.flac  (COMTelm_Telemetry Broken 008_VZ_GN.wav, from 0.00 s, 4.6 s long)
+    broken_telemetry_012.flac  (COMTelm_Telemetry Broken 012_VZ_GN.wav, from 0.00 s, 4.6 s long)
+    short_telemetry_001.flac  (COMTelm_Telemetry Short 001_VZ_GN.wav, from 0.00 s, 1.33 s long)
+    short_telemetry_002.flac  (COMTelm_Telemetry Short 002_VZ_GN.wav, from 0.00 s, 0.9 s long)
+    short_telemetry_003.flac  (COMTelm_Telemetry Short 003_VZ_GN.wav, from 0.00 s, 0.65 s long)
+    short_telemetry_004.flac  (COMTelm_Telemetry Short 004_VZ_GN.wav, from 0.00 s, 0.81 s long)
+    short_telemetry_005.flac  (COMTelm_Telemetry Short 005_VZ_GN.wav, from 0.00 s, 0.79 s long)
+    short_telemetry_006.flac  (COMTelm_Telemetry Short 006_VZ_GN.wav, from 0.00 s, 1.56 s long)
+    short_telemetry_007.flac  (COMTelm_Telemetry Short 007_VZ_GN.wav, from 0.00 s, 1.39 s long)
+    short_telemetry_008.flac  (COMTelm_Telemetry Short 008_VZ_GN.wav, from 0.00 s, 1.28 s long)
+    short_telemetry_009.flac  (COMTelm_Telemetry Short 009_VZ_GN.wav, from 0.00 s, 1.45 s long)
+    short_telemetry_010.flac  (COMTelm_Telemetry Short 010_VZ_GN.wav, from 0.00 s, 1.13 s long)
+    telemetry_001.flac  (COMTelm_Telemetry 001_VZ_GN.wav, from 0.00 s, 1.22 s long)
+    telemetry_002.flac  (COMTelm_Telemetry 002_VZ_GN.wav, from 0.00 s, 6.19 s long)
+    telemetry_003.flac  (COMTelm_Telemetry 003_VZ_GN.wav, from 0.00 s, 10.04 s long)
+    telemetry_005.flac  (COMTelm_Telemetry 005_VZ_GN.wav, from 0.00 s, 1.86 s long)
+    telemetry_006.flac  (COMTelm_Telemetry 006_VZ_GN.wav, from 0.00 s, 1.11 s long)
+    telemetry_007.flac  (COMTelm_Telemetry 007_VZ_GN.wav, from 0.00 s, 1.29 s long)
+    telemetry_008.flac  (COMTelm_Telemetry 008_VZ_GN.wav, from 0.00 s, 1.29 s long)
+    telemetry_009.flac  (COMTelm_Telemetry 009_VZ_GN.wav, from 0.00 s, 0.81 s long)
+    telemetry_010.flac  (COMTelm_Telemetry 010_VZ_GN.wav, from 0.00 s, 2.05 s long)
+    telemetry_011.flac  (COMTelm_Telemetry 011_VZ_GN.wav, from 0.00 s, 1.53 s long)
+    telemetry_012.flac  (COMTelm_Telemetry 012_VZ_GN.wav, from 0.00 s, 1.42 s long)
+    telemetry_013.flac  (COMTelm_Telemetry 013_VZ_GN.wav, from 0.00 s, 0.67 s long)
+    telemetry_014.flac  (COMTelm_Telemetry 014_VZ_GN.wav, from 0.00 s, 0.91 s long)
+    telemetry_015.flac  (COMTelm_Telemetry 015_VZ_GN.wav, from 0.00 s, 1.33 s long)
+    telemetry_016.flac  (COMTelm_Telemetry 016_VZ_GN.wav, from 0.00 s, 0.52 s long)
+    telemetry_017.flac  (COMTelm_Telemetry 017_VZ_GN.wav, from 0.00 s, 1.11 s long)
+    telemetry_018.flac  (COMTelm_Telemetry 018_VZ_GN.wav, from 0.00 s, 0.3 s long)
+    telemetry_019.flac  (COMTelm_Telemetry 019_VZ_GN.wav, from 0.00 s, 1 s long)
+    telemetry_020.flac  (COMTelm_Telemetry 020_VZ_GN.wav, from 0.00 s, 0.65 s long)

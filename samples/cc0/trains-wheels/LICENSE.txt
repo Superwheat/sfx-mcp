@@ -1,0 +1,58 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-wheels. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Train Wheels on Track with Voices 1
+  Author:   Pack489
+  Original: https://freesound.org/people/Pack489/sounds/346283/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_carriage_wheels_01.flac  (from 8.00 s, 24.20 s long)
+
+freight cars passing
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito%20perceptu/sounds/370872/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    freight_cars_clanking_01.flac  (from 30.00 s, 26.00 s long)
+
+, ïàññàæèðñêèé ïîåçä, çàïèñü ñíàðóæè ìåæäó âàãîíàìè, ñòóê êîë¸ñ, øóì è ñâèñò âåòðà íà ñêîðîñòè, çâîí øëàãáàóìà ïðîíîñèòñ
+  Author:   ceejay
+  Original: https://freesound.org/people/ceejay/sounds/76078/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    between_carriages_01.flac  (from 15.00 s, 25.00 s long)
+
+200614 Train starts, rumble, clacks, speeds up, passes 12pm
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/567731/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    freight_train_rolling_01.flac  (from 46.00 s, 14.60 s long)
+
+On a train in Argentina, between two wagons
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/165933/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    between_wagons_knocks_01.flac  (from 4.60 s, 3.00 s long)
+    between_wagons_knocks_02.flac  (from 9.80 s, 1.10 s long)
+    between_wagons_knocks_03.flac  (from 20.00 s, 1.50 s long)
+
+train pass by
+  Author:   sinewave1kHz
+  Original: https://freesound.org/people/sinewave1kHz/sounds/202924/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bogie_clacks_01.flac  (from 37.30 s, 1.40 s long)
+    bogie_clacks_02.flac  (from 39.20 s, 1.70 s long)
+    bogie_clacks_03.flac  (from 41.75 s, 1.75 s long)
+    bogie_clacks_04.flac  (from 44.45 s, 1.15 s long)

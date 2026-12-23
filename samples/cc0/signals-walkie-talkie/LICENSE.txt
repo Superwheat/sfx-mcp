@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-walkie-talkie. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Portable two-way radio
+  Author:   lextrack
+  Original: https://freesound.org/people/lextrack/sounds/346323/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    motorola_double_beep_01.flac  (from 0.02 s, 0.25 s long)
+
+walkie talkie beep
+  Author:   3questionmarks
+  Original: https://freesound.org/people/3questionmarks/sounds/612722/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handheld_beep_and_release_01.flac  (from 0.41 s, 0.84 s long)
+
+Walkie Talkie Rustling
+  Author:   crcavol
+  Original: https://freesound.org/people/crcavol/sounds/154644/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squelch_tail_01.flac  (from 2.95 s, 0.91 s long)
+    squelch_tail_02.flac  (from 10.30 s, 0.65 s long)
+
+Radio Static
+  Author:   stondi
+  Original: https://freesound.org/people/stondi/sounds/235431/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    open_channel_noise_01.flac  (from 0.00 s, 3.90 s long)
+
+End radio transmission
+  Author:   ReadeOnly
+  Original: https://freesound.org/people/ReadeOnly/sounds/47646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    toy_radio_burst_01.flac  (from 0.14 s, 0.15 s long)

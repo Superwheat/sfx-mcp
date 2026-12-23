@@ -1,0 +1,33 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: electronic-lock. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+electric deadbolt
+  Author:   Pixanaut
+  Original: https://freesound.org/people/Pixanaut/sounds/238978/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    servo_deadbolt_01.flac  (from 1.28 s, 2.07 s long)
+    servo_deadbolt_02.flac  (from 9.98 s, 2.02 s long)
+
+swipe key card or fob and enter through metal door
+  Author:   PostProdDog
+  Original: https://freesound.org/people/PostProdDog/sounds/504631/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    keycard_lock_click_01.flac  (from 2.00 s, 0.45 s long)
+    keycard_lock_click_02.flac  (from 3.83 s, 0.29 s long)
+
+hotelkey
+  Author:   emsillcox
+  Original: https://freesound.org/people/emsillcox/sounds/180681/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hotel_lock_click_01.flac  (from 1.07 s, 0.24 s long)
+    hotel_lock_click_02.flac  (from 1.75 s, 0.36 s long)
+    hotel_lock_release_01.flac  (from 2.74 s, 0.71 s long)

@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-bed-jungle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Thailand jungle day birds crickets insects echo cleaned
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/177654/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thai_jungle_day_01.flac  (from 33.50 s, 11.2 s long)
+    thai_jungle_day_02.flac  (from 67.50 s, 11.2 s long)
+
+botanical gardens park tropical jungle birds crickets distant wind through trees echo Entebbe, Uganda, Africa 2016
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/406925/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tropical_garden_01.flac  (from 38.50 s, 11.2 s long)
+    tropical_garden_02.flac  (from 14.50 s, 11.2 s long)
+
+Cigarras and crickets in the Amazonian Rainforest
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/410434/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    amazon_insects_01.flac  (from 42.00 s, 11.2 s long)
+    amazon_insects_02.flac  (from 87.50 s, 11.2 s long)

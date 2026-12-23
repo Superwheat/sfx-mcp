@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-airplane. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Interior airplane
+  Author:   ikbenraar
+  Original: https://freesound.org/people/ikbenraar/sounds/133496/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    boeing_777_cabin_01.flac  (from 5.70 s, 28.21 s long)
+
+PlanecabininteriorAirbus320
+  Author:   devy32
+  Original: https://freesound.org/people/devy32/sounds/459372/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    airbus_a320_cabin_01.flac  (from 7.51 s, 12.99 s long)
+
+Aeroplane Ambience 02
+  Author:   TicAshfield
+  Original: https://freesound.org/people/TicAshfield/sounds/245690/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    airplane_cabin_drone_01.flac  (from 1.56 s, 13.46 s long)

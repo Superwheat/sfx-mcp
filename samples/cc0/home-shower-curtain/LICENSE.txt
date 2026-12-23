@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-shower-curtain. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Shower Curtain on Rod
+  Author:   bwarpus99
+  Original: https://freesound.org/people/bwarpus99/sounds/443477/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    curtain_rings_01.flac  (from 2.16 s, 1.79 s long)
+    curtain_rings_02.flac  (from 5.08 s, 1.87 s long)
+
+SHOWER CURTAIN SLIDING
+  Author:   metrostock99
+  Original: https://freesound.org/people/metrostock99/sounds/345102/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    curtain_metal_rungs_01.flac  (from 0.62 s, 1.48 s long)
+
+The Designer's Choice: cu shower curtain old fashioned slide back forth
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    old_curtain_01.flac  (from 3.75 s, 1.86 s long)
+    old_curtain_03.flac  (from 42.40 s, 1.8 s long)
+
+Shower Curtain
+  Author:   gmarchisio
+  Original: https://freesound.org/people/gmarchisio/sounds/168006/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    curtain_pull_01.flac  (from 0.90 s, 1.85 s long)
+    curtain_pull_02.flac  (from 3.60 s, 2.05 s long)

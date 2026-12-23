@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-electric-arc. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Big Tesla coil sound cut
+  Author:   follytowers
+  Original: https://freesound.org/people/follytowers/sounds/362975/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tesla_coil_01.flac  (from 1.00 s, 36.00 s long)
+
+High Voltage Sparks 3x
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/499690/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_voltage_01.flac  (from 31.80 s, 23.20 s long)
+
+sliding discharge 160KV 2
+  Author:   jensfelger
+  Original: https://freesound.org/people/jensfelger/sounds/367458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sliding_discharge_01.flac  (from 0.70 s, 12.90 s long)

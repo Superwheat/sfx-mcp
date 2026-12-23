@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-bells. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Mark Trees/Legacy
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    bar_chimes_down_01.flac  (from 0.00 s, 2.41 s long, windchimes_desc1.wav)
+    bar_chimes_up_01.flac  (from 0.00 s, 2.67 s long, windchimes_asc1.wav)
+    bar_chimes_up_quick_01.flac  (from 0.00 s, 2.67 s long, windchimes_fastAsc1.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Bell Tree - Legacy
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    bell_tree_01.flac  (from 0.00 s, 2.41 s long, bell_tree_scrape3.wav)
+    bell_tree_02.flac  (from 0.00 s, 2.20 s long, bell_tree_scrape1.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Vibraphone/Bowed
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    bowed_vibes_a3_01.flac  (from 0.50 s, 5.50 s long, Vibes_bowed_A2_rr1_Main.wav)
+    bowed_vibes_a5_01.flac  (from 0.50 s, 5.50 s long, Vibes_bowed_A4_rr1_Main.wav)
+    bowed_vibes_d5_01.flac  (from 0.50 s, 2.77 s long, Vibes_bowed_D4_rr1_Main.wav)
+    bowed_vibes_e4_01.flac  (from 0.50 s, 5.06 s long, Vibes_bowed_E3_rr1_Main.wav)
+    bowed_vibes_e6_01.flac  (from 0.00 s, 5.00 s long, Vibes_bowed_E5_rr1_Main.wav)
+    bowed_vibes_g4_01.flac  (from 0.50 s, 2.06 s long, Vibes_bowed_G3_rr1_Main.wav)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Tubular Bells 2
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    tubular_a4_loud_01.flac  (from 0.00 s, 2.86 s long, TB_hit_A4_v4_1.wav)
+    tubular_c4_loud_01.flac  (from 0.00 s, 3.06 s long, TB_hit_C4_v4_1.wav)
+    tubular_c5_loud_01.flac  (from 0.00 s, 3.06 s long, TB_hit_C5_v4_1.wav)
+    tubular_d5_loud_01.flac  (from 0.00 s, 2.86 s long, TB_hit_D5_v4_1.wav)
+    tubular_e4_loud_01.flac  (from 0.00 s, 2.66 s long, TB_hit_E4_v4_1.wav)
+    tubular_f4_loud_01.flac  (from 0.00 s, 1.56 s long, TB_hit_F4_v4_1.wav)
+    tubular_g4_loud_01.flac  (from 0.00 s, 2.66 s long, TB_hit_G4_v4_1.wav)

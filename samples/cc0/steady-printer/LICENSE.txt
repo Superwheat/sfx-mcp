@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-printer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Printer Printing Office Sounds
+  Author:   deleted_user_7146007
+  Original: https://freesound.org/people/deleted_user_7146007/sounds/383879/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    inkjet_b_01.flac  (from 6.50 s, 6.50 s long)
+
+Laser printer
+  Author:   Berwitz
+  Original: https://freesound.org/people/Berwitz/sounds/339490/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    laser_printer_01.flac  (from 0.40 s, 5.50 s long)
+
+ 01 color-printer
+  Author:   von_Gardener
+  Original: https://freesound.org/people/von_Gardener/sounds/473830/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    inkjet_c_01.flac  (from 4.05 s, 4.80 s long)

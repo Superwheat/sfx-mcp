@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-bed-sea. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Seagulls
+  Author:   sinewave1kHz
+  Original: https://freesound.org/people/sinewave1kHz/sounds/202996/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gulls_on_water_01.flac  (from 48.00 s, 11.2 s long)
+    gulls_on_water_02.flac  (from 69.00 s, 11.2 s long)
+
+Seagulls / gaviotas clean wildtrack
+  Author:   Soojay
+  Original: https://freesound.org/people/Soojay/sounds/462462/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gull_colony_01.flac  (from 37.50 s, 11.2 s long)
+    gull_colony_02.flac  (from 22.00 s, 11.2 s long)
+
+Seagulls in Mielno
+  Author:   GirlWithSoundRecorder
+  Original: https://freesound.org/people/GirlWithSoundRecorder/sounds/414672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baltic_beach_gulls_01.flac  (from 14.50 s, 11.2 s long)
+    baltic_beach_gulls_02.flac  (from 38.00 s, 11.2 s long)

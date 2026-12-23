@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-bee. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bee recorded individually  |  Marceline
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/569180/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bee_flight_01.flac  (from 7.30 s, 10.80 s long)
+    bee_flight_02.flac  (from 38.40 s, 10.40 s long)
+    bee_landing_01.flac  (from 31.20 s, 2.45 s long)
+    bee_short_flights_01.flac  (from 0.35 s, 4.80 s long)
+    bee_flight_03.flac  (from 13.55 s, 7.05 s long)
+
+Bee recorded individually  |  Paulette
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/568703/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bee_takeoffs_01.flac  (from 83.20 s, 5.65 s long)
+    bee_takeoffs_02.flac  (from 61.05 s, 5.95 s long)
+    bee_takeoffs_03.flac  (from 27.35 s, 6.60 s long)
+
+Bee recorded individually | Isadora
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/584510/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bee_long_flight_01.flac  (from 50.25 s, 7.85 s long)
+    bee_long_flight_02.flac  (from 84.85 s, 7.25 s long)
+    bee_take_off_and_land_01.flac  (from 81.55 s, 2.55 s long)

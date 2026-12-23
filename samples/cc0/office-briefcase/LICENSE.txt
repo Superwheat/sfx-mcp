@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-briefcase. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+briefcase locks
+  Author:   xyzr_kx
+  Original: https://freesound.org/people/xyzr_kx/sounds/156649/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    case_latch_open_01.flac  (from 0.95 s, 0.40 s long)
+    case_latch_open_02.flac  (from 10.24 s, 0.46 s long)
+    case_latch_open_03.flac  (from 18.69 s, 0.46 s long)
+    case_latch_close_01.flac  (from 4.35 s, 0.50 s long)
+    case_latch_close_02.flac  (from 13.70 s, 0.55 s long)
+
+Briefcase Open & Close 2
+  Author:   kayasavas87
+  Original: https://freesound.org/people/kayasavas87/sounds/70754/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    briefcase_open_01.flac  (from 4.39 s, 1.76 s long)
+    briefcase_latch_01.flac  (from 5.04 s, 0.41 s long)
+    briefcase_latch_02.flac  (from 5.49 s, 0.51 s long)
+    briefcase_shut_01.flac  (from 12.06 s, 0.54 s long)
+    briefcase_latch_03.flac  (from 12.78 s, 0.82 s long)
+    briefcase_latch_04.flac  (from 14.10 s, 1.05 s long)
+
+Briefcase Latch close
+  Author:   bcginn
+  Original: https://freesound.org/people/bcginn/sounds/185715/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    case_snap_shut_01.flac  (from 1.44 s, 0.36 s long)
+    case_snap_shut_02.flac  (from 3.14 s, 0.24 s long)
+    case_snap_shut_03.flac  (from 3.38 s, 0.31 s long)
+    case_snap_shut_04.flac  (from 5.29 s, 0.33 s long)
+    case_snap_shut_05.flac  (from 7.06 s, 0.34 s long)
+    case_snap_shut_06.flac  (from 9.34 s, 0.41 s long)
+    case_snap_shut_07.flac  (from 11.15 s, 0.30 s long)

@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-press. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+paper cutter machine newspaper hydraulic or air pressure mechanical 4 cuts
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/405011/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hydraulic_paper_cutter_cut_01.flac  (from 0.44 s, 2.75 s long)
+    hydraulic_paper_cutter_cut_02.flac  (from 15.23 s, 2.85 s long)
+    hydraulic_paper_cutter_cut_03.flac  (from 43.45 s, 2.85 s long)
+    hydraulic_paper_cutter_cut_04.flac  (from 60.52 s, 2.7 s long)
+
+Punch Press, 20 Ton, Clip1
+  Author:   dnewtonjr
+  Original: https://freesound.org/people/dnewtonjr/sounds/232597/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    punch_press_stroke_01.flac  (from 10.80 s, 1.75 s long)
+    punch_press_stroke_02.flac  (from 13.44 s, 1.75 s long)
+    punch_press_stroke_03.flac  (from 16.00 s, 1.75 s long)
+
+Trash Compactor
+  Author:   SARGENT_SOUND
+  Original: https://freesound.org/people/SARGENT_SOUND/sounds/430963/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trash_compactor_crushing_01.flac  (from 13.00 s, 6 s long)
+
+081006 baler
+  Author:   yawfle
+  Original: https://freesound.org/people/yawfle/sounds/61319/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cardboard_baler_pressing_01.flac  (from 24.40 s, 3.2 s long)
+    cardboard_baler_clank_01.flac  (from 42.90 s, 0.6 s long)
+
+TrashCompactor
+  Author:   paradigmsomehow
+  Original: https://freesound.org/people/paradigmsomehow/sounds/126333/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trash_compactor_kick_01.flac  (from 24.67 s, 1.4 s long)

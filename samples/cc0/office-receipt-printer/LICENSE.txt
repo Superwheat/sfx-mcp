@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-receipt-printer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Thermal Receipt Print & Cut
+  Author:   twisterad3
+  Original: https://freesound.org/people/twisterad3/sounds/413838/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    receipt_print_and_cut_01.flac  (from 0.01 s, 1.59 s long)
+
+The Designer's Choice: 1133-cu-uspo-register-receipt-printout
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    receipt_printout_01.flac  (from 0.25 s, 1.83 s long)
+
+Receipt Printer 01
+  Author:   thepodcastdoctor
+  Original: https://freesound.org/people/thepodcastdoctor/sounds/476011/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pharmacy_receipt_01.flac  (from 0.30 s, 2.69 s long)

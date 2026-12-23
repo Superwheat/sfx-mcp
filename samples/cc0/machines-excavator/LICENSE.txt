@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-excavator. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Excavator
+  Author:   eZZin
+  Original: https://freesound.org/people/eZZin/sounds/606942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    excavator_digs_sand_01.flac  (from 11.51 s, 18.89 s long)
+
+Metall clapping
+  Author:   eZZin
+  Original: https://freesound.org/people/eZZin/sounds/606949/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    excavator_bucket_shaken_01.flac  (from 0.02 s, 2.60 s long)
+
+Excavator work
+  Author:   Ohrwurm
+  Original: https://freesound.org/people/Ohrwurm/sounds/68471/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    excavator_bucket_scrapes_01.flac  (from 74.00 s, 3.40 s long)
+    excavator_works_on_site_01.flac  (from 3.86 s, 11.31 s long)
+    excavator_works_on_site_02.flac  (from 42.80 s, 12.30 s long)
+
+JCB Bucket Rattling
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340733/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    excavator_bucket_rattled_01.flac  (from 2.65 s, 4.95 s long)
+
+contruction digger front loader shovel movement metal rattle India
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451349/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    loader_shovel_rattles_01.flac  (from 5.50 s, 2.00 s long)

@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-jet-pass. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Eurofighter at Dunsfold 2009
+  Author:   tc@guildburys
+  Original: https://freesound.org/people/tc@guildburys/sounds/78559/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eurofighter_pass_01.flac  (from 6.80 s, 5.9 s long)
+    eurofighter_pass_02.flac  (from 25.80 s, 5.9 s long)
+    eurofighter_pass_03.flac  (from 50.20 s, 5.9 s long)
+
+JM TRANSPORT EXT Aircraft 01a - Tiger F5e - Pass by fast
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien%20Matthey/sounds/162681/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tiger_f5_pass_01.flac  (from 0.60 s, 5.95 s long)
+
+F18 Super Hornet Fly Over
+  Author:   Pack489
+  Original: https://freesound.org/people/Pack489/sounds/203546/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    f18_flyover_01.flac  (from 0.40 s, 5.9 s long)
+
+F16 takeoff 3
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/276290/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    f16_take_off_01.flac  (from 5.20 s, 5.9 s long)
+
+High speed pass by US Navy FA/18 Super Hornet fighter jets
+  Author:   PostProdDog
+  Original: https://freesound.org/people/PostProdDog/sounds/581097/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    f18_high_speed_pass_01.flac  (from 9.60 s, 5.95 s long)

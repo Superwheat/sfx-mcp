@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-wipers. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: cu windshield wipers exterior
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    wipers_on_wet_glass_outside_01.flac  (from 0.00 s, 7.25 s long)
+
+car windshield wipers seamless loop 3 slowest squeakier
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50904/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dry_wipers_squeak_01.flac  (from 1.14 s, 5.25 s long)
+
+Windshield wipers car 190419
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574561/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    hyundai_wipers_fast_01.flac  (from 42.81 s, 9.23 s long)

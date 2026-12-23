@@ -1,0 +1,75 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-football. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Playing with soccer ball
+  Author:   Kiano.ow
+  Original: https://freesound.org/people/Kiano.ow/sounds/594142/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kick_a1.flac  (from 0.98 s, 0.13 s long)
+    kick_a2.flac  (from 5.24 s, 0.3 s long)
+    touch_a1.flac  (from 5.57 s, 0.24 s long)
+
+190127 0770 chutes bola na rede
+  Author:   brudelarge
+  Original: https://freesound.org/people/brudelarge/sounds/503079/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kick_b1.flac  (from 28.46 s, 0.5 s long)
+    kick_b2.flac  (from 35.94 s, 0.6 s long)
+    kick_b3.flac  (from 49.47 s, 0.35 s long)
+    kick_b4.flac  (from 53.72 s, 0.32 s long)
+    kick_b5.flac  (from 63.61 s, 0.26 s long)
+    kick_b6.flac  (from 68.42 s, 0.22 s long)
+    kick_b7.flac  (from 74.92 s, 0.4 s long)
+    kick_b8.flac  (from 89.75 s, 0.3 s long)
+    kick_b9.flac  (from 98.72 s, 0.34 s long)
+    net_b2.flac  (from 36.09 s, 0.55 s long)
+    net_b5.flac  (from 63.86 s, 0.62 s long)
+    net_b8.flac  (from 89.95 s, 0.9 s long)
+    net_b9.flac  (from 98.98 s, 0.6 s long)
+    kick_b0.flac  (from 13.42 s, 0.6 s long)
+    kick_b10.flac  (from 7.57 s, 0.45 s long)
+
+Soccer Kick
+  Author:   musita182
+  Original: https://freesound.org/people/musita182/sounds/261267/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kick_c1.flac  (from 0.05 s, 0.25 s long)
+
+Ball Kick
+  Author:   Nicolas4677
+  Original: https://freesound.org/people/Nicolas4677/sounds/446639/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kick_d1.flac  (from 0.05 s, 0.26 s long)
+
+Kicking the ball
+  Author:   14FPanskaBubik_Lukas
+  Original: https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418552/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hall_kick_e1.flac  (from 0.83 s, 0.4 s long)
+
+SoccerBallKick
+  Author:   purchasing102
+  Original: https://freesound.org/people/purchasing102/sounds/521825/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    drop_f1.flac  (from 0.55 s, 0.4 s long)
+    drop_f2.flac  (from 1.94 s, 0.4 s long)
+    drop_f3.flac  (from 4.96 s, 0.3 s long)
+    drop_f4.flac  (from 7.81 s, 0.3 s long)
+    drop_f5.flac  (from 9.03 s, 0.3 s long)
+    drop_f6.flac  (from 10.37 s, 0.4 s long)
+    drop_f7.flac  (from 13.08 s, 0.35 s long)

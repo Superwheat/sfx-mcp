@@ -1,0 +1,57 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-frog. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Green frog, croaking
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/188195/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    green_frog_croaks_01.flac  (from 2.30 s, 1.70 s long)
+    green_frog_croaks_02.flac  (from 4.06 s, 1.39 s long)
+    green_frog_croaks_03.flac  (from 6.86 s, 1.47 s long)
+    green_frog_croaks_04.flac  (from 8.33 s, 1.02 s long)
+    green_frog_croaks_05.flac  (from 11.30 s, 1.25 s long)
+    green_frog_croaks_06.flac  (from 12.66 s, 1.64 s long)
+    green_frog_croaks_07.flac  (from 18.38 s, 1.37 s long)
+    green_frog_croaks_08.flac  (from 25.88 s, 0.92 s long)
+
+Coqui
+  Author:   dashatron
+  Original: https://freesound.org/people/dashatron/sounds/191524/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coqui_call_01.flac  (from 0.36 s, 0.94 s long)
+
+Frog Croaking (UK Common Frog)
+  Author:   shaunhillyard
+  Original: https://freesound.org/people/shaunhillyard/sounds/532235/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    common_frog_croak_01.flac  (from 11.30 s, 2.30 s long)
+    common_frog_croak_02.flac  (from 21.25 s, 2.35 s long)
+    common_frog_croak_03.flac  (from 34.20 s, 1.00 s long)
+    common_frog_croak_04.flac  (from 5.10 s, 1.00 s long)
+
+Pobblebonk (Eastern Banjo Frog) Call
+  Author:   volition74
+  Original: https://freesound.org/people/volition74/sounds/512774/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    banjo_frog_bonk_01.flac  (from 1.36 s, 0.69 s long)
+    banjo_frog_bonk_02.flac  (from 6.10 s, 0.75 s long)
+
+frog quak
+  Author:   katzlbt
+  Original: https://freesound.org/people/katzlbt/sounds/361117/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pond_frog_quak_01.flac  (from 0.00 s, 0.79 s long)
+    pond_frog_quak_02.flac  (from 0.96 s, 0.42 s long)

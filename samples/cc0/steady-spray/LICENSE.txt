@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-spray. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+spray can
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/476839/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    aerosol_01.flac  (from 7.95 s, 2.75 s long)
+
+Hairspray
+  Author:   grizzlypwn
+  Original: https://freesound.org/people/grizzlypwn/sounds/347943/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hairspray_01.flac  (from 8.75 s, 3.75 s long)
+
+paint in spray
+  Author:   lukebadluck
+  Original: https://freesound.org/people/lukebadluck/sounds/339120/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spray_painting_01.flac  (from 63.20 s, 7.70 s long)

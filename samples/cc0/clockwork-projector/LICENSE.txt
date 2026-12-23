@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-projector. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Eumig S931 Super8 Projector
+  Author:   StefanoPTesta
+  Original: https://freesound.org/people/StefanoPTesta/sounds/447884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    super8_projector_01.flac  (from 10.00 s, 13 s long)
+    super8_projector_start_01.flac  (from 1.05 s, 5 s long)
+    super8_projector_stop_01.flac  (from 153.00 s, 6.4 s long)
+
+Proyector16mm-1
+  Author:   espectral
+  Original: https://freesound.org/people/espectral/sounds/31020/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    projector_16mm_01.flac  (from 0.05 s, 8.8 s long)
+
+Cine Projector
+  Author:   James2nd
+  Original: https://freesound.org/people/James2nd/sounds/351529/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cine_projector_running_01.flac  (from 20.00 s, 13 s long)
+
+Film Projector - Long Run with Finish
+  Author:   Stefan021
+  Original: https://freesound.org/people/Stefan021/sounds/412145/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    film_projector_running_01.flac  (from 67.00 s, 12 s long)
+    film_projector_film_end_01.flac  (from 88.40 s, 3.6 s long)

@@ -1,0 +1,153 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-pencil. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: 1585-cu-pencil-snap-in-half
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    pencil_snap_01.flac  (from 0.02 s, 0.40 s long)
+
+The Designer's Choice: 1586-cu-pencil-snap
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    pencil_snap_02.flac  (from 0.01 s, 0.11 s long)
+
+The Designer's Choice: 1597-pencil-sharpener-manual-sharpening-pencil
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    hand_sharpener_twists_01.flac  (from 0.11 s, 0.89 s long)
+    hand_sharpener_twists_02.flac  (from 1.06 s, 1.74 s long)
+
+Mechanical Pencil Sharpener
+  Author:   deleted_user_7146007
+  Original: https://freesound.org/people/deleted_user_7146007/sounds/383790/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crank_sharpener_01.flac  (from 12.48 s, 3.02 s long)
+    crank_sharpener_02.flac  (from 6.40 s, 2.95 s long)
+    crank_sharpener_03.flac  (from 2.30 s, 4.10 s long)
+
+The Designer's Choice: 1162-cu-pencil-sharpener-mechanical-hand-crank
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    crank_sharpener_04.flac  (from 43.70 s, 1.60 s long)
+    crank_sharpener_05.flac  (from 45.78 s, 2.32 s long)
+    crank_sharpener_06.flac  (from 48.70 s, 3.50 s long)
+
+ElectricPencilSharpner
+  Author:   klakmart
+  Original: https://freesound.org/people/klakmart/sounds/108267/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_01.flac  (from 0.45 s, 2.40 s long)
+    electric_sharpener_02.flac  (from 6.08 s, 1.63 s long)
+    electric_sharpener_03.flac  (from 7.75 s, 1.67 s long)
+
+Electric Pencil Sharpener
+  Author:   Douglas711
+  Original: https://freesound.org/people/Douglas711/sounds/506353/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_04.flac  (from 0.10 s, 1.90 s long)
+    electric_sharpener_05.flac  (from 2.40 s, 2.30 s long)
+    electric_sharpener_06.flac  (from 4.98 s, 2.52 s long)
+
+breaking a pencil
+  Author:   an_na_ba_na_na
+  Original: https://freesound.org/people/an_na_ba_na_na/sounds/486374/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_break_01.flac  (from 2.28 s, 0.57 s long)
+
+pencil snap 2
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/476830/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_break_02.flac  (from 2.04 s, 0.38 s long)
+
+Breaking a Pencil Twig Stick
+  Author:   deleted_user_7146007
+  Original: https://freesound.org/people/deleted_user_7146007/sounds/383721/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_break_03.flac  (from 4.08 s, 0.42 s long)
+    pencil_break_creak_01.flac  (from 3.84 s, 0.66 s long)
+
+pencilsnap
+  Author:   Reitanna
+  Original: https://freesound.org/people/Reitanna/sounds/215382/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_break_rough_01.flac  (from 0.14 s, 0.17 s long)
+
+Pencil Sharpener
+  Author:   jon.k.clancy
+  Original: https://freesound.org/people/jon.k.clancy/sounds/402938/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_small_01.flac  (from 0.80 s, 2.50 s long)
+
+clicking mechanical pencil
+  Author:   boyscontentclub
+  Original: https://freesound.org/people/boyscontentclub/sounds/521592/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mechanical_pencil_click_01.flac  (from 0.13 s, 0.32 s long)
+    mechanical_pencil_click_02.flac  (from 0.85 s, 0.30 s long)
+    mechanical_pencil_click_03.flac  (from 1.57 s, 0.26 s long)
+    mechanical_pencil_click_04.flac  (from 2.20 s, 0.24 s long)
+    mechanical_pencil_click_05.flac  (from 3.64 s, 0.25 s long)
+    mechanical_pencil_click_06.flac  (from 5.33 s, 0.27 s long)
+
+pencil sharpener
+  Author:   an_na_ba_na_na
+  Original: https://freesound.org/people/an_na_ba_na_na/sounds/486381/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_start_a_01.flac  (from 1.31 s, 2.39 s long)
+    electric_sharpener_end_a_01.flac  (from 4.20 s, 1.40 s long)
+
+pencil sharpener
+  Author:   buzbe20
+  Original: https://freesound.org/people/buzbe20/sounds/389763/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_start_b_01.flac  (from 1.68 s, 2.42 s long)
+    electric_sharpener_start_b_02.flac  (from 6.88 s, 2.42 s long)
+    electric_sharpener_end_b_01.flac  (from 4.20 s, 2.15 s long)
+    electric_sharpener_end_b_02.flac  (from 12.00 s, 2.20 s long)
+
+pencil sharpener
+  Author:   xyzr_kx
+  Original: https://freesound.org/people/xyzr_kx/sounds/11737/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_sharpener_start_c_01.flac  (from 0.01 s, 2.69 s long)
+    electric_sharpener_end_c_01.flac  (from 5.00 s, 2.10 s long)

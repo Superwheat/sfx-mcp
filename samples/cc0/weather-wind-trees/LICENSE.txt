@@ -1,0 +1,31 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: weather-wind-trees. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Silencyo CC Wind Mistral Strong pine trees
+  Author:   silencyo
+  Original: https://freesound.org/people/silencyo/sounds/81797/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wind_pines_mistral_01.flac  (from 7.50 s, 18.5 s long)
+
+Wind in a tree, close to the foliage
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/167434/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wind_poplar_leaves_01.flac  (from 10.90 s, 18.5 s long)
+    wind_poplar_leaves_02.flac  (from 31.70 s, 18.5 s long)
+
+Wind, outside, trees, leaves, gusts, winter, cold, 77mel, 11
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/577334/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wind_dry_leaves_01.flac  (from 8.40 s, 15.2 s long)
+    wind_dry_leaves_02.flac  (from 45.90 s, 15.2 s long)

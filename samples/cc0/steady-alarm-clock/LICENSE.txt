@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-alarm-clock. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+alarm clock
+  Author:   hookhead
+  Original: https://freesound.org/people/hookhead/sounds/13613/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    alarm_clock_a_01.flac  (from 0.10 s, 7.80 s long)
+
+Alarm clock ring
+  Author:   naturenotesuk
+  Original: https://freesound.org/people/naturenotesuk/sounds/432063/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    alarm_clock_b_01.flac  (from 1.00 s, 10.00 s long)
+
+alarmClock-bell-ringing-clear-windingDown-000212 0029S3 D 095-099 031-042
+  Author:   Gerent
+  Original: https://freesound.org/people/Gerent/sounds/558727/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    alarm_clock_c_01.flac  (from 0.90 s, 9.30 s long)

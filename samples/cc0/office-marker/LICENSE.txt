@@ -1,0 +1,89 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-marker. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+bb - Books, Paper, Writing (Jan 2021): Thicc Tip Cap 1.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    marker_cap_on_01.flac  (from 1.02 s, 0.31 s long)
+    marker_cap_off_01.flac  (from 0.00 s, 0.11 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Thicc Tip Cap 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    marker_cap_on_02.flac  (from 0.91 s, 0.18 s long)
+    marker_cap_off_02.flac  (from 0.00 s, 0.18 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Pen Cap Clicks 1.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    pen_cap_on_01.flac  (from 0.88 s, 0.32 s long)
+    pen_cap_on_03.flac  (from 0.13 s, 0.29 s long)
+    pen_cap_edge_01.flac  (from 0.75 s, 0.13 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Pen Cap Clicks 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    pen_cap_on_02.flac  (from 0.92 s, 0.26 s long)
+    pen_cap_on_04.flac  (from 0.16 s, 0.18 s long)
+    pen_cap_edge_02.flac  (from 0.76 s, 0.14 s long)
+
+The Designer's Choice: 1587-mcu-highlighter-cap-off-highlight-cap-on
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    highlighter_cap_on_01.flac  (from 8.61 s, 0.29 s long)
+
+The Designer's Choice: 1600-permanent-marker-top-open-close
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    permanent_marker_cap_01.flac  (from 3.31 s, 0.31 s long)
+    permanent_marker_cap_02.flac  (from 5.62 s, 0.22 s long)
+    permanent_marker_cap_03.flac  (from 34.83 s, 0.27 s long)
+    permanent_marker_cap_04.flac  (from 37.97 s, 0.25 s long)
+    permanent_marker_cap_05.flac  (from 44.56 s, 0.24 s long)
+    permanent_marker_cap_06.flac  (from 25.11 s, 0.25 s long)
+
+The Designer's Choice: 1596-pen-top-open
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    pen_top_off_01.flac  (from 0.00 s, 0.23 s long)
+
+Putting on a marker lid
+  Author:   ryanharding95
+  Original: https://freesound.org/people/ryanharding95/sounds/272451/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    marker_lid_on_01.flac  (from 0.41 s, 0.31 s long)
+
+Marker Cap Click
+  Author:   vmgraw
+  Original: https://freesound.org/people/vmgraw/sounds/235616/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    highlighter_click_off_01.flac  (from 0.43 s, 0.47 s long)
+    highlighter_click_on_01.flac  (from 2.95 s, 0.35 s long)

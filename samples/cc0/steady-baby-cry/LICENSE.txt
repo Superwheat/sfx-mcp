@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-baby-cry. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Crying newborn baby child 3
+  Author:   the_yura
+  Original: https://freesound.org/people/the_yura/sounds/211527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    newborn_crying_01.flac  (from 3.00 s, 26.50 s long)
+
+01 baby crying hard and long
+  Author:   PickleJones
+  Original: https://freesound.org/people/PickleJones/sounds/151080/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baby_wailing_01.flac  (from 22.00 s, 37.00 s long)
+
+JM HUMAN Baby 01c - Crying
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien%20Matthey/sounds/167077/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baby_upset_01.flac  (from 7.00 s, 17.50 s long)

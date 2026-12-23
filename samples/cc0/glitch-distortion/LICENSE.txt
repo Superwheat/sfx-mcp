@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-distortion. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    digital_distortion_001.flac  (UIGlitch_Distortion 001_VZ_GN.wav, from 0.00 s, 1.57 s long)
+    digital_distortion_002.flac  (UIGlitch_Distortion 002_VZ_GN.wav, from 0.00 s, 0.47 s long)
+    digital_distortion_003.flac  (UIGlitch_Distortion 003_VZ_GN.wav, from 0.00 s, 0.65 s long)
+    digital_distortion_004.flac  (UIGlitch_Distortion 004_VZ_GN.wav, from 0.00 s, 0.96 s long)
+    digital_distortion_005.flac  (UIGlitch_Distortion 005_VZ_GN.wav, from 0.00 s, 0.76 s long)
+    digital_distortion_006.flac  (UIGlitch_Distortion 006_VZ_GN.wav, from 0.00 s, 1.15 s long)
+    digital_distortion_007.flac  (UIGlitch_Distortion 007_VZ_GN.wav, from 0.00 s, 0.72 s long)
+    digital_distortion_009.flac  (UIGlitch_Distortion 009_VZ_GN.wav, from 0.00 s, 1.11 s long)
+    digital_distortion_012.flac  (UIGlitch_Distortion 012_VZ_GN.wav, from 0.00 s, 1.02 s long)
+    digital_distortion_013.flac  (UIGlitch_Distortion 013_VZ_GN.wav, from 0.00 s, 0.74 s long)
+    digital_distortion_014.flac  (UIGlitch_Distortion 014_VZ_GN.wav, from 0.00 s, 1.38 s long)
+    digital_distortion_015.flac  (UIGlitch_Distortion 015_VZ_GN.wav, from 0.00 s, 0.41 s long)
+    digital_distortion_016.flac  (UIGlitch_Distortion 016_VZ_GN.wav, from 0.00 s, 0.43 s long)
+    digital_distortion_017.flac  (UIGlitch_Distortion 017_VZ_GN.wav, from 0.00 s, 0.41 s long)
+    digital_distortion_018.flac  (UIGlitch_Distortion 018_VZ_GN.wav, from 0.00 s, 0.2 s long)
+    digital_distortion_019.flac  (UIGlitch_Distortion 019_VZ_GN.wav, from 0.00 s, 0.55 s long)
+    digital_distortion_020.flac  (UIGlitch_Distortion 020_VZ_GN.wav, from 0.00 s, 0.51 s long)
+    digital_distortion_021.flac  (UIGlitch_Distortion 021_VZ_GN.wav, from 0.00 s, 1.34 s long)
+    digital_distortion_022.flac  (UIGlitch_Distortion 022_VZ_GN.wav, from 0.00 s, 0.9 s long)
+    digital_distortion_023.flac  (UIGlitch_Distortion 023_VZ_GN.wav, from 0.00 s, 0.7 s long)

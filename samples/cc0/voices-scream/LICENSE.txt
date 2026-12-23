@@ -1,0 +1,80 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-scream. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Groans and Screams
+  Author:   waxsocks
+  Original: https://freesound.org/people/waxsocks/sounds/255322/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_q1_scream_01.flac  (from 9.37 s, 0.68 s long)
+    man_q1_scream_02.flac  (from 32.15 s, 0.81 s long)
+    man_q1_scream_03.flac  (from 25.26 s, 1.09 s long)
+    man_q1_scream_04.flac  (from 20.88 s, 1.08 s long)
+
+male scream pain torture
+  Author:   martian
+  Original: https://freesound.org/people/martian/sounds/530471/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_m_scream_01.flac  (from 4.45 s, 0.83 s long)
+    man_m_scream_02.flac  (from 7.23 s, 1.64 s long)
+    man_m_scream_03.flac  (from 2.97 s, 1.28 s long)
+    man_m_scream_04.flac  (from 13.83 s, 1.30 s long)
+    man_m_scream_05.flac  (from 25.01 s, 1.17 s long)
+    man_m_scream_06.flac  (from 22.79 s, 1.74 s long)
+    man_m_scream_07.flac  (from 1.21 s, 0.60 s long)
+
+Zisa, Pain, Scream, Scared, Extreme, Hysteric 6
+  Author:   hisoul
+  Original: https://freesound.org/people/hisoul/sounds/520272/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_h_scream_01.flac  (from 0.01 s, 1.62 s long)
+
+Man screaming
+  Author:   Archeos
+  Original: https://freesound.org/people/Archeos/sounds/325548/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_h1_scream_01.flac  (from 1.07 s, 1.96 s long)
+    man_h1_scream_02.flac  (from 4.66 s, 2.37 s long)
+    man_h1_scream_03.flac  (from 19.18 s, 2.72 s long)
+    man_h1_scream_04.flac  (from 24.50 s, 2.60 s long)
+    man_h1_scream_05.flac  (from 10.33 s, 1.88 s long)
+
+Jeanette Four Screams
+  Author:   Vampirella17
+  Original: https://freesound.org/people/Vampirella17/sounds/82419/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_y1_scream_01.flac  (from 11.28 s, 1.25 s long)
+    woman_y1_scream_02.flac  (from 0.65 s, 1.41 s long)
+
+Female Scream
+  Author:   CalGre
+  Original: https://freesound.org/people/CalGre/sounds/467126/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_z_scream_01.flac  (from 0.51 s, 1.20 s long)
+
+woman screaming of fear
+  Author:   Ramston
+  Original: https://freesound.org/people/Ramston/sounds/319258/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_u_scream_01.flac  (from 1.50 s, 0.70 s long)
+    woman_u_scream_02.flac  (from 2.57 s, 0.60 s long)
+    woman_u_scream_03.flac  (from 3.67 s, 0.54 s long)
+    woman_u_scream_04.flac  (from 5.49 s, 0.41 s long)
+    woman_u_scream_05.flac  (from 7.72 s, 0.36 s long)
+    woman_u_scream_06.flac  (from 11.02 s, 0.41 s long)

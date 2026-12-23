@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-pass-by. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Steam-Train Molli passes through without whistle
+  Author:   7z7
+  Original: https://freesound.org/people/7z7/sounds/277497/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pass_narrow_gauge_01.flac  (from 19.00 s, 12.00 s long)
+
+Steam Train Engine Pass (Stereo)
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/470646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pass_close_chuffs_01.flac  (from 62.70 s, 7.80 s long)
+
+191108 - Flying Scotsman edit
+  Author:   sazman
+  Original: https://freesound.org/people/sazman/sounds/494373/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pass_flying_scotsman_01.flac  (from 3.50 s, 11.00 s long)
+
+Recording - Steam Train moving past
+  Author:   Dan_AudioFile
+  Original: https://freesound.org/people/Dan_AudioFile/sounds/574786/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pass_slow_01.flac  (from 15.00 s, 13.00 s long)
+
+TRNElec Passby Regional French Train TER At High Speed Close Up Pierre Marie Blind Schoeps MS
+  Author:   PierreBl
+  Original: https://freesound.org/people/PierreBl/sounds/569650/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    express_pass_close_01.flac  (from 3.60 s, 16.00 s long)
+
+Train passing really close in Romania, Bacau
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/237470/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    passenger_pass_close_01.flac  (from 14.00 s, 13.50 s long)
+
+train pass by
+  Author:   sinewave1kHz
+  Original: https://freesound.org/people/sinewave1kHz/sounds/202924/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wagons_pass_clacking_01.flac  (from 35.00 s, 15.00 s long)
+
+Freight train No.2 / Pociąg towarowy nr
+  Author:   alexdarek
+  Original: https://freesound.org/people/alexdarek/sounds/583859/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    freight_pass_heavy_01.flac  (from 12.00 s, 16.00 s long)
+
+2nd Half of a Freight Train
+  Author:   Walter_Odington
+  Original: https://freesound.org/people/Walter_Odington/sounds/26209/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    freight_tail_passes_01.flac  (from 8.00 s, 18.00 s long)
+
+Merchandise train passing really close in Romania
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/237947/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    goods_train_pass_close_01.flac  (from 12.30 s, 16.20 s long)

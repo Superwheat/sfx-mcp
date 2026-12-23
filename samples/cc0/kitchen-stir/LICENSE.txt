@@ -1,0 +1,43 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-stir. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cup Stir Making Tea
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/322393/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stirring_tea_01.flac  (from 0.65 s, 3.7 s long)
+    spoon_taps_on_cup_01.flac  (from 4.79 s, 0.91 s long)
+
+Stirring in a Mug
+  Author:   SebastianBuitrago+
+  Original: https://freesound.org/people/SebastianBuitrago+/sounds/626322/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stirring_in_mug_01.flac  (from 19.62 s, 4.38 s long)
+    stirring_in_mug_02.flac  (from 32.55 s, 3.95 s long)
+    spoon_taps_on_mug_01.flac  (from 26.86 s, 1.14 s long)
+
+Stir mug
+  Author:   D4XX
+  Original: https://freesound.org/people/D4XX/sounds/541606/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    quick_stir_in_mug_01.flac  (from 0.15 s, 2.25 s long)
+    quick_stir_in_mug_02.flac  (from 2.44 s, 2.31 s long)
+    quick_stir_in_mug_03.flac  (from 3.12 s, 2.48 s long)
+
+Tea Stir
+  Author:   sidequesting
+  Original: https://freesound.org/people/sidequesting/sounds/494083/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tea_stir_and_taps_01.flac  (from 0.54 s, 3.16 s long)
+    tea_stir_and_taps_02.flac  (from 5.05 s, 3.9 s long)

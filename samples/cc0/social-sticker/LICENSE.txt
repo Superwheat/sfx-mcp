@@ -1,0 +1,65 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-sticker. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+SFX STICKERRIPPER fabric 13.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590317/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_fabric_01.flac  (from 0.00 s, 0.50 s long)
+
+SFX STICKERRIPPER foil 34.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_foil_01.flac  (from 0.06 s, 0.69 s long)
+
+SFX STICKERRIPPER multipleFingers 04.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590379/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_fingers_01.flac  (from 0.05 s, 0.31 s long)
+
+SFX STICKERRIPPER palm 05.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590415/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_palm_01.flac  (from 0.05 s, 0.40 s long)
+
+SFX STICKERRIPPER thumb 09.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590433/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_thumb_01.flac  (from 0.02 s, 0.24 s long)
+
+SFX STICKERRIPPER docket 22.
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/590296/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    sticker_rip_paper_01.flac  (from 0.00 s, 0.36 s long)
+
+Peeling Off Protective Film.
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/555695/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    film_peel_fast_01.flac  (from 4.98 s, 0.87 s long)
+    film_peel_ticks_01.flac  (from 3.42 s, 0.43 s long)
+    film_peel_ticks_02.flac  (from 8.90 s, 0.95 s long)
+    film_peel_long_01.flac  (from 13.60 s, 2.00 s long)
+    film_peel_01.flac  (from 0.55 s, 1.05 s long)

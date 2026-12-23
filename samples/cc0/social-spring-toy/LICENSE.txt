@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-spring-toy. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: jack in the box pop open.
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, per the collection page
+  Fetched:  the Internet Archive (FLAC)
+  Files:
+    jack_in_the_box_pop_01.flac  (from 0.00 s of 1801-cu-jack-in-the-box-pop-open.flac, 1.00 s long)
+
+The Designer's Choice: slinky slink.
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, per the collection page
+  Fetched:  the Internet Archive (FLAC)
+  Files:
+    slinky_slink_01.flac  (from 0.42 s of 1772-cu-slinky-slink.flac, 0.78 s long)
+    slinky_slink_02.flac  (from 1.72 s of 1772-cu-slinky-slink.flac, 0.72 s long)
+
+The Designer's Choice: single squeak.
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, per the collection page
+  Fetched:  the Internet Archive (FLAC)
+  Files:
+    rubber_squeak_01.flac  (from 0.00 s of 1807-cu-single-squeak.flac, 0.42 s long)
+
+The Designer's Choice: squeeze squeaking.
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, per the collection page
+  Fetched:  the Internet Archive (FLAC)
+  Files:
+    squeeze_squeak_01.flac  (from 0.00 s of 1810-cu-squeeze-squeaking-03.flac, 0.27 s long)
+    squeeze_squeak_02.flac  (from 0.60 s of 1810-cu-squeeze-squeaking-03.flac, 0.30 s long)
+    squeeze_squeak_03.flac  (from 1.17 s of 1810-cu-squeeze-squeaking-03.flac, 0.39 s long)
+    squeeze_squeak_04.flac  (from 3.03 s of 1810-cu-squeeze-squeaking-03.flac, 0.27 s long)
+    squeeze_squeak_05.flac  (from 3.44 s of 1810-cu-squeeze-squeaking-03.flac, 0.26 s long)
+    squeeze_squeak_06.flac  (from 4.87 s of 1810-cu-squeeze-squeaking-03.flac, 0.41 s long)
+    squeeze_squeak_07.flac  (from 7.92 s of 1810-cu-squeeze-squeaking-03.flac, 0.22 s long)

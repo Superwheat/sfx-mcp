@@ -1,0 +1,50 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-cape. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Fabric Flap.
+  Author:   akennedybrewer
+  Original: https://freesound.org/people/akennedybrewer/sounds/389170/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cotton_flap_01.flac  (from 0.09 s, 0.51 s long)
+
+Fabric flap 1.
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475441/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fabric_flap_01.flac  (from 3.79 s, 0.41 s long)
+    fabric_flap_02.flac  (from 7.14 s, 0.44 s long)
+    fabric_flap_03.flac  (from 8.40 s, 0.45 s long)
+    fabric_flap_04.flac  (from 13.03 s, 0.52 s long)
+    fabric_flap_05.flac  (from 18.96 s, 0.44 s long)
+    fabric_flap_06.flac  (from 46.53 s, 0.57 s long)
+    fabric_flap_07.flac  (from 48.04 s, 0.71 s long)
+
+CLOTH Towel Shack.
+  Author:   JonnyRuss01
+  Original: https://freesound.org/people/JonnyRuss01/sounds/478192/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    towel_flap_01.flac  (from 0.51 s, 0.64 s long)
+    towel_flap_02.flac  (from 6.82 s, 0.63 s long)
+    towel_flap_03.flac  (from 9.06 s, 0.54 s long)
+    towel_flap_04.flac  (from 14.70 s, 0.60 s long)
+
+Fabric flaps.
+  Author:   PelicanPolice
+  Original: https://freesound.org/people/PelicanPolice/sounds/580967/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shirt_snap_01.flac  (from 1.75 s, 0.53 s long)
+    shirt_snap_02.flac  (from 3.62 s, 0.53 s long)
+    shirt_snap_03.flac  (from 5.65 s, 0.75 s long)
+    shirt_snap_04.flac  (from 8.15 s, 0.50 s long)
+    shirt_snap_05.flac  (from 12.03 s, 0.42 s long)

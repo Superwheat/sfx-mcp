@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-ice-dispenser. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ice Dispenser Solid Cubes
+  Author:   baidonovan
+  Original: https://freesound.org/people/baidonovan/sounds/187349/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_cubes_01.flac  (from 0.28 s, 6.12 s long)
+
+Ice machine from the fridge
+  Author:   Caitlin_100
+  Original: https://freesound.org/people/Caitlin_100/sounds/365501/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_machine_01.flac  (from 0.12 s, 4.08 s long)
+
+The Designer's Choice: cu refrigerator ice machine dispensing ice into glass cup
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    ice_into_glass_01.flac  (from 0.00 s, 3.75 s long)
+
+Ice Dispenser Crushed Ice
+  Author:   baidonovan
+  Original: https://freesound.org/people/baidonovan/sounds/187339/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crushed_ice_01.flac  (from 0.08 s, 3.76 s long)
+
+water - ice - plastic cup - filling with crushed ice from refrigerator 02
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/406124/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crushed_ice_cup_01.flac  (from 1.42 s, 4.26 s long)

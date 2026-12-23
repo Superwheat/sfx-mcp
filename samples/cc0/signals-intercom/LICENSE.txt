@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-intercom. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Buzzer
+  Author:   mefrancis13
+  Original: https://freesound.org/people/mefrancis13/sounds/131197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apartment_buzzer_01.flac  (from 7.00 s, 3.00 s long)
+
+apartment.intercom
+  Author:   allanh15
+  Original: https://freesound.org/people/allanh15/sounds/350629/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apartment_bell_tone_01.flac  (from 7.18 s, 1.77 s long)
+    apartment_bell_tone_02.flac  (from 2.55 s, 2.40 s long)
+
+intercom, ringing, dial, beep
+  Author:   golovlev.sound
+  Original: https://freesound.org/people/golovlev.sound/sounds/390197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    moscow_intercom_ring_01.flac  (from 12.93 s, 0.97 s long)
+    moscow_intercom_ring_02.flac  (from 14.93 s, 1.02 s long)
+    moscow_intercom_ring_03.flac  (from 16.95 s, 1.05 s long)
+    moscow_intercom_key_01.flac  (from 10.30 s, 0.45 s long)
+
+Intercom static and buttons
+  Author:   sethlind
+  Original: https://freesound.org/people/sethlind/sounds/264995/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brooklyn_intercom_talk_01.flac  (from 2.20 s, 1.90 s long)

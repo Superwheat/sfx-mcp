@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-cellos-pizzicato. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VSCO 2 Community Edition.
+  Author:   Versilian Studios
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    cellos_pizz_c2_01.flac  (from 0.00 s of pizzT_C1_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_c2_02.flac  (from 0.00 s of pizzT_C1_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_d3_01.flac  (from 0.00 s of pizzT_D2_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_d3_02.flac  (from 0.00 s of pizzT_D2_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_e2_01.flac  (from 0.01 s of pizzT_E1_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_e2_02.flac  (from 0.00 s of pizzT_E1_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_f3_01.flac  (from 0.01 s of pizzT_F2_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_f3_02.flac  (from 0.00 s of pizzT_F2_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_g2_01.flac  (from 0.01 s of pizzT_G1_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_g2_02.flac  (from 0.00 s of pizzT_G1_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_a3_01.flac  (from 0.00 s of pizzT_A2_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_a3_02.flac  (from 0.00 s of pizzT_A2_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_b2_01.flac  (from 0.00 s of pizzT_B1_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_b2_02.flac  (from 0.00 s of pizzT_B1_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_c4_01.flac  (from 0.00 s of pizzT_C3_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_c4_02.flac  (from 0.00 s of pizzT_C3_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_e4_01.flac  (from 0.00 s of pizzT_E3_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_e4_02.flac  (from 0.00 s of pizzT_E3_v2_RR2.wav, 1.40 s long)
+    cellos_pizz_g4_01.flac  (from 0.00 s of pizzT_G3_v2_RR1.wav, 1.40 s long)
+    cellos_pizz_g4_02.flac  (from 0.00 s of pizzT_G3_v2_RR2.wav, 1.40 s long)

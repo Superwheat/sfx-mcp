@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-bubble. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Boiling-Soup Mono 192000
+  Author:   Sonicquinn
+  Original: https://freesound.org/people/Sonicquinn/sounds/435840/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boiling_soup.flac  (from 0.30 s, 30.30 s long)
+
+Fizzy medicine dropped into water
+  Author:   carroll27
+  Original: https://freesound.org/people/carroll27/sounds/151888/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fizzy_tablet_drop.flac  (from 0.21 s, 1.48 s long)
+
+Bubbles water
+  Author:   kemcdonald11
+  Original: https://freesound.org/people/kemcdonald11/sounds/325317/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    straw_bubbles_01.flac  (from 24.14 s, 8.48 s long)
+    straw_bubbles_02.flac  (from 35.17 s, 9.93 s long)
+    straw_bubble_burst_01.flac  (from 12.10 s, 0.37 s long)
+    straw_bubble_burst_02.flac  (from 12.49 s, 0.26 s long)
+    straw_bubble_burst_03.flac  (from 13.15 s, 1.40 s long)
+    straw_bubble_burst_04.flac  (from 15.57 s, 2.23 s long)
+    straw_bubble_burst_05.flac  (from 20.83 s, 0.29 s long)
+    straw_bubble_burst_06.flac  (from 22.70 s, 0.28 s long)
+    straw_bubble_burst_07.flac  (from 23.12 s, 0.33 s long)
+    straw_bubble_burst_08.flac  (from 23.50 s, 0.38 s long)
+    straw_bubble_burst_09.flac  (from 46.70 s, 0.90 s long)
+
+Bubbles
+  Author:   Bpianoholic
+  Original: https://freesound.org/people/Bpianoholic/sounds/487605/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    straw_bubbles_rising.flac  (from 0.12 s, 7.83 s long)

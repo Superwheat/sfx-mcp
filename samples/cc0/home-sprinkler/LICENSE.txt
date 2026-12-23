@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-sprinkler. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+BlaccardSprinklerLoop
+  Author:   blaccard
+  Original: https://freesound.org/people/blaccard/sounds/347025/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    impact_sprinkler_01.flac  (from 0.00 s, 9.3 s long)
+
+Rotary sprinkler
+  Author:   pimstoltz
+  Original: https://freesound.org/people/pimstoltz/sounds/520886/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_sprinkler_01.flac  (from 22.20 s, 21.14 s long)
+
+Sprinkler
+  Author:   bsumusictech
+  Original: https://freesound.org/people/bsumusictech/sounds/62403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lawn_sprinkler_01.flac  (from 1.30 s, 9.3 s long)

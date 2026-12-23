@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-welding. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Welding 2 long take
+  Author:   ivolipa
+  Original: https://freesound.org/people/ivolipa/sounds/385992/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    arc_weld_run_01.flac  (from 0.65 s, 9.64 s long)
+
+Welding 3 continious
+  Author:   ivolipa
+  Original: https://freesound.org/people/ivolipa/sounds/385995/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    arc_weld_long_run_01.flac  (from 15.50 s, 12.15 s long)
+
+Arc Welding
+  Author:   squashy555
+  Original: https://freesound.org/people/squashy555/sounds/256915/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stick_weld_starts_run_01.flac  (from 1.50 s, 8.7 s long)
+
+Welding Sparks construction power tools with power generator VSNR edLarez
+  Author:   visionear
+  Original: https://freesound.org/people/visionear/sounds/624295/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    site_arc_weld_run_01.flac  (from 2.70 s, 11.83 s long)

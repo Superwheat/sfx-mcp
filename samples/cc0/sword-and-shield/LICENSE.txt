@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sword-and-shield. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sword hitting a shield
+  Author:   marchelonia
+  Original: https://freesound.org/people/marchelonia/sounds/588277/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sword_hits_shield_01.flac  (from 0.01 s, 0.41 s long)
+    sword_hits_shield_02.flac  (from 2.50 s, 0.4 s long)
+    sword_hits_shield_03.flac  (from 4.88 s, 0.37 s long)
+    sword_hits_shield_04.flac  (from 6.95 s, 0.32 s long)
+    sword_hits_shield_05.flac  (from 9.08 s, 0.64 s long)
+    sword_hits_shield_06.flac  (from 11.94 s, 0.38 s long)
+    sword_hits_shield_07.flac  (from 14.04 s, 0.6 s long)
+    sword_hits_shield_09.flac  (from 21.94 s, 0.38 s long)
+
+02ARMOR01
+  Author:   lostchocolatelab
+  Original: https://freesound.org/people/lostchocolatelab/sounds/1422/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sword_hits_armour_01.flac  (from 0.00 s, 0.34 s long)
+
+02SWORD03
+  Author:   lostchocolatelab
+  Original: https://freesound.org/people/lostchocolatelab/sounds/1437/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swords_strike_01.flac  (from 0.00 s, 0.4 s long)
+
+04SWORD01
+  Author:   lostchocolatelab
+  Original: https://freesound.org/people/lostchocolatelab/sounds/1445/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swords_strike_02.flac  (from 0.00 s, 0.35 s long)

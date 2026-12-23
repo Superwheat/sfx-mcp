@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-piano. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library.
+  Author:   Versilian Studios and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    piano_firm_g1_01.flac  (from 0.00 s of GrandPno_Main_Sus_G0_v3_rr1.wav, 2.60 s long)
+    piano_firm_c2_01.flac  (from 0.00 s of GrandPno_Main_Sus_C1_v3_rr1.wav, 2.60 s long)
+    piano_firm_g2_01.flac  (from 0.00 s of GrandPno_Main_Sus_G1_v3_rr1.wav, 2.60 s long)
+    piano_firm_c3_01.flac  (from 0.00 s of GrandPno_Main_Sus_C2_v3_rr1.wav, 2.60 s long)
+    piano_firm_f3_01.flac  (from 0.00 s of GrandPno_Main_Sus_F2_v3_rr1.wav, 2.60 s long)
+    piano_firm_a3_01.flac  (from 0.00 s of GrandPno_Main_Sus_A2_v3_rr1.wav, 2.60 s long)
+    piano_firm_c4_01.flac  (from 0.00 s of GrandPno_Main_Sus_C3_v3_rr1.wav, 2.60 s long)
+    piano_firm_e4_01.flac  (from 0.00 s of GrandPno_Main_Sus_E3_v3_rr1.wav, 2.60 s long)
+    piano_firm_g4_01.flac  (from 0.00 s of GrandPno_Main_Sus_G3_v3_rr1.wav, 2.60 s long)
+    piano_firm_b4_01.flac  (from 0.00 s of GrandPno_Main_Sus_B3_v3_rr1.wav, 2.60 s long)
+    piano_firm_d5_01.flac  (from 0.00 s of GrandPno_Main_Sus_D4_v3_rr1.wav, 2.60 s long)
+    piano_firm_f5_01.flac  (from 0.00 s of GrandPno_Main_Sus_F4_v3_rr1.wav, 2.60 s long)
+    piano_firm_a5_01.flac  (from 0.00 s of GrandPno_Main_Sus_A4_v3_rr1.wav, 2.60 s long)
+    piano_firm_c6_01.flac  (from 0.00 s of GrandPno_Main_Sus_C5_v3_rr1.wav, 2.60 s long)
+    piano_soft_c2_01.flac  (from 0.00 s of GrandPno_Main_Sus_C1_v2_rr1.wav, 3.40 s long)
+    piano_soft_g2_01.flac  (from 0.00 s of GrandPno_Main_Sus_G1_v2_rr1.wav, 3.40 s long)
+    piano_soft_c3_01.flac  (from 0.00 s of GrandPno_Main_Sus_C2_v2_rr1.wav, 3.40 s long)
+    piano_soft_f3_01.flac  (from 0.00 s of GrandPno_Main_Sus_F2_v2_rr1.wav, 3.40 s long)
+    piano_soft_a3_01.flac  (from 0.00 s of GrandPno_Main_Sus_A2_v2_rr1.wav, 3.40 s long)
+    piano_soft_c4_01.flac  (from 0.00 s of GrandPno_Main_Sus_C3_v2_rr1.wav, 3.40 s long)
+    piano_soft_e4_01.flac  (from 0.00 s of GrandPno_Main_Sus_E3_v2_rr1.wav, 3.40 s long)
+    piano_soft_g4_01.flac  (from 0.00 s of GrandPno_Main_Sus_G3_v2_rr1.wav, 3.40 s long)
+    piano_soft_b4_01.flac  (from 0.00 s of GrandPno_Main_Sus_B3_v2_rr1.wav, 3.40 s long)
+    piano_soft_d5_01.flac  (from 0.00 s of GrandPno_Main_Sus_D4_v2_rr1.wav, 3.40 s long)
+    piano_soft_f5_01.flac  (from 0.00 s of GrandPno_Main_Sus_F4_v2_rr1.wav, 3.40 s long)
+    piano_soft_a5_01.flac  (from 0.00 s of GrandPno_Main_Sus_A4_v2_rr1.wav, 3.40 s long)

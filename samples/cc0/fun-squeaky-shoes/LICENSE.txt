@@ -1,0 +1,36 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-squeaky-shoes. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Squeaky wet boots on tile floor
+  Author:   itinerantmonk108
+  Original: https://freesound.org/people/itinerantmonk108/sounds/560709/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    wet_boot_squeak_01.flac  (from 1.09 s, 0.51 s long)
+    wet_boot_squeak_02.flac  (from 2.07 s, 0.68 s long)
+    wet_boot_squeak_03.flac  (from 4.16 s, 0.64 s long)
+    wet_boot_squeak_04.flac  (from 7.13 s, 0.57 s long)
+    wet_boot_squeak_05.flac  (from 8.25 s, 0.55 s long)
+    wet_boot_squeak_06.flac  (from 9.20 s, 0.55 s long)
+    wet_boot_squeak_07.flac  (from 12.22 s, 0.58 s long)
+
+squeaky shoe
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/376823/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    squeaky_shoe_01.flac  (from 1.92 s, 0.28 s long)
+    squeaky_shoe_02.flac  (from 3.29 s, 0.34 s long)
+    squeaky_shoe_03.flac  (from 5.99 s, 0.37 s long)
+    squeaky_shoe_04.flac  (from 18.70 s, 0.30 s long)
+    squeaky_shoe_05.flac  (from 20.10 s, 0.30 s long)
+    squeaky_shoe_06.flac  (from 24.39 s, 0.37 s long)
+    squeaky_shoe_07.flac  (from 25.83 s, 0.27 s long)
+    squeaky_shoe_08.flac  (from 30.00 s, 0.30 s long)
+    squeaky_shoe_09.flac  (from 48.93 s, 0.57 s long)
+    squeaky_shoe_10.flac  (from 51.72 s, 0.38 s long)

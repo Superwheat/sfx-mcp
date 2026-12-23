@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: edits-small-lid. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Small Bottle Pop.
+  Author:   -GeorgeDiamond-
+  Original: https://freesound.org/people/-GeorgeDiamond-/sounds/578640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vial_pop_01.flac  (from 0.08 s, 0.32 s long)
+
+mason jar lid 1.
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/616353/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jar_lid_pop_01.flac  (from 0.00 s, 0.45 s long)

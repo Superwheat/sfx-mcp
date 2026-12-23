@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-faucet. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Water Faucet 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/539250/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tap_into_sink_01.flac  (from 26.00 s, 11.0 s long)
+
+Kitchen sink - water being turned on and running
+  Author:   jodybruchon
+  Original: https://freesound.org/people/jodybruchon/sounds/459466/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kitchen_sink_tap_01.flac  (from 1.60 s, 10.2 s long)
+
+20180223 Tap water
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/563974/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tap_water_01.flac  (from 21.10 s, 11.5 s long)
+
+Bathroom Sink Water Running
+  Author:   aunrea
+  Original: https://freesound.org/people/aunrea/sounds/485948/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bathroom_sink_running_01.flac  (from 1.10 s, 11.6 s long)

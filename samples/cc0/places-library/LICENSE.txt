@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-library. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Warsaw University Library.
+  Author:   Sempoo
+  Original: https://freesound.org/people/Sempoo/sounds/131377/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    university_library_01.flac  (from 101.00 s, 11.1 s long)
+    university_library_02.flac  (from 12.00 s, 11.1 s long)
+
+Library Ambience large space.
+  Author:   Hupguy
+  Original: https://freesound.org/people/Hupguy/sounds/138259/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    reading_hall_01.flac  (from 13.00 s, 11.1 s long)
+    reading_hall_02.flac  (from 47.00 s, 11.1 s long)
+
+room tone large room library.
+  Author:   lwdickens
+  Original: https://freesound.org/people/lwdickens/sounds/263502/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    study_room_01.flac  (from 58.50 s, 11.1 s long)
+
+librarysounds.
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/466609/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_writing_01.flac  (from 64.50 s, 11.1 s long)

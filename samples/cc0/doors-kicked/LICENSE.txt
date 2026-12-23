@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-kicked. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Knocking out the door by foot
+  Author:   MarStan
+  Original: https://freesound.org/people/MarStan/sounds/533858/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    door_kick_foot_01.flac  (from 2.95 s, 0.59 s long)
+    door_kick_foot_02.flac  (from 5.67 s, 0.61 s long)
+    door_kick_foot_03.flac  (from 8.11 s, 0.89 s long)
+    door_kick_foot_04.flac  (from 9.89 s, 0.91 s long)
+    door_kick_foot_05.flac  (from 0.82 s, 0.93 s long)
+
+door wood old heavy kick open good impact 1 with rattle 1 without
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452609/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_door_kicked_open_b_01.flac  (from 0.03 s, 1.87 s long)
+    old_door_kicked_open_b_02.flac  (from 2.15 s, 1.39 s long)
+
+opening door forcefully
+  Author:   Fenodyrie
+  Original: https://freesound.org/people/Fenodyrie/sounds/565920/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_door_forced_open_c_01.flac  (from 0.43 s, 0.93 s long)
+    old_door_forced_open_c_02.flac  (from 3.19 s, 0.96 s long)
+    old_door_forced_open_c_03.flac  (from 5.63 s, 0.82 s long)
+    old_door_forced_open_c_04.flac  (from 7.95 s, 0.81 s long)
+    old_door_forced_open_c_05.flac  (from 9.06 s, 0.92 s long)
+    old_door_forced_open_c_06.flac  (from 10.46 s, 0.89 s long)

@@ -1,0 +1,65 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-sneaker. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Steps: Sneakers on Stone
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/476113/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sneaker_stone_01.flac  (from 9.02 s, 0.39 s long)
+    sneaker_stone_02.flac  (from 16.02 s, 0.39 s long)
+    sneaker_stone_03.flac  (from 18.02 s, 0.25 s long)
+    sneaker_stone_04.flac  (from 19.04 s, 0.39 s long)
+    sneaker_stone_05.flac  (from 20.04 s, 0.26 s long)
+    sneaker_stone_06.flac  (from 21.02 s, 0.35 s long)
+    sneaker_stone_07.flac  (from 22.03 s, 0.34 s long)
+    sneaker_stone_08.flac  (from 23.04 s, 0.39 s long)
+    sneaker_stone_09.flac  (from 24.04 s, 0.35 s long)
+    sneaker_stone_10.flac  (from 26.04 s, 0.26 s long)
+    sneaker_stone_11.flac  (from 28.02 s, 0.36 s long)
+
+ceramic 11a sneakers walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272143/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sneaker_tile_01.flac  (from 0.28 s, 0.31 s long)
+    sneaker_tile_02.flac  (from 3.32 s, 0.31 s long)
+    sneaker_tile_03.flac  (from 4.88 s, 0.31 s long)
+    sneaker_tile_04.flac  (from 7.23 s, 0.31 s long)
+    sneaker_tile_05.flac  (from 11.16 s, 0.22 s long)
+    sneaker_tile_06.flac  (from 13.47 s, 0.22 s long)
+    sneaker_tile_07.flac  (from 15.02 s, 0.27 s long)
+    sneaker_tile_08.flac  (from 17.40 s, 0.31 s long)
+    sneaker_tile_09.flac  (from 18.95 s, 0.31 s long)
+    sneaker_tile_10.flac  (from 20.63 s, 0.31 s long)
+    sneaker_tile_11.flac  (from 22.32 s, 0.31 s long)
+    sneaker_tile_12.flac  (from 24.75 s, 0.31 s long)
+    sneaker_tile_13.flac  (from 12.72 s, 0.31 s long)
+
+wallking and jumping on wood floor
+  Author:   sidequesting
+  Original: https://freesound.org/people/sidequesting/sounds/501838/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tennis_shoe_floor_01.flac  (from 10.96 s, 0.43 s long)
+    tennis_shoe_floor_02.flac  (from 11.45 s, 0.43 s long)
+    tennis_shoe_floor_03.flac  (from 12.66 s, 0.43 s long)
+    tennis_shoe_floor_04.flac  (from 27.49 s, 0.43 s long)
+    tennis_shoe_floor_05.flac  (from 33.49 s, 0.43 s long)
+    tennis_shoe_floor_06.flac  (from 34.52 s, 0.43 s long)
+    tennis_shoe_floor_07.flac  (from 35.55 s, 0.43 s long)
+    tennis_shoe_floor_08.flac  (from 36.56 s, 0.43 s long)
+    tennis_shoe_floor_09.flac  (from 37.55 s, 0.43 s long)
+    tennis_shoe_floor_10.flac  (from 41.64 s, 0.43 s long)
+    tennis_shoe_floor_11.flac  (from 47.50 s, 0.43 s long)
+    tennis_shoe_floor_12.flac  (from 50.22 s, 0.43 s long)
+    tennis_shoe_floor_13.flac  (from 29.80 s, 0.43 s long)
+    tennis_shoe_floor_14.flac  (from 44.81 s, 0.43 s long)
+    tennis_shoe_floor_15.flac  (from 52.58 s, 0.43 s long)

@@ -1,0 +1,49 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-motorcycle-rev. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+motorcycle, bmw, engine rev, underground, garage
+  Author:   golovlev.sound
+  Original: https://freesound.org/people/golovlev.sound/sounds/632218/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bmw_garage_rev_01.flac  (from 0.00 s, 1.35 s long)
+    bmw_garage_rev_02.flac  (from 1.25 s, 1.8 s long)
+    bmw_garage_rev_03.flac  (from 3.10 s, 2.15 s long)
+    bmw_garage_rev_04.flac  (from 5.10 s, 1.3 s long)
+    bmw_garage_rev_05.flac  (from 6.30 s, 2.6 s long)
+    bmw_garage_rev_06.flac  (from 8.90 s, 1.3 s long)
+    bmw_garage_rev_07.flac  (from 10.10 s, 1.9 s long)
+    bmw_garage_rev_08.flac  (from 12.00 s, 1.8 s long)
+    bmw_garage_rev_09.flac  (from 13.75 s, 2.0 s long)
+    bmw_garage_rev_10.flac  (from 15.75 s, 1.85 s long)
+
+Single Cylinder Motorcycle
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/361407/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    honda_crf250_rev_01.flac  (from 38.00 s, 3.0 s long)
+    honda_crf250_rev_02.flac  (from 51.00 s, 3.6 s long)
+    honda_crf250_rev_03.flac  (from 26.00 s, 5.0 s long)
+
+Motorcycle Yamaha Tenere 250CC Enduro Idle
+  Author:   Singular_Estudio
+  Original: https://freesound.org/people/Singular_Estudio/sounds/510231/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    yamaha_tenere_250_rev_01.flac  (from 25.50 s, 4.1 s long)
+    yamaha_tenere_250_blips_01.flac  (from 35.30 s, 5.3 s long)
+
+350cc  bike firing
+  Author:   rsn267
+  Original: https://freesound.org/people/rsn267/sounds/274962/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    royal_enfield_350_rev_01.flac  (from 14.00 s, 5.8 s long)

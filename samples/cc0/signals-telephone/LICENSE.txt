@@ -1,0 +1,80 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-telephone. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Telephone Ring (old German W48)
+  Author:   meisterleise
+  Original: https://freesound.org/people/meisterleise/sounds/332073/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    w48_phone_ring_01.flac  (from 0.00 s, 5.00 s long)
+
+fetap-ring
+  Author:   DrNI
+  Original: https://freesound.org/people/DrNI/sounds/164036/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fetap_phone_ring_01.flac  (from 2.24 s, 4.36 s long)
+    fetap_phone_ring_02.flac  (from 7.24 s, 4.36 s long)
+
+Ringtone: Kitchen phone (take 1)
+  Author:   knufds
+  Original: https://freesound.org/people/knufds/sounds/345812/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kitchen_phone_ring_01.flac  (from 7.56 s, 3.84 s long)
+
+Stromberg Carlson 1543
+  Author:   Hockinfinger
+  Original: https://freesound.org/people/Hockinfinger/sounds/274436/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stromberg_phone_ring_01.flac  (from 9.62 s, 4.78 s long)
+    stromberg_phone_ring_02.flac  (from 15.62 s, 4.78 s long)
+
+Omas Telefon 01
+  Author:   MrOptimism
+  Original: https://freesound.org/people/MrOptimism/sounds/509743/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grandma_phone_ring_01.flac  (from 7.24 s, 2.86 s long)
+
+Phone ringing 5 times then picked up UK GPO 746
+  Author:   dangale
+  Original: https://freesound.org/people/dangale/sounds/435577/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gpo_phone_double_ring_01.flac  (from 3.62 s, 2.88 s long)
+    gpo_phone_double_ring_02.flac  (from 9.60 s, 2.95 s long)
+
+Rotary Phone Ring loopable
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556499/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotary_phone_ring_01.flac  (from 0.25 s, 5.15 s long)
+
+telephonering
+  Author:   transitking
+  Original: https://freesound.org/people/transitking/sounds/15826/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    office_phone_ring_01.flac  (from 5.90 s, 5.70 s long)
+
+8746
+  Author:   oldbunny
+  Original: https://freesound.org/people/oldbunny/sounds/431669/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bell_phone_8746_ring_01.flac  (from 0.04 s, 2.96 s long)

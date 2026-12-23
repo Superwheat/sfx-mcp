@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-drum-roll. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+drumroll
+  Author:   Heigh-hoo
+  Original: https://freesound.org/people/Heigh-hoo/sounds/19433/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snare_roll_a_01.flac  (from 0.35 s, 5.60 s long)
+
+R16-11-Snare Drum Roll
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/486244/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tom_roll_01.flac  (from 0.90 s, 10.60 s long)

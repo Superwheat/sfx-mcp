@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-harp. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library: Chordophones/Composite Chordophones/Concert Harp
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    harp_a2_01.flac  (from 0.00 s, 2.86 s long, KSHarp_A2_f1.wav)
+    harp_b3_01.flac  (from 0.00 s, 2.86 s long, KSHarp_B3_f1.wav)
+    harp_b5_01.flac  (from 0.00 s, 2.86 s long, KSHarp_B5_f1.wav)
+    harp_c5_01.flac  (from 0.00 s, 2.88 s long, KSHarp_C5_f1.wav)
+    harp_d4_01.flac  (from 0.00 s, 2.86 s long, KSHarp_D4_f1.wav)
+    harp_d6_01.flac  (from 0.00 s, 2.86 s long, KSHarp_D6_f1.wav)
+    harp_e3_01.flac  (from 0.00 s, 2.86 s long, KSHarp_E3_f1.wav)
+    harp_e5_01.flac  (from 0.00 s, 2.86 s long, KSHarp_E5_f1.wav)
+    harp_g3_01.flac  (from 0.00 s, 2.86 s long, KSHarp_G3_f1.wav)
+    harp_g5_01.flac  (from 0.00 s, 2.86 s long, KSHarp_G5_f1.wav)

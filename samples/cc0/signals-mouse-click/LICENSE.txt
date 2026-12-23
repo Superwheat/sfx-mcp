@@ -1,0 +1,59 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-mouse-click. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Mouse Clicks
+  Author:   vartian
+  Original: https://freesound.org/people/vartian/sounds/511352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    logitech_click_01.flac  (from 0.72 s, 0.33 s long)
+    logitech_click_02.flac  (from 3.71 s, 0.25 s long)
+    logitech_click_03.flac  (from 3.96 s, 0.34 s long)
+    logitech_click_04.flac  (from 7.18 s, 0.37 s long)
+
+Mouse Click
+  Author:   IRF1010N
+  Original: https://freesound.org/people/IRF1010N/sounds/583087/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wheel_mouse_click_01.flac  (from 1.08 s, 0.32 s long)
+    wheel_mouse_click_02.flac  (from 0.07 s, 0.33 s long)
+    wheel_mouse_click_03.flac  (from 3.40 s, 0.35 s long)
+    wheel_mouse_click_04.flac  (from 4.16 s, 0.34 s long)
+    wheel_mouse_click_05.flac  (from 5.11 s, 0.29 s long)
+    wheel_mouse_double_click_01.flac  (from 5.59 s, 0.50 s long)
+    wheel_mouse_double_click_02.flac  (from 10.04 s, 0.51 s long)
+
+Mouse clicking 003
+  Author:   ristooooo1
+  Original: https://freesound.org/people/ristooooo1/sounds/539148/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    office_mouse_click_01.flac  (from 0.29 s, 0.33 s long)
+    office_mouse_click_02.flac  (from 0.63 s, 0.20 s long)
+    office_mouse_click_03.flac  (from 0.83 s, 0.37 s long)
+    office_mouse_click_04.flac  (from 1.28 s, 0.32 s long)
+    office_mouse_click_05.flac  (from 1.96 s, 0.16 s long)
+    office_mouse_click_06.flac  (from 3.34 s, 0.26 s long)
+
+Mouseclick
+  Author:   diako93
+  Original: https://freesound.org/people/diako93/sounds/622679/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    studio_mouse_click_01.flac  (from 0.10 s, 0.15 s long)
+
+Mouse Click 6
+  Author:   BigKahuna360
+  Original: https://freesound.org/people/BigKahuna360/sounds/155557/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_mouse_click_01.flac  (from 0.05 s, 0.35 s long)

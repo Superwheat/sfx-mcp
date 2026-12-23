@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: weather-rain-tent. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+heavy rain on a small tent hq
+  Author:   Petrosilia
+  Original: https://freesound.org/people/Petrosilia/sounds/592996/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rain_small_tent_heavy_01.flac  (from 42.50 s, 14.5 s long)
+
+Rain on tent
+  Author:   guyburns
+  Original: https://freesound.org/people/guyburns/sounds/320338/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rain_tent_big_drops_01.flac  (from 50.00 s, 14.5 s long)
+
+Inside a tent with rain (good for loop)
+  Author:   Bronxio
+  Original: https://freesound.org/people/Bronxio/sounds/397916/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rain_tent_inside_01.flac  (from 22.00 s, 14.5 s long)
+
+red skirt rain on fabric, big raindrops 08
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/575224/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rain_fabric_big_drops_01.flac  (from 6.50 s, 14.5 s long)

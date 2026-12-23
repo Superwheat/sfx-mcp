@@ -1,0 +1,118 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: transitions-vehicle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sportsbike Flyby
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/361403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sports_bike_pass_01.flac  (from 4.13 s, 3.6 s long)
+
+Three cylinder motorcycle flyby
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/429491/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    motorcycle_pass_01.flac  (from 8.31 s, 3.0 s long)
+
+CAR PASS, Volkswagen Golf, Medium speed, left to right, on gritty country road
+  Author:   Uganda
+  Original: https://freesound.org/people/Uganda/sounds/39120/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_country_road_01.flac  (from 6.65 s, 5.0 s long)
+
+DMP CAR PASSBY 2
+  Author:   martypinso
+  Original: https://freesound.org/people/martypinso/sounds/22598/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_fast_01.flac  (from 1.78 s, 3.7 s long)
+
+03 motorbike 125 passing by
+  Author:   16HPanskaFantys_Tomas
+  Original: https://freesound.org/people/16HPanskaFantys_Tomas/sounds/499230/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_motorbike_pass_01.flac  (from 5.06 s, 4.2 s long)
+
+Passing Car (Wet road)
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/462862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_wet_road_01.flac  (from 0.11 s, 4.7 s long)
+
+Red Arrows Hawk low pass
+  Author:   surrey_film
+  Original: https://freesound.org/people/surrey_film/sounds/162247/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hawk_jet_low_pass_01.flac  (from 0.04 s, 4.85 s long)
+
+Long-haul train passing by very fast
+  Author:   dersinnsspace
+  Original: https://freesound.org/people/dersinnsspace/sounds/417660/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_haul_train_pass_01.flac  (from 1.54 s, 5.6 s long)
+
+snowborder and his dog
+  Author:   bruno.auzet
+  Original: https://freesound.org/people/bruno.auzet/sounds/559063/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowboard_pass_01.flac  (from 0.04 s, 3.5 s long)
+
+Fast Train passing R-L
+  Author:   plainjam
+  Original: https://freesound.org/people/plainjam/sounds/534502/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_train_pass_close_01.flac  (from 0.00 s, 3.82 s long)
+
+Ski passby
+  Author:   cribbler
+  Original: https://freesound.org/people/cribbler/sounds/592379/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ski_pass_01.flac  (from 0.02 s, 2.2 s long)
+    ski_pass_02.flac  (from 2.76 s, 3.2 s long)
+
+Skate scooter wheels fast pass 23 Tr1
+  Author:   martian
+  Original: https://freesound.org/people/martian/sounds/563747/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    skate_scooter_pass_01.flac  (from 3.05 s, 3.3 s long)
+
+Bike passing-by 2
+  Author:   moffet
+  Original: https://freesound.org/people/moffet/sounds/72641/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mountain_bike_pass_01.flac  (from 8.40 s, 3.4 s long)
+
+Train passing at high speed
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/530296/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_train_pass_01.flac  (from 2.33 s, 5.6 s long)

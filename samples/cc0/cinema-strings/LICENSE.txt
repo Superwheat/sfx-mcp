@@ -1,0 +1,131 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-strings. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VSCO 2 Community Edition: Strings/Cello Section/susvib
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    cellos_a3_long_loud_01.flac  (from 0.00 s, 3.31 s long, susvib_A2_v3_1.wav)
+    cellos_c2_long_loud_01.flac  (from 0.00 s, 3.31 s long, susvib_C1_v3_1.wav)
+    cellos_d3_long_loud_01.flac  (from 0.00 s, 3.31 s long, susvib_D2_v3_1.wav)
+    cellos_e4_long_loud_01.flac  (from 0.00 s, 3.31 s long, susvib_E3_v3_1.wav)
+    cellos_g2_long_loud_01.flac  (from 0.00 s, 3.31 s long, susvib_G1_v3_1.wav)
+
+VSCO 2 Community Edition: Strings/Cello Section/spic
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    cellos_a3_stab_01.flac  (from 0.00 s, 0.82 s long, spic_A2_v2_RR1.wav)
+    cellos_a3_stab_02.flac  (from 0.00 s, 0.82 s long, spic_A2_v2_RR2.wav)
+    cellos_b2_stab_01.flac  (from 0.00 s, 0.55 s long, spic_B1_v2_RR1.wav)
+    cellos_b2_stab_02.flac  (from 0.00 s, 0.55 s long, spic_B1_v2_RR2.wav)
+    cellos_c2_stab_01.flac  (from 0.00 s, 1.67 s long, spic_C1_v2_RR1.wav)
+    cellos_c2_stab_02.flac  (from 0.00 s, 1.67 s long, spic_C1_v2_RR2.wav)
+    cellos_e2_stab_01.flac  (from 0.00 s, 0.55 s long, spic_E1_v2_RR1.wav)
+    cellos_e2_stab_02.flac  (from 0.00 s, 0.55 s long, spic_E1_v2_RR2.wav)
+    cellos_g2_stab_01.flac  (from 0.00 s, 0.37 s long, spic_G1_v2_RR1.wav)
+    cellos_g2_stab_02.flac  (from 0.00 s, 0.36 s long, spic_G1_v2_RR2.wav)
+    cellos_g4_stab_01.flac  (from 0.00 s, 0.55 s long, spic_G3_v2_RR2.wav)
+
+VSCO 2 Community Edition: Strings/Cello Section/trem
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    cellos_b2_tremolo_loud_01.flac  (from 0.00 s, 4.22 s long, trem_B2_v2_1.wav)
+    cellos_c2_tremolo_loud_01.flac  (from 0.00 s, 4.72 s long, trem_C1_v2_1.wav)
+    cellos_d3_tremolo_loud_01.flac  (from 0.00 s, 3.21 s long, trem_D2_v2_1.wav)
+    cellos_e2_tremolo_loud_01.flac  (from 0.00 s, 4.72 s long, trem_E1_v2_1.wav)
+    cellos_g2_tremolo_loud_01.flac  (from 0.00 s, 2.88 s long, trem_G1_v2_1.wav)
+
+VSCO 2 Community Edition: Strings/Solo Contrabass/SusNV
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    contrabass_c2_long_loud_01.flac  (from 0.30 s, 3.31 s long, BKCtbss_SusNV_C1_v3_rr1.wav)
+    contrabass_e1_long_loud_01.flac  (from 0.30 s, 4.08 s long, BKCtbss_SusNV_E0_v3_rr1.wav)
+
+VSCO 2 Community Edition: Strings/Solo Contrabass/Trem
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    contrabass_c2_tremolo_loud_01.flac  (from 0.00 s, 4.72 s long, BKCtbss_Trem_C1_v2_rr1.wav)
+    contrabass_e1_tremolo_loud_01.flac  (from 0.00 s, 4.72 s long, BKCtbss_Trem_E0_v2_rr1.wav)
+
+VSCO 2 Community Edition: Strings/Solo Violin/Trem
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    solo_violin_c6_tremolo_loud_01.flac  (from 0.00 s, 2.48 s long, LLVln_trem_C5_v2_rr1.wav)
+    solo_violin_g5_tremolo_loud_01.flac  (from 0.00 s, 2.62 s long, LLVln_trem_G4_v2_rr1.wav)
+
+VSCO 2 Community Edition: Strings/Viola Section/susvib
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    violas_a4_long_loud_01.flac  (from 0.00 s, 3.31 s long, ViolaEns_susvib_A3_v2_1.wav)
+    violas_f4_long_loud_01.flac  (from 0.00 s, 3.31 s long, ViolaEns_susvib_F3_v2_1.wav)
+
+VSCO 2 Community Edition: Strings/Viola Section/trem
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    violas_a4_tremolo_loud_01.flac  (from 0.00 s, 2.89 s long, Violas_trem_A3_v2_rr1.wav)
+    violas_b3_tremolo_loud_01.flac  (from 0.00 s, 3.07 s long, Violas_trem_B2_v2_rr1.wav)
+    violas_f4_tremolo_loud_01.flac  (from 0.00 s, 2.79 s long, Violas_trem_F3_v2_rr1.wav)
+    violas_g3_tremolo_loud_01.flac  (from 0.00 s, 3.71 s long, Violas_trem_G2_v2_rr1.wav)
+
+VSCO 2 Community Edition: Strings/Violin Section/susVib
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    violins_a4_long_loud_01.flac  (from 0.00 s, 3.31 s long, VlnEns_susVib_A3_v2.wav)
+    violins_c5_long_loud_01.flac  (from 0.00 s, 3.31 s long, VlnEns_susVib_C4_v2.wav)
+    violins_d6_long_loud_01.flac  (from 0.00 s, 3.31 s long, VlnEns_susVib_D5_v2.wav)
+    violins_e5_long_loud_01.flac  (from 0.00 s, 3.31 s long, VlnEns_susVib_E4_v2.wav)
+    violins_g5_long_loud_01.flac  (from 0.00 s, 3.31 s long, VlnEns_susVib_G4_v2.wav)
+
+VSCO 2 Community Edition: Strings/Violin Section/Spic
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    violins_a4_stab_01.flac  (from 0.00 s, 0.82 s long, VlnEns_Spic_A3_v2_rr2.wav)
+    violins_b5_stab_01.flac  (from 0.00 s, 0.56 s long, VlnEns_Spic_B4_v2_rr1.wav)
+    violins_c5_stab_01.flac  (from 0.00 s, 0.90 s long, VlnEns_Spic_C4_v2_rr1.wav)
+    violins_d6_stab_01.flac  (from 0.00 s, 0.78 s long, VlnEns_Spic_D5_v2_rr1.wav)
+    violins_e5_stab_01.flac  (from 0.00 s, 0.60 s long, VlnEns_Spic_E4_v2_rr1.wav)
+    violins_g5_stab_01.flac  (from 0.00 s, 0.87 s long, VlnEns_Spic_G4_v2_rr2.wav)
+
+VSCO 2 Community Edition: Strings/Violin Section/Trem
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    violins_b5_tremolo_loud_01.flac  (from 0.00 s, 4.22 s long, VlnEns_Trem_B4_v2.wav)
+    violins_c5_tremolo_loud_01.flac  (from 0.00 s, 2.10 s long, VlnEns_Trem_C4_v2.wav)
+    violins_d6_tremolo_loud_01.flac  (from 0.00 s, 4.22 s long, VlnEns_Trem_D5_v2.wav)
+    violins_e5_tremolo_loud_01.flac  (from 0.00 s, 3.71 s long, VlnEns_Trem_E4_v2.wav)
+    violins_g5_tremolo_loud_01.flac  (from 0.00 s, 3.82 s long, VlnEns_Trem_G4_v2.wav)

@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-rat. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+ratty squeaks
+  Author:   Reitanna
+  Original: https://freesound.org/people/Reitanna/sounds/217767/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pet_rat_squeak_01.flac  (from 1.02 s, 0.24 s long)
+    pet_rat_squeak_02.flac  (from 1.89 s, 0.21 s long)
+    pet_rat_squeak_03.flac  (from 2.69 s, 0.29 s long)
+    pet_rat_squeak_04.flac  (from 3.58 s, 0.28 s long)
+    pet_rat_squeak_05.flac  (from 4.45 s, 0.43 s long)
+    pet_rat_squeak_06.flac  (from 5.51 s, 0.17 s long)
+    pet_rat_squeak_07.flac  (from 6.37 s, 0.21 s long)
+    pet_rat_squeak_08.flac  (from 7.23 s, 0.19 s long)
+    pet_rat_squeak_09.flac  (from 8.14 s, 0.28 s long)
+    pet_rat_squeak_10.flac  (from 10.19 s, 0.31 s long)
+    pet_rat_squeak_11.flac  (from 12.20 s, 0.23 s long)
+    pet_rat_squeak_12.flac  (from 14.11 s, 0.22 s long)
+
+Rats
+  Author:   Sycoraxi
+  Original: https://freesound.org/people/Sycoraxi/sounds/134791/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rat_scream_01.flac  (from 3.12 s, 0.88 s long)
+    rat_scream_02.flac  (from 4.50 s, 0.86 s long)
+    rat_squeak_quiet_01.flac  (from 1.24 s, 0.31 s long)
+
+ratSqueak
+  Author:   Zabuhailo
+  Original: https://freesound.org/people/Zabuhailo/sounds/143125/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_rat_squeak_01.flac  (from 6.88 s, 0.24 s long)
+    small_rat_squeak_02.flac  (from 7.34 s, 0.34 s long)
+    small_rat_squeak_03.flac  (from 7.80 s, 0.38 s long)
+    small_rat_squeak_04.flac  (from 9.33 s, 0.37 s long)

@@ -1,0 +1,101 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: handbells. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+chromatic handbells 12 tones c#1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/369995/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_cs1.flac  (from 0.32 s, 1.53 s long)
+
+chromatic handbells 12 tones b1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/369996/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_b1.flac  (from 0.21 s, 2.43 s long)
+
+chromatic handbells 12 tones a1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/369997/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_a1.flac  (from 0.20 s, 1.55 s long)
+
+chromatic handbells 12 tones a#1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/369998/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_as1.flac  (from 0.23 s, 2.58 s long)
+
+chromatic handbells 12 tones d1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/369999/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_d1.flac  (from 0.31 s, 1.32 s long)
+
+chromatic handbells 12 tones d#1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370000/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_ds1.flac  (from 0.28 s, 2.22 s long)
+
+chromatic handbells 12 tones c1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370002/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_c1.flac  (from 0.21 s, 2.43 s long)
+
+chromatic handbells 12 tones f#1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370003/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_fs1.flac  (from 0.19 s, 2.16 s long)
+
+chromatic handbells 12 tones e1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370004/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_e1.flac  (from 0.26 s, 2.76 s long)
+
+chromatic handbells 12 tones g#1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370005/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_gs1.flac  (from 0.16 s, 2.69 s long)
+
+chromatic handbells 12 tones f1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370006/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_f1.flac  (from 0.23 s, 2.28 s long)
+
+chromatic handbells 12 tones g1
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/370007/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handbell_g1.flac  (from 0.23 s, 2.28 s long)

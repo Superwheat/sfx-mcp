@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-tire-pump. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: mcu bicycle single pumps
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    bike_pump_stroke_01.flac  (from 1.90 s, 1.20 s long)
+    bike_pump_stroke_02.flac  (from 3.70 s, 1.25 s long)
+    bike_pump_stroke_03.flac  (from 5.65 s, 1.20 s long)
+    bike_pump_stroke_04.flac  (from 7.35 s, 1.35 s long)
+
+The Designer's Choice: cu bicycle fast pumping
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    bike_pump_fast_02.flac  (from 6.80 s, 4.31 s long)
+
+Kompresor
+  Author:   Karola3206
+  Original: https://freesound.org/people/Karola3206/sounds/521088/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    gas_station_compressor_01.flac  (from 6.95 s, 3.90 s long)
+    gas_station_compressor_stops_01.flac  (from 22.95 s, 3.65 s long)
+
+pumping
+  Author:   maciejadach
+  Original: https://freesound.org/people/maciejadach/sounds/571341/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    hand_pump_strokes_01.flac  (from 0.02 s, 5.64 s long)

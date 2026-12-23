@@ -1,0 +1,57 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-boots. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+concrete 17a boots walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272253/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boot_concrete_01.flac  (from 2.50 s, 0.39 s long)
+    boot_concrete_02.flac  (from 12.08 s, 0.39 s long)
+    boot_concrete_03.flac  (from 14.32 s, 0.39 s long)
+    boot_concrete_04.flac  (from 15.07 s, 0.39 s long)
+    boot_concrete_05.flac  (from 18.58 s, 0.39 s long)
+    boot_concrete_06.flac  (from 22.81 s, 0.39 s long)
+    boot_concrete_07.flac  (from 23.47 s, 0.39 s long)
+    boot_concrete_08.flac  (from 27.02 s, 0.39 s long)
+    boot_concrete_09.flac  (from 28.40 s, 0.39 s long)
+    boot_concrete_10.flac  (from 29.07 s, 0.39 s long)
+    boot_concrete_12.flac  (from 19.98 s, 0.39 s long)
+
+Footsteps Wood Walk Mono NTG4
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/543685/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boot_on_wood_01.flac  (from 6.83 s, 0.27 s long)
+    boot_on_wood_02.flac  (from 7.84 s, 0.19 s long)
+    boot_on_wood_03.flac  (from 8.87 s, 0.19 s long)
+    city_shoe_wood_01.flac  (from 10.36 s, 0.29 s long)
+    city_shoe_wood_02.flac  (from 11.25 s, 0.31 s long)
+    city_shoe_wood_03.flac  (from 12.10 s, 0.29 s long)
+
+wood 17a boots walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/273373/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boot_walk_wood_01.flac  (from 4.88 s, 0.43 s long)
+    boot_walk_wood_02.flac  (from 5.63 s, 0.43 s long)
+    boot_walk_wood_03.flac  (from 6.42 s, 0.30 s long)
+    boot_walk_wood_04.flac  (from 11.58 s, 0.43 s long)
+    boot_walk_wood_05.flac  (from 14.52 s, 0.31 s long)
+    boot_walk_wood_06.flac  (from 16.04 s, 0.43 s long)
+    boot_walk_wood_07.flac  (from 19.10 s, 0.43 s long)
+    boot_walk_wood_08.flac  (from 19.88 s, 0.43 s long)
+    boot_walk_wood_09.flac  (from 21.44 s, 0.43 s long)
+    boot_walk_wood_10.flac  (from 22.16 s, 0.43 s long)
+    boot_walk_wood_11.flac  (from 27.59 s, 0.43 s long)
+    boot_walk_wood_12.flac  (from 28.36 s, 0.43 s long)
+    boot_walk_wood_13.flac  (from 29.19 s, 0.43 s long)
+    boot_walk_wood_14.flac  (from 29.97 s, 0.43 s long)

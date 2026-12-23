@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-piano. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library: Chordophones/Zithers/Grand Piano, Kawai - Legacy/Sustains
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    grand_a3_loud_01.flac  (from 0.00 s, 1.56 s long, GrandPno_Main_Sus_A2_v4_rr1.wav)
+    grand_a5_soft_01.flac  (from 0.00 s, 1.56 s long, GrandPno_Main_Sus_A4_v2_rr1.wav)
+    grand_b4_loud_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_B3_v4_rr1.wav)
+    grand_b4_soft_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_B3_v2_rr1.wav)
+    grand_c1_loud_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_C0_v4_rr1.wav)
+    grand_c1_soft_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_C0_v2_rr1.wav)
+    grand_c2_loud_01.flac  (from 0.00 s, 3.24 s long, GrandPno_Main_Sus_C1_v4_rr1.wav)
+    grand_c3_loud_01.flac  (from 0.00 s, 3.24 s long, GrandPno_Main_Sus_C2_v4_rr1.wav)
+    grand_c4_loud_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_C3_v4_rr1.wav)
+    grand_c4_soft_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_C3_v2_rr1.wav)
+    grand_c6_soft_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_C5_v2_rr1.wav)
+    grand_d5_soft_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_D4_v2_rr1.wav)
+    grand_e4_loud_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_E3_v4_rr1.wav)
+    grand_e4_soft_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_E3_v2_rr1.wav)
+    grand_f3_loud_01.flac  (from 0.00 s, 2.42 s long, GrandPno_Main_Sus_F2_v4_rr1.wav)
+    grand_g1_loud_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_G0_v4_rr1.wav)
+    grand_g2_loud_01.flac  (from 0.00 s, 2.89 s long, GrandPno_Main_Sus_G1_v4_rr1.wav)
+    grand_g4_loud_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_G3_v4_rr1.wav)
+    grand_g4_soft_01.flac  (from 0.00 s, 3.06 s long, GrandPno_Main_Sus_G3_v2_rr1.wav)
+    grand_g6_soft_01.flac  (from 0.00 s, 2.86 s long, GrandPno_Main_Sus_G5_v2_rr1.wav)

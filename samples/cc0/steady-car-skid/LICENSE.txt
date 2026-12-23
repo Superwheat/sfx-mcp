@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-car-skid. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+palenie opon
+  Author:   monosfera
+  Original: https://freesound.org/people/monosfera/sounds/628044/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burning_tyres_a_01.flac  (from 1.00 s, 8.00 s long)
+    burning_tyres_b_01.flac  (from 9.20 s, 9.20 s long)
+
+Chrysler LHS tire squeal 04 (04-25-2009)
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/71739/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tyre_squeal_01.flac  (from 7.00 s, 6.40 s long)

@@ -1,0 +1,73 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-can. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+soda can TLM 05
+  Author:   Josh Herman
+  Original: https://freesound.org/people/Josh%20Herman/sounds/81112/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soda_can_open_01.flac  (from 1.50 s, 2.1 s long)
+
+cracking a can of red bull 1
+  Author:   EyeSoelate
+  Original: https://freesound.org/people/EyeSoelate/sounds/172417/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    energy_can_crack_01.flac  (from 0.23 s, 0.39 s long)
+
+Beer Can Crush 04
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/322427/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    beer_can_crush_01.flac  (from 0.50 s, 1.5 s long)
+    beer_can_crush_02.flac  (from 1.52 s, 1.13 s long)
+    beer_can_crush_03.flac  (from 0.70 s, 0.8 s long)
+
+soda - can - crunch 04
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/398981/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soda_can_crunch_01.flac  (from 0.00 s, 0.35 s long)
+
+Open Can
+  Author:   squareal
+  Original: https://freesound.org/people/squareal/sounds/237395/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cola_can_open_01.flac  (from 0.11 s, 1.14 s long)
+    cola_can_tab_push_01.flac  (from 1.60 s, 0.7 s long)
+
+Can Opening fizzy drink soda pop high quality
+  Author:   CADSoundDesignEmporium
+  Original: https://freesound.org/people/CADSoundDesignEmporium/sounds/513823/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fizzy_can_open_01.flac  (from 0.11 s, 1.39 s long)
+
+Beer can crush
+  Author:   DMDoom
+  Original: https://freesound.org/people/DMDoom/sounds/445240/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    beer_can_fist_crush_01.flac  (from 0.03 s, 0.75 s long)
+    beer_can_fist_crush_02.flac  (from 0.80 s, 1.05 s long)
+
+soda - can - crunch 03
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/398982/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soda_can_crunch_02.flac  (from 0.00 s, 0.35 s long)

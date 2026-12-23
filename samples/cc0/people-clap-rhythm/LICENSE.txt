@@ -1,0 +1,34 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-clap-rhythm. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ovation
+  Author:   tosha73
+  Original: https://freesound.org/people/tosha73/sounds/504647/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    concert_hall_in_time_01.flac  (from 18.17 s, 10.23 s long)
+    concert_hall_in_time_02.flac  (from 14.60 s, 10.20 s long)
+
+Audience clapping
+  Author:   makkaydani
+  Original: https://freesound.org/people/makkaydani/sounds/570892/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    theatre_in_time_01.flac  (from 15.82 s, 10.18 s long)
+    theatre_in_time_02.flac  (from 17.89 s, 10.21 s long)
+
+clapping group unisono
+  Author:   Yuval
+  Original: https://freesound.org/people/Yuval/sounds/197435/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eight_people_in_time_01.flac  (from 23.52 s, 9.68 s long)
+    eight_people_in_time_02.flac  (from 18.30 s, 9.71 s long)
+    eight_people_in_time_03.flac  (from 38.82 s, 9.68 s long)
+    eight_people_in_time_04.flac  (from 45.33 s, 9.68 s long)

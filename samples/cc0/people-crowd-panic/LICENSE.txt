@@ -1,0 +1,31 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-crowd-panic. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Crowd in panic
+  Author:   IENBA
+  Original: https://freesound.org/people/IENBA/sounds/491405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mixed_crowd_screams_01.flac  (from 0.90 s, 9.55 s long)
+    mixed_crowd_screams_02.flac  (from 13.45 s, 9.20 s long)
+    mixed_crowd_screams_03.flac  (from 24.90 s, 9.70 s long)
+
+Ahgghh ses2
+  Author:   freesound
+  Original: https://freesound.org/people/freesound/sounds/25273/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    three_hundred_scream_01.flac  (from 0.50 s, 9.80 s long)
+
+Crowd Screaming
+  Author:   DigestContent
+  Original: https://freesound.org/people/DigestContent/sounds/459101/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    school_screams_01.flac  (from 1.60 s, 10.00 s long)

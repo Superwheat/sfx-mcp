@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-quad-bike. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Quad Bike ATV Engine
+  Author:   theneedle.tv
+  Original: https://freesound.org/people/theneedle.tv/sounds/379915/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    quad_revs_01.flac  (from 9.46 s, 11.00 s long)
+    quad_starts_01.flac  (from 0.06 s, 5.94 s long)
+
+ATV Revving engine
+  Author:   SomeoneCool15
+  Original: https://freesound.org/people/SomeoneCool15/sounds/419091/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    quad_revs_from_idle_01.flac  (from 0.03 s, 6.77 s long)
+
+ATV Engine Medium Rev
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340668/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    quad_steady_revs_01.flac  (from 0.02 s, 5.78 s long)

@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-weed-trimmer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Grass strimmer
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/580535/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    strimmer_on_edging_01.flac  (from 37.50 s, 28.50 s long)
+
+Grass Strimmer
+  Author:   squashy555
+  Original: https://freesound.org/people/squashy555/sounds/274296/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    strimmer_long_grass_01.flac  (from 6.40 s, 9.80 s long)
+
+STRIMMER - 3
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/511745/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    strimmer_garden_01.flac  (from 8.70 s, 8.30 s long)
+
+Strimmer
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/384925/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    petrol_strimmer_01.flac  (from 10.00 s, 23.00 s long)

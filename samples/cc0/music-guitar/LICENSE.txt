@@ -1,0 +1,69 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-guitar. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+C full
+  Author:   SpeedY
+  Original: https://freesound.org/people/SpeedY/sounds/8468/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nylon_c_major_01.flac  (from 0.03 s, 3.99 s long)
+
+Amin full
+  Author:   SpeedY
+  Original: https://freesound.org/people/SpeedY/sounds/8455/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nylon_a_minor_01.flac  (from 0.04 s, 4.00 s long)
+
+Guitar chord
+  Author:   SeryLis
+  Original: https://freesound.org/people/SeryLis/sounds/181425/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    classical_chord_01.flac  (from 0.00 s, 4.01 s long)
+
+acoustic guitar chords
+  Author:   Garuda1982
+  Original: https://freesound.org/people/Garuda1982/sounds/337128/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_string_chord_01.flac  (from 13.64 s, 3.94 s long)
+
+Open Guitar Chords Strum (E, A Minor, D, G, and C)
+  Author:   afleetingspeck
+  Original: https://freesound.org/people/afleetingspeck/sounds/140697/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_strum_e_minor_01.flac  (from 3.42 s, 1.49 s long)
+
+Open Guitar Chords Strum (E, A Minor, D, G, and C)
+  Author:   afleetingspeck
+  Original: https://freesound.org/people/afleetingspeck/sounds/140697/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_strum_a_minor_01.flac  (from 9.06 s, 1.15 s long)
+
+Open Guitar Chords Strum (E, A Minor, D, G, and C)
+  Author:   afleetingspeck
+  Original: https://freesound.org/people/afleetingspeck/sounds/140697/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_strum_g_01.flac  (from 20.50 s, 1.21 s long)
+
+Open Guitar Chords Strum (E, A Minor, D, G, and C)
+  Author:   afleetingspeck
+  Original: https://freesound.org/people/afleetingspeck/sounds/140697/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_strum_c_01.flac  (from 26.48 s, 1.43 s long)

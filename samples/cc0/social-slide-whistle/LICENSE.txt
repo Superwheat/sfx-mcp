@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-slide-whistle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+bb - Slide Whistle (Aug 2021).
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, per the maker's readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds (WAV)
+  Files:
+    slide_whistle_drop_01.flac  (from 0.00 s of Fast Drop.wav, 0.69 s long)
+    slide_whistle_drop_02.flac  (from 0.00 s of Fast Drop 2.wav, 0.72 s long)
+    slide_whistle_drop_03.flac  (from 0.00 s of Tone Drop Fast.wav, 1.08 s long)
+    slide_whistle_flutter_drop_01.flac  (from 0.00 s of Flutter Drop.wav, 0.99 s long)
+    slide_whistle_wobble_drop_01.flac  (from 0.00 s of Wobble Drop.wav, 2.28 s long)
+    slide_whistle_wobble_drop_02.flac  (from 0.00 s of Wobble Fall.wav, 2.18 s long)
+    slide_whistle_rise_01.flac  (from 0.00 s of Fast Rise.wav, 0.87 s long)
+    slide_whistle_rise_02.flac  (from 0.00 s of Quick Rise.wav, 0.64 s long)
+    slide_whistle_rise_03.flac  (from 0.00 s of Quick Rise 2.wav, 0.63 s long)
+    slide_whistle_wobble_rise_01.flac  (from 0.00 s of Wobble Rise.wav, 1.61 s long)
+    slide_whistle_wobble_rise_02.flac  (from 0.00 s of Wobble Rise 2.wav, 1.71 s long)
+    slide_whistle_high_toot_01.flac  (from 0.00 s of Quick High.wav, 0.93 s long)
+    slide_whistle_low_toot_01.flac  (from 0.00 s of Quick Low.wav, 1.24 s long)
+    slide_whistle_low_toot_02.flac  (from 0.00 s of Quick Low Squeak.wav, 1.07 s long)
+    slide_whistle_rise_fall_01.flac  (from 0.00 s of Fast Rise Fall.wav, 0.86 s long)
+    slide_whistle_rise_fall_02.flac  (from 0.00 s of Fast Rise Fall 2.wav, 1.03 s long)
+    slide_whistle_fall_rise_01.flac  (from 0.00 s of Fast Fall Rise.wav, 0.97 s long)

@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-slap. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+fish slap ground or snow writhing wet
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450830/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fish_slap_01.flac  (from 0.01 s, 0.44 s long)
+    fish_slap_02.flac  (from 1.10 s, 0.76 s long)
+    fish_slap_03.flac  (from 3.29 s, 0.27 s long)
+    fish_slap_04.flac  (from 3.88 s, 0.57 s long)
+    fish_slap_05.flac  (from 4.97 s, 0.53 s long)
+
+Impact: Wet Rag
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/523293/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wet_rag_hit_01.flac  (from 0.00 s, 0.33 s long)
+    wet_rag_hit_02.flac  (from 1.00 s, 0.33 s long)
+    wet_rag_hit_03.flac  (from 2.00 s, 0.33 s long)
+    wet_rag_hit_04.flac  (from 3.00 s, 0.33 s long)
+    wet_rag_hit_05.flac  (from 4.00 s, 0.33 s long)
+    wet_rag_hit_06.flac  (from 5.00 s, 0.33 s long)
+    wet_rag_hit_07.flac  (from 6.00 s, 0.33 s long)
+    wet_rag_hit_08.flac  (from 7.00 s, 0.33 s long)
+    wet_rag_hit_09.flac  (from 8.00 s, 0.33 s long)
+    wet_rag_hit_10.flac  (from 9.00 s, 0.33 s long)
+    wet_rag_hit_11.flac  (from 10.00 s, 0.33 s long)
+    wet_rag_hit_12.flac  (from 11.00 s, 0.33 s long)
+    wet_rag_hit_13.flac  (from 12.00 s, 0.33 s long)
+    wet_rag_hit_14.flac  (from 13.00 s, 0.33 s long)
+    wet_rag_hit_15.flac  (from 14.00 s, 0.33 s long)
+    wet_rag_hit_16.flac  (from 15.00 s, 0.33 s long)
+    wet_rag_hit_17.flac  (from 16.00 s, 0.33 s long)
+    wet_rag_hit_18.flac  (from 17.00 s, 0.33 s long)
+    wet_rag_hit_19.flac  (from 18.00 s, 0.33 s long)
+    wet_rag_hit_20.flac  (from 19.00 s, 0.33 s long)
+    wet_rag_hit_21.flac  (from 20.00 s, 0.33 s long)
+    wet_rag_hit_22.flac  (from 21.00 s, 0.33 s long)
+    wet_rag_hit_23.flac  (from 22.00 s, 0.33 s long)
+    wet_rag_hit_24.flac  (from 23.00 s, 0.33 s long)
+
+Meat Slap 2
+  Author:   magnuswaker
+  Original: https://freesound.org/people/magnuswaker/sounds/540076/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mincemeat_slap.flac  (from 0.07 s, 0.53 s long)
+
+Heavy, wet impact
+  Author:   puppetmaster685719
+  Original: https://freesound.org/people/puppetmaster685719/sounds/626405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    raw_meat_falls.flac  (from 0.14 s, 0.36 s long)

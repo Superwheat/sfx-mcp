@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-airport. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+airport Munich terminal busy activity movement +kid start.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/404963/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    airport_terminal_01.flac  (from 13.50 s, 11.1 s long)
+    airport_terminal_02.flac  (from 25.00 s, 11.1 s long)
+
+Ambience INT airport waiting hall gate 2 (lisbon portugal).
+  Author:   corkob
+  Original: https://freesound.org/people/corkob/sounds/392689/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gate_lounge_01.flac  (from 9.50 s, 11.1 s long)
+    gate_lounge_02.flac  (from 26.00 s, 11.1 s long)
+
+Thailand Chiang Mai airport waiting lounge at gate crowd int medium busy heavy walla mostly young voices.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/177601/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    waiting_lounge_01.flac  (from 156.50 s, 11.1 s long)
+    waiting_lounge_02.flac  (from 79.00 s, 11.1 s long)

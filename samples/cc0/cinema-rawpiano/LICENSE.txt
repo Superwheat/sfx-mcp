@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-rawpiano. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+piano string hit long 2
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148743/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bass_string_hit_01.flac  (from 0.02 s, 3.26 s long)
+
+piano string hit long 1
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148744/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bass_string_hit_02.flac  (from 0.18 s, 3.06 s long)
+
+piano string hit long 4
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148749/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bass_string_hit_03.flac  (from 0.11 s, 3.26 s long)
+
+piano string hit medium 3
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148752/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bass_string_hit_04.flac  (from 0.01 s, 3.26 s long)
+
+Detuned Piano Stabs 1
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/449802/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    broken_piano_stab_01.flac  (from 0.10 s, 1.26 s long)
+
+piano inside glissando 4
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148754/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    inside_gliss_01.flac  (from 0.30 s, 2.96 s long)
+
+piano inside glissando 2
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/148760/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    inside_gliss_02.flac  (from 0.20 s, 3.06 s long)

@@ -1,0 +1,15 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-metal. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sound effects by Luca Martone
+  Author:   Luca Martone
+  Original: https://soundeffects.lucamartone.com
+  Licence:  CC0 1.0 Universal, per the notice on that site
+  Fetched:  the same site
+  Files:
+    iron_sheet_hit_01.flac  (from 0.00 s, 2.46 s long, Impact__Iron Sheet Impact - Metallic Resonance.wav)
+    stove_plate_boom_01.flac  (from 0.00 s, 4.53 s long, materials__Pellet Stove Heat Deflector - Metal Resonance.wav)
+    stove_plate_boom_02.flac  (from 0.00 s, 4.53 s long, materials__Pellet Stove Heat Deflector 2 - Metal Resonance.wav)

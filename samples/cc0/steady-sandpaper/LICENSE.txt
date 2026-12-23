@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-sandpaper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Construction Sanding Wood Sandpaper
+  Author:   deleted_user_7146007
+  Original: https://freesound.org/people/deleted_user_7146007/sounds/383444/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_a_01.flac  (from 1.00 s, 6.20 s long)
+    sanding_a_02.flac  (from 8.17 s, 6.23 s long)
+
+Sanding a Piece Of Wood
+  Author:   CapsLok
+  Original: https://freesound.org/people/CapsLok/sounds/204948/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_block_01.flac  (from 15.35 s, 4.35 s long)

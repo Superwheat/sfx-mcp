@@ -1,0 +1,87 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-clock-winding. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+clockKey-cranking-winding-000212 0029S3 D 095-099 004-018
+  Author:   Gerent
+  Original: https://freesound.org/people/Gerent/sounds/558732/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    clock_key_turn_01.flac  (from 1.60 s, 0.46 s long)
+    clock_key_turn_02.flac  (from 2.92 s, 0.55 s long)
+    clock_key_turn_03.flac  (from 4.75 s, 0.4 s long)
+    clock_key_turn_04.flac  (from 6.07 s, 0.36 s long)
+    clock_key_turn_05.flac  (from 7.78 s, 0.54 s long)
+    clock_key_turn_06.flac  (from 9.45 s, 0.72 s long)
+    clock_key_turn_07.flac  (from 14.90 s, 0.44 s long)
+    clock_key_turn_08.flac  (from 17.95 s, 0.84 s long)
+
+clock / music-box spring mechanism wind-up
+  Author:   OrbitalChiller
+  Original: https://freesound.org/people/OrbitalChiller/sounds/171233/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_spring_turn_01.flac  (from 0.12 s, 0.82 s long)
+    music_spring_turn_02.flac  (from 1.66 s, 0.68 s long)
+    music_spring_turn_03.flac  (from 3.09 s, 0.68 s long)
+    music_spring_turn_04.flac  (from 4.48 s, 0.66 s long)
+    music_spring_turn_05.flac  (from 5.76 s, 0.94 s long)
+    music_spring_turn_06.flac  (from 7.16 s, 0.96 s long)
+    music_spring_turn_07.flac  (from 8.75 s, 0.9 s long)
+    music_spring_turn_08.flac  (from 10.23 s, 0.76 s long)
+
+windingOldAlarmClock
+  Author:   tenkism
+  Original: https://freesound.org/people/tenkism/sounds/414260/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_alarm_key_turn_01.flac  (from 0.30 s, 0.64 s long)
+    old_alarm_key_turn_02.flac  (from 1.23 s, 0.55 s long)
+    old_alarm_key_turn_03.flac  (from 2.07 s, 0.68 s long)
+    old_alarm_key_turn_04.flac  (from 3.04 s, 0.6 s long)
+    old_alarm_key_turn_05.flac  (from 3.90 s, 0.62 s long)
+
+Egg-Timer Spring Wind-up
+  Author:   LamaMakesMusic
+  Original: https://freesound.org/people/LamaMakesMusic/sounds/403518/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    egg_timer_dial_turn_01.flac  (from 1.30 s, 2.05 s long)
+    egg_timer_dial_turn_02.flac  (from 4.38 s, 1.2 s long)
+    egg_timer_dial_turn_03.flac  (from 6.12 s, 1.5 s long)
+    egg_timer_dial_turn_04.flac  (from 8.33 s, 1.72 s long)
+
+071416 Victor Victrola winding two speeds
+  Author:   thaighaudio
+  Original: https://freesound.org/people/thaighaudio/sounds/350320/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gramophone_crank_winding_01.flac  (from 0.95 s, 4.6 s long)
+    gramophone_crank_winding_02.flac  (from 6.70 s, 5.2 s long)
+
+Camera 16mm - Keystone Criterion Deluxe (dando corda)
+  Author:   reishugo
+  Original: https://freesound.org/people/reishugo/sounds/164831/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    film_camera_key_turn_01.flac  (from 0.33 s, 0.7 s long)
+    film_camera_key_turn_02.flac  (from 1.62 s, 0.7 s long)
+    film_camera_key_turn_03.flac  (from 3.09 s, 0.7 s long)
+    film_camera_key_turn_04.flac  (from 4.45 s, 0.75 s long)
+
+MECHANICALRoller-INT 8mm Film Camera Being Wound Up and being Run ZT NONE 24BIT48KHz-STEREO
+  Author:   puZZelZ
+  Original: https://freesound.org/people/puZZelZ/sounds/538601/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_film_camera_key_turn_01.flac  (from 4.45 s, 1 s long)
+    small_film_camera_button_01.flac  (from 14.38 s, 0.6 s long)

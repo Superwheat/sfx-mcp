@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-quake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sounds For Earthquakes - Stuff in Closet
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/51118/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    closet_full_of_stuff_shaking_01.flac  (from 0.02 s, 8.73 s long)
+
+Sounds For Earthquakes - Closet Shaking
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/51098/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    closet_shaking_01.flac  (from 0.00 s, 6.40 s long)
+    closet_shaking_02.flac  (from 14.95 s, 8.05 s long)
+
+Quake1
+  Author:   TheMinkman
+  Original: https://freesound.org/people/TheMinkman/sounds/199801/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    house_and_windows_shaking_01.flac  (from 24.20 s, 11.20 s long)
+    house_and_windows_shaking_02.flac  (from 10.40 s, 11.40 s long)
+
+Cup shelf rattling 
+  Author:   nick121087
+  Original: https://freesound.org/people/nick121087/sounds/232244/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cup_shelf_rattling_01.flac  (from 2.00 s, 9.00 s long)
+    cup_shelf_rattling_02.flac  (from 17.80 s, 10.20 s long)

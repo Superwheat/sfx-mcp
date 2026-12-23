@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-mud. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Bubbling Mud with Steam
+  Author:   ProductionNow
+  Original: https://freesound.org/people/ProductionNow/sounds/352904/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steaming_mud_1.flac  (from 0.10 s, 14.6 s long)
+
+Boiling Sauce
+  Author:   FalloutShuffle
+  Original: https://freesound.org/people/FalloutShuffle/sounds/628595/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thick_pool_1.flac  (from 11.60 s, 10.6 s long)

@@ -1,0 +1,373 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: transitions-swing. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Swishes 4 strong fast
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614170/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_01.flac  (from 0.18 s, 0.82 s long)
+
+Swishes 5 stronger fast
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614167/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_02.flac  (from 0.31 s, 0.9 s long)
+
+Swishes 9 hill curve stronger
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614169/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_03.flac  (from 0.13 s, 1.0 s long)
+
+Swishes 7 slower leadup strong
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614166/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_04.flac  (from 0.38 s, 1.05 s long)
+
+Swishes 7 slower leadup
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614164/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_05.flac  (from 0.21 s, 1.0 s long)
+
+Swishes 3 gentle Double
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614165/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_06.flac  (from 0.51 s, 1.05 s long)
+
+Swishes 11 gentle
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_07.flac  (from 0.23 s, 1.1 s long)
+
+Swishes 12 slower strong
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614152/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_08.flac  (from 0.00 s, 1.03 s long)
+
+Swishes 13 fast
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614151/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_09.flac  (from 0.02 s, 1.05 s long)
+
+Swishes 15 gentle slower2
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_10.flac  (from 0.22 s, 1.3 s long)
+
+Swishes 16 strong slower
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614160/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spiral_hose_swish_11.flac  (from 0.34 s, 1.3 s long)
+
+Fishing Rod Swish Swoosh
+  Author:   Mrthenoronha
+  Original: https://freesound.org/people/Mrthenoronha/sounds/371313/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fishing_rod_swish_01.flac  (from 0.04 s, 0.6 s long)
+    fishing_rod_swish_02.flac  (from 0.45 s, 0.65 s long)
+    fishing_rod_swish_03.flac  (from 1.23 s, 0.65 s long)
+    fishing_rod_swish_04.flac  (from 2.46 s, 0.65 s long)
+    fishing_rod_swish_05.flac  (from 3.83 s, 0.65 s long)
+    fishing_rod_swish_06.flac  (from 5.05 s, 0.6 s long)
+    fishing_rod_swish_07.flac  (from 6.38 s, 0.7 s long)
+    fishing_rod_swish_08.flac  (from 14.54 s, 0.7 s long)
+    fishing_rod_swish_09.flac  (from 15.71 s, 0.6 s long)
+
+Several low fast swooshes
+  Author:   Danjocross
+  Original: https://freesound.org/people/Danjocross/sounds/507470/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_pipe_swoosh_01.flac  (from 0.76 s, 0.6 s long)
+    plastic_pipe_swoosh_02.flac  (from 1.97 s, 0.6 s long)
+    plastic_pipe_swoosh_03.flac  (from 2.71 s, 0.55 s long)
+    plastic_pipe_swoosh_04.flac  (from 3.31 s, 0.6 s long)
+    plastic_pipe_swoosh_05.flac  (from 4.49 s, 0.6 s long)
+
+swinging rope
+  Author:   ssierra1202
+  Original: https://freesound.org/people/ssierra1202/sounds/391968/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_whirl_01.flac  (from 0.11 s, 2.1 s long)
+
+Wooshing
+  Author:   BOAAY
+  Original: https://freesound.org/people/BOAAY/sounds/518996/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coat_hanger_swing_01.flac  (from 0.00 s, 0.32 s long)
+    coat_hanger_swing_02.flac  (from 0.21 s, 0.43 s long)
+    coat_hanger_swing_03.flac  (from 0.53 s, 0.45 s long)
+    coat_hanger_swing_04.flac  (from 0.87 s, 0.44 s long)
+    coat_hanger_swing_05.flac  (from 1.21 s, 0.45 s long)
+
+Arrow Whoosh 2 .R
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/391444/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bamboo_swish_01.flac  (from 0.32 s, 0.67 s long)
+    bamboo_swish_02.flac  (from 1.62 s, 0.39 s long)
+    bamboo_swish_03.flac  (from 2.16 s, 0.58 s long)
+
+Slotted Spoon whoosh
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/391446/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    slotted_spoon_swish_01.flac  (from 0.62 s, 0.65 s long)
+    slotted_spoon_swish_02.flac  (from 2.12 s, 0.65 s long)
+    slotted_spoon_swish_03.flac  (from 3.71 s, 0.65 s long)
+    slotted_spoon_swish_04.flac  (from 5.25 s, 0.65 s long)
+    slotted_spoon_swish_05.flac  (from 6.96 s, 0.6 s long)
+
+Whoosh
+  Author:   jsbarrett
+  Original: https://freesound.org/people/jsbarrett/sounds/393943/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_hanger_swish_01.flac  (from 0.74 s, 0.4 s long)
+    plastic_hanger_swish_02.flac  (from 1.47 s, 0.4 s long)
+    plastic_hanger_swish_03.flac  (from 2.77 s, 0.4 s long)
+    plastic_hanger_swish_04.flac  (from 3.42 s, 0.4 s long)
+    plastic_hanger_swish_05.flac  (from 4.03 s, 0.33 s long)
+
+Cheese Grater whoosh
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/391443/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cheese_grater_swish_01.flac  (from 1.14 s, 0.65 s long)
+    cheese_grater_swish_02.flac  (from 4.39 s, 0.65 s long)
+    cheese_grater_swish_03.flac  (from 5.72 s, 0.65 s long)
+
+Golf club swinging,OWI
+  Author:   JaredPaulOW
+  Original: https://freesound.org/people/JaredPaulOW/sounds/595067/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    golf_club_swing_01.flac  (from 0.46 s, 0.56 s long)
+    golf_club_swing_02.flac  (from 2.56 s, 0.85 s long)
+    golf_club_swing_03.flac  (from 4.00 s, 0.65 s long)
+
+raquete
+  Author:   Negraovictor
+  Original: https://freesound.org/people/Negraovictor/sounds/394361/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    beach_bat_fan_01.flac  (from 0.13 s, 0.5 s long)
+    beach_bat_fan_02.flac  (from 2.62 s, 0.5 s long)
+
+Whoosh
+  Author:   BoxerDave92
+  Original: https://freesound.org/people/BoxerDave92/sounds/262829/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    racket_swing_01.flac  (from 9.33 s, 0.55 s long)
+    racket_swing_02.flac  (from 10.90 s, 0.55 s long)
+    racket_swing_03.flac  (from 12.29 s, 0.55 s long)
+    racket_swing_04.flac  (from 13.77 s, 0.55 s long)
+
+035 Smokemoviendolacabezarapidamente-003
+  Author:   aabbccddee123
+  Original: https://freesound.org/people/aabbccddee123/sounds/469460/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tube_swing_01.flac  (from 0.00 s, 0.21 s long)
+
+035 Smokemoviendolacabezarapidamente-005
+  Author:   aabbccddee123
+  Original: https://freesound.org/people/aabbccddee123/sounds/469462/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tube_swing_02.flac  (from 0.00 s, 0.4 s long)
+
+jump rope swishing
+  Author:   soundmix2020
+  Original: https://freesound.org/people/soundmix2020/sounds/611412/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    skipping_rope_turns_01.flac  (from 6.34 s, 2.1 s long)
+    skipping_rope_turns_02.flac  (from 5.46 s, 1.8 s long)
+    skipping_rope_turns_03.flac  (from 7.00 s, 2.1 s long)
+
+whoosh grendel
+  Author:   gecop
+  Original: https://freesound.org/people/gecop/sounds/571279/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    door_swing_air_01.flac  (from 0.13 s, 0.75 s long)
+    door_swing_air_02.flac  (from 1.28 s, 0.58 s long)
+    door_swing_air_03.flac  (from 2.28 s, 0.8 s long)
+
+Woosh (stick swung in the air)
+  Author:   Dalesome
+  Original: https://freesound.org/people/Dalesome/sounds/352719/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stick_swish_01.flac  (from 0.00 s, 0.49 s long)
+
+plastic whipping
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/430056/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_rod_spin_01.flac  (from 18.92 s, 1.6 s long)
+    plastic_rod_spin_02.flac  (from 20.22 s, 1.6 s long)
+    plastic_rod_spin_03.flac  (from 23.33 s, 1.5 s long)
+    plastic_rod_whip_01.flac  (from 10.86 s, 0.5 s long)
+    plastic_rod_whip_02.flac  (from 11.29 s, 0.47 s long)
+    plastic_rod_whip_03.flac  (from 11.83 s, 0.55 s long)
+    plastic_rod_whip_04.flac  (from 13.17 s, 0.45 s long)
+    plastic_rod_whip_05.flac  (from 15.03 s, 0.4 s long)
+    plastic_rod_whip_06.flac  (from 15.94 s, 0.5 s long)
+
+Air 02
+  Author:   aglinder
+  Original: https://freesound.org/people/aglinder/sounds/264468/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cane_swing_01.flac  (from 0.43 s, 0.57 s long)
+    cane_swing_02.flac  (from 1.60 s, 0.57 s long)
+    cane_swing_03.flac  (from 2.73 s, 0.57 s long)
+    cane_swing_04.flac  (from 3.91 s, 0.57 s long)
+    cane_swing_05.flac  (from 5.14 s, 0.57 s long)
+    cane_swing_06.flac  (from 12.15 s, 0.57 s long)
+    cane_swing_07.flac  (from 33.01 s, 0.57 s long)
+    cane_swing_08.flac  (from 33.88 s, 0.57 s long)
+
+Bullroarer
+  Author:   Sonic-ranger
+  Original: https://freesound.org/people/Sonic-ranger/sounds/242926/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bullroarer_turn_01.flac  (from 15.33 s, 0.64 s long)
+    bullroarer_turn_02.flac  (from 15.96 s, 0.64 s long)
+    bullroarer_turn_03.flac  (from 16.58 s, 0.65 s long)
+    bullroarer_turn_04.flac  (from 30.83 s, 0.64 s long)
+    bullroarer_turn_05.flac  (from 31.45 s, 0.64 s long)
+
+Bullroarer Field recording with zoom h2n
+  Author:   Garuda1982
+  Original: https://freesound.org/people/Garuda1982/sounds/420387/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bullroarer_turn_06.flac  (from 8.37 s, 0.44 s long)
+    bullroarer_turn_07.flac  (from 10.55 s, 0.44 s long)
+    bullroarer_turn_08.flac  (from 17.15 s, 0.44 s long)
+    bullroarer_turn_09.flac  (from 23.31 s, 0.44 s long)
+    bullroarer_turn_10.flac  (from 25.44 s, 0.44 s long)
+    bullroarer_whirl_01.flac  (from 7.68 s, 1.6 s long)
+    bullroarer_whirl_02.flac  (from 9.86 s, 1.6 s long)
+    bullroarer_whirl_03.flac  (from 24.75 s, 1.6 s long)
+
+005latigo-swoosh
+  Author:   holisoysilvi
+  Original: https://freesound.org/people/holisoysilvi/sounds/610161/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_gutter_swish_01.flac  (from 0.66 s, 0.55 s long)
+    plastic_gutter_swish_02.flac  (from 2.73 s, 0.55 s long)
+    plastic_gutter_swish_03.flac  (from 5.08 s, 0.55 s long)
+    plastic_gutter_swish_04.flac  (from 7.82 s, 0.55 s long)
+    plastic_gutter_swish_05.flac  (from 9.95 s, 0.55 s long)
+    plastic_gutter_swish_06.flac  (from 12.54 s, 0.55 s long)
+
+swish stick
+  Author:   blukotek
+  Original: https://freesound.org/people/blukotek/sounds/245864/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stick_swish_02.flac  (from 0.49 s, 0.3 s long)
+    stick_whirl_01.flac  (from 2.36 s, 1.35 s long)
+    stick_whirl_02.flac  (from 1.57 s, 1.35 s long)
+
+Hard Swing 1
+  Author:   magnuswaker
+  Original: https://freesound.org/people/magnuswaker/sounds/523230/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cardboard_throw_01.flac  (from 0.00 s, 0.44 s long)
+
+Flyswatter Whooshes
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/522934/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flyswatter_swish_01.flac  (from 0.99 s, 0.45 s long)
+    flyswatter_swish_02.flac  (from 1.99 s, 0.45 s long)
+    flyswatter_swish_03.flac  (from 2.95 s, 0.45 s long)
+    flyswatter_swish_04.flac  (from 6.97 s, 0.45 s long)
+    flyswatter_swish_05.flac  (from 9.00 s, 0.45 s long)
+    flyswatter_swish_06.flac  (from 7.97 s, 0.45 s long)
+
+Tennis racket 1
+  Author:   MIKEJONESBONES
+  Original: https://freesound.org/people/MIKEJONESBONES/sounds/511825/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tennis_racket_swing_01.flac  (from 4.00 s, 0.46 s long)
+    tennis_racket_swing_02.flac  (from 5.65 s, 0.46 s long)
+    tennis_racket_swing_03.flac  (from 9.32 s, 0.46 s long)
+    tennis_racket_swing_04.flac  (from 14.62 s, 0.46 s long)
+    tennis_racket_swing_05.flac  (from 16.35 s, 0.46 s long)

@@ -1,0 +1,60 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-heavy-guns. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+civl war canon fire.
+  Author:   adeluc4
+  Original: https://freesound.org/people/adeluc4/sounds/125348/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    civil_war_cannon_01.flac  (from 0.25 s, 1.30 s long)
+
+Launching/Shooting Propelled Grenade.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/162361/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grenade_launcher_shot_01.flac  (from 0.00 s, 1.18 s long)
+
+M-327 Mortar Shots.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/187542/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mortar_tube_shot_01.flac  (from 0.00 s, 1.44 s long)
+    mortar_tube_shot_02.flac  (from 2.00 s, 1.20 s long)
+
+Cannon Shot.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/187767/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    field_cannon_01.flac  (from 0.14 s, 5.21 s long)
+    field_cannon_02.flac  (from 6.38 s, 3.37 s long)
+
+mortar line.
+  Author:   greenbastardd
+  Original: https://freesound.org/people/greenbastardd/sounds/240567/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mortar_line_shot_01.flac  (from 72.94 s, 1.26 s long)
+    mortar_line_shot_02.flac  (from 88.31 s, 1.29 s long)
+    mortar_line_shot_03.flac  (from 56.83 s, 1.17 s long)
+    mortar_line_shot_04.flac  (from 28.86 s, 1.04 s long)
+    mortar_line_shot_06.flac  (from 68.02 s, 1.03 s long)
+    mortar_line_shot_07.flac  (from 96.02 s, 1.03 s long)
+
+explosion-02.
+  Author:   Veiler
+  Original: https://freesound.org/people/Veiler/sounds/264432/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cannon_boom_afar_01.flac  (from 0.00 s, 2.60 s long)

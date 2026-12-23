@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-water-pump. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+HandWaterPump
+  Author:   Bent.B.C.
+  Original: https://freesound.org/people/Bent.B.C./sounds/588629/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    yard_hand_pump_run_01.flac  (from 6.85 s, 10.35 s long)
+
+170624 01 village pump
+  Author:   phonoflora
+  Original: https://freesound.org/people/phonoflora/sounds/396965/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    village_hand_pump_run_01.flac  (from 7.70 s, 13.34 s long)
+
+2021-09-09-water-hand-pump
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/588559/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rusty_hand_pump_run_01.flac  (from 4.35 s, 11.16 s long)
+    rusty_pump_water_run_01.flac  (from 16.55 s, 8.66 s long)

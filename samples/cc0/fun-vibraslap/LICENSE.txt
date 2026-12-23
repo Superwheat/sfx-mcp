@@ -1,0 +1,77 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-vibraslap. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+vibraslap
+  Author:   benaraiza
+  Original: https://freesound.org/people/benaraiza/sounds/73215/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    studio_vibraslap_01.flac  (from 0.19 s, 3.91 s long)
+
+Vibraslap
+  Author:   mattyharm
+  Original: https://freesound.org/people/mattyharm/sounds/444351/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    vibraslap_01.flac  (from 0.48 s, 2.92 s long)
+
+Vibraslaps
+  Author:   jonopodmore
+  Original: https://freesound.org/people/jonopodmore/sounds/607219/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    loose_vibraslap_01.flac  (from 0.00 s, 1.70 s long)
+
+Instrument vibro slap
+  Author:   vrodge
+  Original: https://freesound.org/people/vrodge/sounds/119549/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    metallic_vibraslap_01.flac  (from 0.54 s, 2.56 s long)
+
+Vibraslap 1 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/482632/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    short_vibraslap_01.flac  (from 0.08 s, 1.32 s long)
+
+Vibraslap 1 2
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/482633/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    short_vibraslap_02.flac  (from 0.14 s, 1.11 s long)
+
+Vibraslap
+  Author:   donhershman
+  Original: https://freesound.org/people/donhershman/sounds/552748/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dark_vibraslap_01.flac  (from 0.02 s, 2.68 s long)
+
+Vibraslap (vibraslap1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375730/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    orchestra_vibraslap_01.flac  (from 0.01 s, 2.79 s long)
+
+Vibraslap (vibraslap3
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375732/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    orchestra_vibraslap_02.flac  (from 0.00 s, 2.80 s long)

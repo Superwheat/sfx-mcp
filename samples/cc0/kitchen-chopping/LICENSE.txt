@@ -1,0 +1,56 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-chopping. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+chopping onions
+  Author:   MarleneAyni
+  Original: https://freesound.org/people/MarleneAyni/sounds/569389/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    onion_chopping_on_board_01.flac  (from 34.35 s, 5.55 s long)
+    onion_chopping_on_board_02.flac  (from 39.60 s, 5.3 s long)
+    onion_fast_slicing_01.flac  (from 16.80 s, 4.55 s long)
+
+Cutting Zucchini
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/163275/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    zucchini_chop_01.flac  (from 2.74 s, 0.46 s long)
+    zucchini_chop_02.flac  (from 4.18 s, 0.57 s long)
+    zucchini_chop_03.flac  (from 5.60 s, 0.45 s long)
+    zucchini_chop_04.flac  (from 9.23 s, 0.52 s long)
+    zucchini_chop_05.flac  (from 12.12 s, 0.58 s long)
+    zucchini_chop_06.flac  (from 14.95 s, 0.6 s long)
+    zucchini_chop_07.flac  (from 18.55 s, 0.55 s long)
+    zucchini_chop_08.flac  (from 8.05 s, 0.5 s long)
+    zucchini_chop_09.flac  (from 10.55 s, 0.5 s long)
+
+Cutting Cucumber
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574177/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cucumber_chop_01.flac  (from 0.58 s, 0.75 s long)
+    cucumber_chop_02.flac  (from 2.45 s, 0.75 s long)
+    cucumber_chop_03.flac  (from 3.40 s, 0.75 s long)
+    cucumber_chop_04.flac  (from 4.28 s, 0.75 s long)
+    cucumber_chop_05.flac  (from 5.37 s, 0.75 s long)
+    cucumber_chop_06.flac  (from 6.37 s, 0.75 s long)
+    cucumber_chop_07.flac  (from 7.34 s, 0.75 s long)
+    cucumber_chop_08.flac  (from 10.23 s, 0.75 s long)
+    cucumber_chop_09.flac  (from 11.38 s, 0.75 s long)
+
+cutting peppers chopping board knife
+  Author:   spanrucker
+  Original: https://freesound.org/people/spanrucker/sounds/272220/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peppers_fast_chopping_01.flac  (from 28.55 s, 2.1 s long)
+    peppers_chopping_01.flac  (from 10.60 s, 2.4 s long)

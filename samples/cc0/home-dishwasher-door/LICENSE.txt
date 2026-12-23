@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-dishwasher-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Dishwasher Open
+  Author:   cMilan
+  Original: https://freesound.org/people/cMilan/sounds/426771/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishwasher_open_01.flac  (from 0.10 s, 0.8 s long)
+
+dishwasher-door-close
+  Author:   alienistcog
+  Original: https://freesound.org/people/alienistcog/sounds/124433/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishwasher_shut_01.flac  (from 5.78 s, 0.57 s long)
+    dishwasher_shut_02.flac  (from 13.24 s, 0.51 s long)
+    dishwasher_shut_03.flac  (from 5.49 s, 0.86 s long)
+    dishwasher_latch_01.flac  (from 11.10 s, 0.4 s long)
+    dishwasher_latch_02.flac  (from 10.31 s, 0.29 s long)
+    dishwasher_rack_01.flac  (from 2.60 s, 0.6 s long)
+    dishwasher_rack_02.flac  (from 3.58 s, 0.72 s long)
+
+04 Dishwasher
+  Author:   16HPanska_Zamecnik_Marian
+  Original: https://freesound.org/people/16HPanska_Zamecnik_Marian/sounds/498352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishwasher_click_open_01.flac  (from 0.48 s, 0.67 s long)
+    dishwasher_rack_03.flac  (from 7.42 s, 0.6 s long)
+    dishwasher_shut_04.flac  (from 10.40 s, 0.9 s long)
+    dishwasher_shut_05.flac  (from 10.56 s, 0.74 s long)
+
+dishwasher slam
+  Author:   Meklips
+  Original: https://freesound.org/people/Meklips/sounds/613374/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishwasher_slam_01.flac  (from 0.00 s, 0.9 s long)

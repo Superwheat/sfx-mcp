@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-pig. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Big Pig Eating
+  Author:   gibarroule
+  Original: https://freesound.org/people/gibarroule/sounds/365136/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_pig_grunt_01.flac  (from 0.84 s, 0.71 s long)
+    big_pig_grunt_02.flac  (from 2.14 s, 0.54 s long)
+    big_pig_grunt_03.flac  (from 3.56 s, 0.29 s long)
+    big_pig_grunt_04.flac  (from 4.40 s, 0.65 s long)
+    big_pig_grunt_05.flac  (from 6.19 s, 0.56 s long)
+    big_pig_grunt_06.flac  (from 7.03 s, 0.47 s long)
+    big_pig_grunt_07.flac  (from 7.85 s, 0.85 s long)
+    big_pig_grunt_08.flac  (from 10.20 s, 0.60 s long)
+    big_pig_grunt_09.flac  (from 13.99 s, 0.71 s long)
+    big_pig_grunt_10.flac  (from 15.96 s, 0.94 s long)
+    big_pig_grunt_11.flac  (from 17.35 s, 0.25 s long)
+    big_pig_grunt_12.flac  (from 18.56 s, 0.64 s long)
+    big_pig_grunt_13.flac  (from 22.12 s, 0.28 s long)
+    big_pig_grunt_14.flac  (from 22.75 s, 0.60 s long)
+    big_pig_grunt_15.flac  (from 23.95 s, 0.50 s long)
+    big_pig_grunt_16.flac  (from 25.10 s, 0.45 s long)
+    big_pig_grunt_17.flac  (from 26.83 s, 0.37 s long)
+    big_pig_grunt_18.flac  (from 29.24 s, 0.61 s long)
+    big_pig_grunt_19.flac  (from 31.58 s, 0.47 s long)
+    big_pig_grunt_20.flac  (from 36.85 s, 0.75 s long)
+    big_pig_grunt_21.flac  (from 40.00 s, 0.70 s long)
+    big_pig_breathing.flac  (from 0.05 s, 13.85 s long)
+
+Pig - Grunt and Squeal 3 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233176/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_grunt_and_squeal.flac  (from 0.09 s, 1.53 s long)
+
+Pig - Scream 4 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233149/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_squeal_01.flac  (from 0.00 s, 1.30 s long)
+
+Black Pigs Fighting Alentejo Portugal 2011
+  Author:   ideiasemvideo
+  Original: https://freesound.org/people/ideiasemvideo/sounds/132383/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_squeal_02.flac  (from 12.02 s, 0.40 s long)
+    pig_squeal_03.flac  (from 12.69 s, 1.09 s long)
+    pig_squeal_04.flac  (from 13.89 s, 0.45 s long)
+    pig_squeal_05.flac  (from 14.52 s, 1.00 s long)
+    pig_squeal_06.flac  (from 15.83 s, 0.67 s long)
+    pig_squeal_07.flac  (from 18.53 s, 0.69 s long)
+    pig_squeal_08.flac  (from 19.32 s, 0.58 s long)
+    pig_squeal_09.flac  (from 21.55 s, 0.34 s long)
+    pig_squeal_10.flac  (from 21.94 s, 0.48 s long)

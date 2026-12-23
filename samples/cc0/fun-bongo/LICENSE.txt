@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-bongo. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+LP MATADOR BONGO DRUM - MACHO
+  Author:   curesforbrokenhearts
+  Original: https://freesound.org/people/curesforbrokenhearts/sounds/579852/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bongo_high_01.flac  (from 0.00 s, 0.60 s long)
+
+LP MATADOR BONGO DRUM - HEMBRA
+  Author:   curesforbrokenhearts
+  Original: https://freesound.org/people/curesforbrokenhearts/sounds/579853/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bongo_low_01.flac  (from 0.00 s, 0.70 s long)
+
+bongo slaps
+  Author:   KJose
+  Original: https://freesound.org/people/KJose/sounds/620245/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bongo_slap_01.flac  (from 11.28 s, 0.47 s long)
+    bongo_slap_02.flac  (from 18.86 s, 0.34 s long)
+    bongo_slap_03.flac  (from 19.99 s, 0.31 s long)
+
+bongo opentones highdrum
+  Author:   KJose
+  Original: https://freesound.org/people/KJose/sounds/620247/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bongo_open_01.flac  (from 0.07 s, 0.53 s long)
+    bongo_open_02.flac  (from 1.25 s, 0.35 s long)

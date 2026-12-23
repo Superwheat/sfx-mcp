@@ -1,0 +1,88 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-stone-chisel. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+14GNechvatalovaJ-chisel
+  Author:   14GPanskaNechvatalova_Jana
+  Original: https://freesound.org/people/14GPanskaNechvatalova_Jana/sounds/419182/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chisel_ring_blow_01.flac  (from 0.15 s, 0.24 s long)
+    chisel_ring_blow_02.flac  (from 2.33 s, 0.22 s long)
+    chisel_ring_blow_03.flac  (from 3.75 s, 0.35 s long)
+    chisel_ring_blow_04.flac  (from 7.94 s, 0.2 s long)
+    chisel_ring_blow_05.flac  (from 8.38 s, 0.24 s long)
+    chisel_ring_blow_06.flac  (from 8.63 s, 0.25 s long)
+    chisel_ring_blow_07.flac  (from 8.89 s, 0.25 s long)
+    chisel_ring_blow_08.flac  (from 13.59 s, 0.35 s long)
+    chisel_ring_blow_09.flac  (from 17.50 s, 0.25 s long)
+    chisel_ring_blow_10.flac  (from 18.02 s, 0.25 s long)
+    chisel_ring_blow_11.flac  (from 18.54 s, 0.24 s long)
+    chisel_ring_blow_12.flac  (from 19.05 s, 0.24 s long)
+    chisel_dry_blow_01.flac  (from 23.43 s, 0.4 s long)
+    chisel_dry_blow_02.flac  (from 23.85 s, 0.32 s long)
+    chisel_dry_blow_03.flac  (from 24.74 s, 0.4 s long)
+    chisel_dry_blow_04.flac  (from 25.16 s, 0.24 s long)
+    chisel_dry_blow_05.flac  (from 25.41 s, 0.24 s long)
+    chisel_dry_blow_06.flac  (from 25.66 s, 0.4 s long)
+    chisel_dry_blow_07.flac  (from 26.93 s, 0.4 s long)
+    chisel_dry_blow_08.flac  (from 27.96 s, 0.4 s long)
+
+Hammering rock
+  Author:   ivolipa
+  Original: https://freesound.org/people/ivolipa/sounds/332163/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_rock_blow_01.flac  (from 7.75 s, 0.5 s long)
+    hammer_rock_blow_02.flac  (from 14.29 s, 0.5 s long)
+    hammer_rock_blow_03.flac  (from 15.36 s, 0.5 s long)
+    hammer_rock_blow_04.flac  (from 16.34 s, 0.5 s long)
+    hammer_rock_blow_05.flac  (from 17.56 s, 0.5 s long)
+    hammer_rock_blow_08.flac  (from 31.92 s, 0.5 s long)
+    hammer_rock_blow_09.flac  (from 35.19 s, 0.5 s long)
+    hammer_rock_blow_10.flac  (from 37.18 s, 0.5 s long)
+    hammer_rock_blow_11.flac  (from 38.12 s, 0.5 s long)
+    hammer_rock_blow_12.flac  (from 39.07 s, 0.5 s long)
+    hammer_rock_blow_13.flac  (from 42.69 s, 0.5 s long)
+    hammer_rock_blow_14.flac  (from 46.59 s, 0.5 s long)
+    hammer_rock_blow_15.flac  (from 47.56 s, 0.5 s long)
+    hammer_rock_blow_16.flac  (from 49.58 s, 0.5 s long)
+
+Cincel Piedra wav
+  Author:   Adrian-_-115
+  Original: https://freesound.org/people/Adrian-_-115/sounds/470723/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chisel_dry_stone_hit_01.flac  (from 0.07 s, 0.47 s long)
+    chisel_dry_stone_hit_02.flac  (from 1.01 s, 0.48 s long)
+    chisel_dry_stone_hit_03.flac  (from 1.50 s, 0.5 s long)
+    chisel_dry_stone_hit_04.flac  (from 2.66 s, 0.46 s long)
+    chisel_dry_stone_hit_05.flac  (from 3.14 s, 0.44 s long)
+    chisel_dry_stone_hit_06.flac  (from 3.59 s, 0.43 s long)
+    chisel_dry_stone_hit_07.flac  (from 4.04 s, 0.5 s long)
+    chisel_dry_stone_hit_08.flac  (from 6.21 s, 0.46 s long)
+    chisel_dry_stone_hit_09.flac  (from 7.85 s, 0.5 s long)
+    chisel_dry_stone_hit_10.flac  (from 8.37 s, 0.48 s long)
+    chisel_dry_stone_hit_11.flac  (from 8.86 s, 0.5 s long)
+    chisel_dry_stone_hit_12.flac  (from 11.91 s, 0.5 s long)
+    chisel_dry_stone_hit_13.flac  (from 12.47 s, 0.5 s long)
+
+paisaje-sonoro-uem-cincel de marmo
+  Author:   nicco33
+  Original: https://freesound.org/people/nicco33/sounds/486013/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chisel_marble_hit_02.flac  (from 2.47 s, 0.56 s long)
+    chisel_marble_hit_03.flac  (from 7.18 s, 0.6 s long)
+    chisel_marble_hit_06.flac  (from 11.74 s, 0.45 s long)
+    chisel_marble_hit_07.flac  (from 12.75 s, 0.54 s long)
+    chisel_marble_hit_08.flac  (from 14.81 s, 0.48 s long)
+    chisel_marble_hit_09.flac  (from 15.98 s, 0.5 s long)
+    chisel_marble_hit_10.flac  (from 17.91 s, 0.6 s long)
+    chisel_marble_hit_11.flac  (from 18.93 s, 0.6 s long)

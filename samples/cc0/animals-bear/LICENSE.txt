@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-bear. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Grizzly Bear growl eating
+  Author:   Nivatius
+  Original: https://freesound.org/people/Nivatius/sounds/519599/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grizzly_growl_01.flac  (from 8.95 s, 5.50 s long)
+    grizzly_growl_02.flac  (from 24.30 s, 5.15 s long)
+    grizzly_growl_03.flac  (from 29.30 s, 3.00 s long)
+    grizzly_growl_04.flac  (from 47.05 s, 3.95 s long)
+
+move and growl grizzly bear
+  Author:   Nivatius
+  Original: https://freesound.org/people/Nivatius/sounds/519596/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grizzly_roar_01.flac  (from 4.05 s, 1.70 s long)
+    grizzly_roar_02.flac  (from 7.95 s, 1.05 s long)
+
+yell-YELLGrizzlyBearVocalizations
+  Author:   Nivatius
+  Original: https://freesound.org/people/Nivatius/sounds/519518/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grizzly_yell_01.flac  (from 32.98 s, 1.77 s long)
+    grizzly_yell_02.flac  (from 0.92 s, 2.63 s long)
+    grizzly_yell_03.flac  (from 54.22 s, 3.48 s long)
+    grizzly_rumble_01.flac  (from 16.25 s, 3.77 s long)
+    grizzly_rumble_02.flac  (from 41.00 s, 5.50 s long)
+    grizzly_rumble_03.flac  (from 25.92 s, 2.08 s long)

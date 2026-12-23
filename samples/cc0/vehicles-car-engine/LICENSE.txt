@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-engine. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+car start 5 feet from engine (open hood)
+  Author:   soundman9826
+  Original: https://freesound.org/people/soundman9826/sounds/410137/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    buick_start_engine_bay_01.flac  (from 2.70 s, 5.7 s long)
+
+23 StartBig 4062
+  Author:   Chippy569
+  Original: https://freesound.org/people/Chippy569/sounds/162526/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mercedes_190e_start_rev_01.flac  (from 0.10 s, 5.9 s long)
+
+starting suburban
+  Author:   soundman9826
+  Original: https://freesound.org/people/soundman9826/sounds/571001/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    suburban_v8_start_01.flac  (from 0.50 s, 5.9 s long)
+
+1970 VW Bug Engine Starting Sputtering
+  Author:   bowlingballout
+  Original: https://freesound.org/people/bowlingballout/sounds/579211/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vw_beetle_start_01.flac  (from 4.00 s, 5.9 s long)
+    vw_beetle_failed_start_01.flac  (from 0.80 s, 3.1 s long)
+
+VW Old Timer Car Start
+  Author:   brusy
+  Original: https://freesound.org/people/brusy/sounds/431850/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vw_1200_start_01.flac  (from 10.80 s, 5.9 s long)
+    vw_1200_crank_no_start_01.flac  (from 2.70 s, 3.95 s long)
+    vw_1200_crank_no_start_02.flac  (from 6.90 s, 3.05 s long)
+
+Lotus Elise start rev idle
+  Author:   victormalloy
+  Original: https://freesound.org/people/victormalloy/sounds/113205/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lotus_elise_start_01.flac  (from 0.55 s, 5.45 s long)
+
+car start starter side
+  Author:   soundman9826
+  Original: https://freesound.org/people/soundman9826/sounds/410139/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    buick_starter_motor_01.flac  (from 2.09 s, 2.91 s long)

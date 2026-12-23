@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-timpani. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Timpani - F3 (Timpani5 Hit v4 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373922/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_high_f_01.flac  (from 0.00 s, 4.01 s long)
+
+Timpani - F3 (Timpani5 Hit v4 rr2 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373936/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_high_f_02.flac  (from 0.00 s, 4.01 s long)
+
+Timpani - C#3 (Timpani3 Hit v4 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373920/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_c_sharp_01.flac  (from 0.00 s, 4.01 s long)
+
+Timpani - A#2 (Timpani2 Hit v4 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373919/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_a_sharp_01.flac  (from 0.00 s, 4.01 s long)
+
+Timpani - F2 (Timpani1 Hit v3 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373914/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_low_f_01.flac  (from 0.00 s, 4.01 s long)
+
+Timpani - rolls - F2 (Timpani1 Roll v5 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373943/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_roll_low_f_01.flac  (from 8.00 s, 7.50 s long)
+
+Timpani - rolls - C#3 (Timpani3 Roll v5 rr1 Sum
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373945/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    timpani_roll_c_sharp_01.flac  (from 6.00 s, 7.50 s long)
+
+timp71 G p5
+  Author:   spt3125
+  Original: https://freesound.org/people/spt3125/sounds/24840/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kettle_drum_g_01.flac  (from 8.28 s, 5.72 s long)
+    kettle_drum_g_02.flac  (from 3.55 s, 4.64 s long)
+
+timp64 D# p5
+  Author:   spt3125
+  Original: https://freesound.org/people/spt3125/sounds/24825/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kettle_drum_d_sharp_01.flac  (from 2.68 s, 3.67 s long)
+    kettle_drum_d_sharp_02.flac  (from 10.28 s, 4.71 s long)

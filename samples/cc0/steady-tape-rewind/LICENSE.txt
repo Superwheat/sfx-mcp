@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-tape-rewind. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+vcr rewind
+  Author:   airblock
+  Original: https://freesound.org/people/airblock/sounds/407721/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vcr_rewind_01.flac  (from 18.60 s, 23.40 s long)
+
+VHS player rewind
+  Author:   cribbler
+  Original: https://freesound.org/people/cribbler/sounds/511454/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_player_rewind_01.flac  (from 12.20 s, 18.80 s long)
+
+Automatic tapedeck rewind, fastforward, play
+  Author:   stecman
+  Original: https://freesound.org/people/stecman/sounds/376058/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tapedeck_rewind_01.flac  (from 9.10 s, 15.70 s long)

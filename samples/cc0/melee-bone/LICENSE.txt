@@ -1,0 +1,97 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-bone. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+KleAudio CrackingBone msST
+  Author:   kleanthism
+  Original: https://freesound.org/people/kleanthism/sounds/145361/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_bone_crack_01.flac  (from 0.23 s, 0.36 s long)
+
+KleAudio CrackingBone3 msST
+  Author:   kleanthism
+  Original: https://freesound.org/people/kleanthism/sounds/145362/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_bone_crack_02.flac  (from 0.06 s, 0.33 s long)
+
+Small Bones Breaking
+  Author:   ProductionNow
+  Original: https://freesound.org/people/ProductionNow/sounds/234235/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chicken_bone_break_01.flac  (from 1.14 s, 0.41 s long)
+    chicken_bone_break_02.flac  (from 2.75 s, 0.2 s long)
+    chicken_bone_break_03.flac  (from 3.59 s, 0.21 s long)
+
+Bone Break (Celery)
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/471594/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    celery_snap_01.flac  (from 8.04 s, 0.26 s long)
+    celery_snap_02.flac  (from 14.68 s, 0.27 s long)
+    celery_snap_03.flac  (from 16.86 s, 0.19 s long)
+    celery_snap_04.flac  (from 18.90 s, 0.22 s long)
+    celery_snap_05.flac  (from 23.42 s, 0.26 s long)
+    celery_snap_06.flac  (from 25.47 s, 0.25 s long)
+    celery_snap_07.flac  (from 27.54 s, 0.21 s long)
+    celery_snap_08.flac  (from 29.50 s, 0.28 s long)
+    celery_twist_01.flac  (from 10.50 s, 0.55 s long)
+    celery_twist_02.flac  (from 42.62 s, 0.43 s long)
+
+HOR Gore Celeri 04
+  Author:   Globbie
+  Original: https://freesound.org/people/Globbie/sounds/493509/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    celery_snap_09.flac  (from 0.29 s, 0.33 s long)
+
+OWI Carrot Snap
+  Author:   matthewHoldenSound
+  Original: https://freesound.org/people/matthewHoldenSound/sounds/542556/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    carrot_snap_01.flac  (from 0.73 s, 0.24 s long)
+
+Bone Cracking 1 4
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/484021/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bone_cracking_01.flac  (from 0.00 s, 0.32 s long)
+
+Celery Breaking - Senn K6 SD 788T
+  Author:   lunchmoney
+  Original: https://freesound.org/people/lunchmoney/sounds/382043/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    celery_break_01.flac  (from 6.12 s, 0.09 s long)
+    celery_break_02.flac  (from 6.29 s, 0.14 s long)
+    celery_break_03.flac  (from 6.46 s, 0.14 s long)
+    celery_break_04.flac  (from 4.18 s, 0.14 s long)
+    celery_break_05.flac  (from 9.12 s, 0.3 s long)
+
+Ice organic crack creak - Frozen vegetable
+  Author:   Nakhas
+  Original: https://freesound.org/people/Nakhas/sounds/522884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    frozen_vegetable_crack_01.flac  (from 2.69 s, 0.08 s long)
+    frozen_vegetable_crack_02.flac  (from 15.99 s, 0.33 s long)
+    frozen_vegetable_crack_03.flac  (from 6.23 s, 0.39 s long)
+    frozen_vegetable_crack_04.flac  (from 16.77 s, 0.13 s long)
+    frozen_vegetable_crack_05.flac  (from 33.42 s, 0.14 s long)
+    frozen_vegetable_crack_06.flac  (from 21.82 s, 0.2 s long)

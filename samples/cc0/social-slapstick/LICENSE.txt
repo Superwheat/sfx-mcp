@@ -1,0 +1,17 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-slapstick. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library.
+  Author:   Versilian Studios and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    slapstick_01.flac  (from 0.00 s of slapstick_rr1.wav, 0.90 s long)
+    slapstick_02.flac  (from 0.01 s of slapstick_rr2.wav, 0.68 s long)
+    slapstick_03.flac  (from 0.01 s of slapstick_rr3.wav, 0.66 s long)
+    slapstick_soft_01.flac  (from 0.00 s of slapstick_quiet_rr1.wav, 0.20 s long)
+    slapstick_soft_02.flac  (from 0.01 s of slapstick_quiet_rr2.wav, 0.32 s long)

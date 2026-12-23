@@ -1,0 +1,100 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-balloon. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Balloon screech
+  Author:   deleted_user_958643
+  Original: https://freesound.org/people/deleted_user_958643/sounds/255163/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_rub_01.flac  (from 0.47 s, 0.43 s long)
+    balloon_rub_02.flac  (from 1.48 s, 0.72 s long)
+    balloon_rub_03.flac  (from 2.88 s, 0.47 s long)
+    balloon_rub_04.flac  (from 4.83 s, 0.59 s long)
+    balloon_rub_05.flac  (from 6.46 s, 0.74 s long)
+
+BALLOON RUB 1
+  Author:   captainPugwash
+  Original: https://freesound.org/people/captainPugwash/sounds/149964/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_rub_loud_01.flac  (from 0.15 s, 0.80 s long)
+
+Balloon rubbing
+  Author:   Huminaatio
+  Original: https://freesound.org/people/Huminaatio/sounds/266979/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_twist_01.flac  (from 58.83 s, 1.45 s long)
+    balloon_twist_02.flac  (from 60.32 s, 1.43 s long)
+    balloon_twist_03.flac  (from 59.23 s, 1.05 s long)
+
+Balloon-Deflate-02
+  Author:   Gniffelbaf
+  Original: https://freesound.org/people/Gniffelbaf/sounds/82123/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_release_01.flac  (from 0.12 s, 3.38 s long)
+
+The Designer's Choice: dc1652-cu-balloon-deflating-flying-around-room
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    balloon_release_02.flac  (from 0.00 s, 2.95 s long)
+
+Balloon Air Escape
+  Author:   belanhud
+  Original: https://freesound.org/people/belanhud/sounds/537891/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_release_03.flac  (from 0.04 s, 1.46 s long)
+
+The Designer's Choice: dc1651-cu-balloon-deflating-farting
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    balloon_release_04.flac  (from 0.00 s, 1.38 s long)
+
+Squeaky balloon
+  Author:   Huminaatio
+  Original: https://freesound.org/people/Huminaatio/sounds/266980/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_squeal_01.flac  (from 0.13 s, 1.47 s long)
+
+The Designer's Choice: dc1650-cu-balloon-deflating-air-squeals
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    balloon_squeal_02.flac  (from 17.19 s, 2.71 s long)
+    balloon_squeal_03.flac  (from 0.04 s, 2.36 s long)
+
+The Designer's Choice: dc1653-cu-balloon-deflating
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    balloon_hiss_01.flac  (from 0.30 s, 1.70 s long)
+
+Balloon Sample 01
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/367711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    balloon_hiss_02.flac  (from 0.65 s, 0.95 s long)

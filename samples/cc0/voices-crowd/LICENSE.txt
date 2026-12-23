@@ -1,0 +1,185 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-crowd. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Applause, small audience
+  Author:   nervousneal
+  Original: https://freesound.org/people/nervousneal/sounds/500977/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    club_applause_01.flac  (from 0.00 s, 5.23 s long)
+    club_applause_end_01.flac  (from 4.30 s, 3.53 s long)
+
+Small applause
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/462362/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    room_applause_01.flac  (from 0.00 s, 4.49 s long)
+
+Applause, enthusiastic, some cheering
+  Author:   peridactyloptrix
+  Original: https://freesound.org/people/peridactyloptrix/sounds/196090/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hall_applause_01.flac  (from 2.55 s, 5.08 s long)
+    hall_applause_02.flac  (from 12.00 s, 5.03 s long)
+    hall_applause_03.flac  (from 28.00 s, 5.03 s long)
+    hall_applause_end_01.flac  (from 36.60 s, 4.43 s long)
+
+Various Theatre Applause
+  Author:   Smice_6
+  Original: https://freesound.org/people/Smice_6/sounds/609446/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    theatre_applause_01.flac  (from 0.75 s, 5.03 s long)
+    theatre_applause_02.flac  (from 8.75 s, 5.03 s long)
+    theatre_applause_03.flac  (from 18.20 s, 5.03 s long)
+    theatre_applause_04.flac  (from 57.00 s, 5.03 s long)
+    theatre_applause_end_01.flac  (from 13.00 s, 3.83 s long)
+    theatre_applause_end_02.flac  (from 36.90 s, 3.43 s long)
+    theatre_whoops_01.flac  (from 26.00 s, 5.53 s long)
+
+Crowd screaming GOAL during the soccer game Mexico-Holland (Fifa world cup 2014)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/241630/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stadium_goal_01.flac  (from 0.42 s, 5.91 s long)
+    stadium_goal_02.flac  (from 8.00 s, 5.93 s long)
+
+Crowd Cheer II
+  Author:   FoolBoyMedia
+  Original: https://freesound.org/people/FoolBoyMedia/sounds/397435/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    arena_cheer_01.flac  (from 0.20 s, 5.83 s long)
+    arena_cheer_02.flac  (from 6.60 s, 5.83 s long)
+    arena_cheer_03.flac  (from 11.20 s, 5.83 s long)
+    arena_cheer_end_01.flac  (from 15.60 s, 4.81 s long)
+
+Boo 1 very angry
+  Author:   jayfrosting
+  Original: https://freesound.org/people/jayfrosting/sounds/333391/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    theatre_boo_01.flac  (from 0.10 s, 6.33 s long)
+
+crowd booing
+  Author:   HowardV
+  Original: https://freesound.org/people/HowardV/sounds/264378/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    group_boo_01.flac  (from 0.05 s, 5.58 s long)
+    group_boo_02.flac  (from 5.00 s, 5.43 s long)
+    group_boo_03.flac  (from 11.20 s, 5.43 s long)
+    group_boo_04.flac  (from 16.40 s, 4.93 s long)
+
+Crowd, large outrage then booing reaction, hockey game, 2011
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/577098/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    arena_boo_01.flac  (from 1.95 s, 5.68 s long)
+    arena_boo_02.flac  (from 11.00 s, 4.43 s long)
+    arena_boo_03.flac  (from 17.00 s, 5.83 s long)
+
+Gasp
+  Author:   laft2k
+  Original: https://freesound.org/people/laft2k/sounds/437667/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_gasp_01.flac  (from 0.11 s, 0.82 s long)
+
+Gasp 1 with surprise
+  Author:   jayfrosting
+  Original: https://freesound.org/people/jayfrosting/sounds/333412/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    theatre_gasp_01.flac  (from 0.12 s, 2.41 s long)
+
+small crowd gasp shock surprise
+  Author:   HowardV
+  Original: https://freesound.org/people/HowardV/sounds/264376/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    group_gasp_01.flac  (from 0.02 s, 3.61 s long)
+
+Crowd talking
+  Author:   Defeated_Sanity
+  Original: https://freesound.org/people/Defeated_Sanity/sounds/456818/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    foyer_murmur_01.flac  (from 48.00 s, 14.43 s long)
+    foyer_murmur_02.flac  (from 76.00 s, 14.43 s long)
+    foyer_murmur_03.flac  (from 24.00 s, 14.43 s long)
+    foyer_murmur_04.flac  (from 90.60 s, 14.43 s long)
+
+large dutch crowd internal walla 2
+  Author:   hz37
+  Original: https://freesound.org/people/hz37/sounds/393683/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    party_murmur_01.flac  (from 9.70 s, 14.53 s long)
+    party_murmur_02.flac  (from 37.00 s, 14.53 s long)
+    party_murmur_03.flac  (from 24.60 s, 14.53 s long)
+
+Dutch student laugh
+  Author:   schots
+  Original: https://freesound.org/people/schots/sounds/467963/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    student_laugh_01.flac  (from 0.20 s, 6.03 s long)
+
+Audience Laughing Applause03
+  Author:   Alcappuccino
+  Original: https://freesound.org/people/Alcappuccino/sounds/262976/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    revue_laugh_01.flac  (from 0.24 s, 3.19 s long)
+    revue_laugh_applause_01.flac  (from 0.10 s, 7.83 s long)
+
+Laugh 4 among themselves
+  Author:   jayfrosting
+  Original: https://freesound.org/people/jayfrosting/sounds/333394/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    studio_laugh_01.flac  (from 0.24 s, 7.69 s long)
+
+JM AMB INT Crowd Sport 01 - Booing
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien%20Matthey/sounds/557189/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sports_boo_01.flac  (from 3.00 s, 6.03 s long)
+    sports_boo_02.flac  (from 6.60 s, 6.03 s long)
+    sports_boo_03.flac  (from 10.40 s, 5.98 s long)
+
+Crowd Talking Discussion Concert Hall Ambiance 3
+  Author:   FunWithSound
+  Original: https://freesound.org/people/FunWithSound/sounds/588387/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hall_murmur_01.flac  (from 7.80 s, 14.13 s long)
+    hall_murmur_02.flac  (from 18.60 s, 14.23 s long)

@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-strings-long. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cello Section - vibrato sustain - C2 (susvib C1 v3 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/372831/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellos_c2_long_01.flac  (from 0.00 s, 10.30 s long)
+
+Cello Section - vibrato sustain - F#2 (susvib G1 v3 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/372839/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellos_g2_long_01.flac  (from 0.00 s, 10.80 s long)
+
+Solo Contrabass - non-vibrato sustain - C2 (BKCtbss SusNV C1 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373118/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    contrabass_c2_long_01.flac  (from 0.00 s, 9.40 s long)
+
+cello-C2
+  Author:   xserra
+  Original: https://freesound.org/people/xserra/sounds/257749/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    solo_cello_c2_01.flac  (from 0.30 s, 3.95 s long)
+
+Cello Section - tremolo - E2 (trem E1 v2 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/372860/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellos_e2_tremolo_01.flac  (from 0.20 s, 6.95 s long)
+
+Cello Section - tremolo - C2 (trem C1 v2 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/372856/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellos_c2_tremolo_01.flac  (from 0.30 s, 6.05 s long)
+
+Cello Section - tremolo - F#2 (trem G1 v2 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/372864/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellos_g2_tremolo_01.flac  (from 0.30 s, 6.25 s long)
+
+Solo Contrabass - tremolo - E1 (BKCtbss Trem E0 v1 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373156/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    contrabass_c2_tremolo_01.flac  (from 0.00 s, 8.10 s long)
+
+Violin Section - tremolo - A3 (VlnEns Trem A2 v1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374599/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    violins_a3_tremolo_01.flac  (from 0.40 s, 10.20 s long)
+
+Viola Section - tremolo - A4 (Violas trem A3 v1 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374465/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    violas_a4_tremolo_01.flac  (from 0.60 s, 10.70 s long)

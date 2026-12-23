@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-camera. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Konica 251 Camera Shutter
+  Author:   yfjesse
+  Original: https://freesound.org/people/yfjesse/sounds/579879/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    konica_shutter_01.flac  (from 0.44 s, 0.55 s long)
+    konica_film_advance_01.flac  (from 1.27 s, 0.5 s long)
+    konica_shutter_cocked_01.flac  (from 2.06 s, 0.7 s long)
+    konica_click_01.flac  (from 2.84 s, 0.4 s long)
+
+Yunon YN500 Camera Shutter
+  Author:   yfjesse
+  Original: https://freesound.org/people/yfjesse/sounds/579884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    yunon_film_wind_01.flac  (from 0.27 s, 0.58 s long)
+    yunon_film_wind_02.flac  (from 0.86 s, 0.5 s long)
+    yunon_film_wind_03.flac  (from 1.43 s, 0.5 s long)
+    yunon_wind_stop_01.flac  (from 1.98 s, 0.4 s long)
+    yunon_shutter_01.flac  (from 3.32 s, 0.45 s long)
+    yunon_shutter_02.flac  (from 3.91 s, 0.4 s long)
+
+pentax me - shutter 04
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/337229/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pentax_me_shutter_01.flac  (from 0.00 s, 0.3 s long)
+
+Nikon D800 Shutter 1 8000 Sec with Lens
+  Author:   spy15
+  Original: https://freesound.org/people/spy15/sounds/270875/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nikon_dslr_shutter_01.flac  (from 0.55 s, 0.32 s long)
+
+Minolta Camera Shutter
+  Author:   ThunderQuads
+  Original: https://freesound.org/people/ThunderQuads/sounds/467186/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    minolta_slr_shutter_01.flac  (from 0.64 s, 0.45 s long)
+    minolta_slr_shutter_02.flac  (from 4.66 s, 0.45 s long)
+    minolta_slr_shutter_03.flac  (from 9.05 s, 0.5 s long)
+    minolta_film_advance_01.flac  (from 2.90 s, 0.6 s long)
+    minolta_film_advance_02.flac  (from 6.62 s, 0.88 s long)
+
+Vintage camera clicks and wind
+  Author:   djnomore
+  Original: https://freesound.org/people/djnomore/sounds/553511/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rolleiflex_shutter_01.flac  (from 10.81 s, 0.18 s long)
+    rolleiflex_shutter_02.flac  (from 24.91 s, 0.2 s long)
+    rolleiflex_shutter_03.flac  (from 37.58 s, 0.2 s long)
+    rolleiflex_film_wind_01.flac  (from 28.05 s, 2.2 s long)
+    rolleiflex_film_wind_02.flac  (from 26.70 s, 0.7 s long)
+
+35mm film camera winding + FAST shutter click
+  Author:   keverlyhills
+  Original: https://freesound.org/people/keverlyhills/sounds/585475/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pentax_film_slr_shutter_01.flac  (from 3.18 s, 0.4 s long)
+    pentax_film_slr_shutter_02.flac  (from 6.51 s, 0.4 s long)
+    pentax_film_slr_shutter_03.flac  (from 9.43 s, 0.4 s long)

@@ -1,0 +1,93 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-book-flip. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+BB_Retail Therapy Sample Pack: Flipping Pages 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_01.flac  (from 0.00 s, 1.70 s long)
+
+BB_Retail Therapy Sample Pack: Flipping Pages 3.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_02.flac  (from 0.00 s, 1.40 s long)
+
+BB_Retail Therapy Sample Pack: Flipping Pages 5.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_03.flac  (from 0.35 s, 1.05 s long)
+
+BB_Retail Therapy Sample Pack: Flipping Pages 4.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_04.flac  (from 0.00 s, 0.72 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Riffle Pages 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_05.flac  (from 0.00 s, 0.90 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Riffle Pages 3.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_06.flac  (from 0.00 s, 0.90 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Riffle Pages 1.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    page_riffle_07.flac  (from 0.00 s, 0.90 s long)
+
+Book Flip Sounds: BookFlip_SFX_BookFlip1.wav
+  Author:   Voltiment555
+  Original: https://opengameart.org/content/book-flip-sounds
+  Licence:  CC0 1.0
+  Fetched:  github.com/zuujis-cc0
+  Files:
+    page_thumb_01.flac  (from 0.09 s, 0.89 s long)
+
+Book Flip Sounds: BookFlip_SFX_BookFlip2.wav
+  Author:   Voltiment555
+  Original: https://opengameart.org/content/book-flip-sounds
+  Licence:  CC0 1.0
+  Fetched:  github.com/zuujis-cc0
+  Files:
+    page_thumb_02.flac  (from 0.00 s, 0.57 s long)
+
+Book Flip Sounds: BookFlip_SFX_BookFlip3.wav
+  Author:   Voltiment555
+  Original: https://opengameart.org/content/book-flip-sounds
+  Licence:  CC0 1.0
+  Fetched:  github.com/zuujis-cc0
+  Files:
+    page_thumb_03.flac  (from 0.07 s, 1.41 s long)
+
+Book Flip Sounds: BookFlip_SFX_BookFlip8.wav
+  Author:   Voltiment555
+  Original: https://opengameart.org/content/book-flip-sounds
+  Licence:  CC0 1.0
+  Fetched:  github.com/zuujis-cc0
+  Files:
+    page_thumb_04.flac  (from 0.09 s, 0.91 s long)

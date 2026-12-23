@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-creaking-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Creaking Wood Door
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/524322/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_door_creak_a_01.flac  (from 0.66 s, 1.24 s long)
+    wood_door_creak_a_02.flac  (from 2.30 s, 2.1 s long)
+    wood_door_creak_a_03.flac  (from 11.35 s, 1.27 s long)
+    wood_door_creak_a_04.flac  (from 12.66 s, 1.09 s long)
+    wood_door_creak_a_05.flac  (from 14.48 s, 2.27 s long)
+    wood_door_creak_a_06.flac  (from 21.68 s, 0.97 s long)
+    wood_door_creak_a_07.flac  (from 26.36 s, 0.99 s long)
+    wood_door_creak_a_08.flac  (from 27.70 s, 1.55 s long)
+    wood_door_creak_a_09.flac  (from 29.46 s, 1.49 s long)
+    wood_door_creak_a_10.flac  (from 32.30 s, 2.1 s long)
+    wood_door_creak_a_11.flac  (from 24.09 s, 0.71 s long)
+    wood_door_creak_a_12.flac  (from 35.72 s, 1.08 s long)
+
+Old wood door creak
+  Author:   Snake16547
+  Original: https://freesound.org/people/Snake16547/sounds/433999/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_door_creak_b_01.flac  (from 4.18 s, 4.47 s long)
+    old_door_creak_b_02.flac  (from 9.54 s, 1.56 s long)
+    old_door_creak_b_03.flac  (from 13.55 s, 4.0 s long)
+    old_door_creak_b_04.flac  (from 28.02 s, 1.93 s long)
+    old_door_creak_b_05.flac  (from 33.65 s, 2.7 s long)
+    old_door_creak_b_06.flac  (from 38.55 s, 0.7 s long)
+    old_door_creak_b_07.flac  (from 40.77 s, 1.18 s long)
+    old_door_creak_b_08.flac  (from 55.20 s, 3.25 s long)
+    old_door_creak_b_09.flac  (from 62.36 s, 1.64 s long)
+    old_door_creak_b_10.flac  (from 66.10 s, 1.85 s long)
+    old_door_creak_b_11.flac  (from 0.08 s, 1.89 s long)
+    old_door_creak_b_12.flac  (from 20.47 s, 3.91 s long)
+    old_door_creak_b_13.flac  (from 31.14 s, 1.57 s long)
+    old_door_creak_b_14.flac  (from 43.30 s, 0.61 s long)
+    old_door_creak_b_15.flac  (from 45.00 s, 5.3 s long)
+
+Squeaky Wooden Door
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/476039/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeaky_door_creak_c_01.flac  (from 6.12 s, 1.43 s long)
+    squeaky_door_creak_c_02.flac  (from 7.78 s, 1.07 s long)
+    squeaky_door_latch_close_c_01.flac  (from 10.05 s, 0.8 s long)
+    squeaky_door_latch_close_c_02.flac  (from 17.77 s, 0.98 s long)
+    squeaky_door_creak_c_03.flac  (from 5.12 s, 0.99 s long)
+    squeaky_door_creak_c_04.flac  (from 24.28 s, 0.59 s long)
+    squeaky_door_latch_close_c_03.flac  (from 26.16 s, 0.61 s long)
+    squeaky_door_latch_close_c_04.flac  (from 28.03 s, 0.36 s long)

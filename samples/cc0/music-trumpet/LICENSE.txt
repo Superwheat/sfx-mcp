@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-trumpet. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Trumpet - sustain - A#4 (Sum SHTrumpet sus A#3 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_as4_held_01.flac  (from 0.00 s, 2.19 s long)
+
+Trumpet - sustain - D5 (Sum SHTrumpet sus D4 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374159/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_d5_held_01.flac  (from 0.00 s, 2.38 s long)
+
+Trumpet - sustain - E#5 (Sum SHTrumpet sus F4 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374161/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_f5_held_01.flac  (from 0.00 s, 2.31 s long)
+
+Trumpet - sustain - C6 (Sum SHTrumpet sus C5 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_c6_held_01.flac  (from 0.02 s, 2.34 s long)
+
+Trumpet - staccato - A#4 (Sum SHTrumpet stac A#3 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374083/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_as4_short_01.flac  (from 0.00 s, 0.75 s long)
+
+Trumpet - staccato - D5 (Sum SHTrumpet stac D4 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374089/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_d5_short_01.flac  (from 0.00 s, 0.75 s long)
+
+Trumpet - staccato - E#5 (Sum SHTrumpet stac F4 v3 rr1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374092/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    trumpet_f5_short_01.flac  (from 0.00 s, 0.75 s long)

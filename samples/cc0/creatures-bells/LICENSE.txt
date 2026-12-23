@@ -1,0 +1,88 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-bells. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+2022-01-14-crystal-bell-10
+  Author:   arseniiv
+  Original: https://freesound.org/people/arseniiv/sounds/614836/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crystal_bell_shaken_01.flac  (from 0.35 s, 0.61 s long)
+    crystal_bell_shaken_02.flac  (from 2.37 s, 0.68 s long)
+    crystal_bell_shaken_03.flac  (from 3.06 s, 1.02 s long)
+    crystal_bell_shaken_04.flac  (from 3.75 s, 1.00 s long)
+    crystal_bell_shaken_05.flac  (from 4.08 s, 1.25 s long)
+    crystal_bell_long_shake.flac  (from 1.62 s, 3.70 s long)
+
+CrystalBowl 96Khz24bit
+  Author:   psuess
+  Original: https://freesound.org/people/psuess/sounds/194434/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crystal_bowl_struck.flac  (from 0.37 s, 5.03 s long)
+
+Playing on wet wine glass
+  Author:   Walking.With.Microphones
+  Original: https://freesound.org/people/Walking.With.Microphones/sounds/554961/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wine_glass_sung_01.flac  (from 2.08 s, 1.44 s long)
+    wine_glass_sung_02.flac  (from 5.72 s, 2.98 s long)
+    wine_glass_sung_03.flac  (from 13.05 s, 2.85 s long)
+
+Koshi Wind Chime
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/376001/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    koshi_phrase_01.flac  (from 0.54 s, 2.08 s long)
+    koshi_phrase_02.flac  (from 13.73 s, 2.37 s long)
+    koshi_phrase_03.flac  (from 23.02 s, 2.28 s long)
+    koshi_phrase_04.flac  (from 33.03 s, 2.07 s long)
+    koshi_phrase_05.flac  (from 36.57 s, 2.13 s long)
+    koshi_phrase_06.flac  (from 43.26 s, 2.04 s long)
+    koshi_phrase_07.flac  (from 47.41 s, 2.20 s long)
+    koshi_phrase_08.flac  (from 26.13 s, 2.17 s long)
+    koshi_note_01.flac  (from 0.54 s, 0.38 s long)
+    koshi_note_02.flac  (from 8.21 s, 0.81 s long)
+    koshi_note_03.flac  (from 9.06 s, 0.84 s long)
+    koshi_note_04.flac  (from 12.53 s, 0.80 s long)
+    koshi_note_05.flac  (from 21.09 s, 0.70 s long)
+    koshi_note_06.flac  (from 31.25 s, 0.80 s long)
+    koshi_note_07.flac  (from 36.57 s, 0.81 s long)
+    koshi_note_08.flac  (from 27.81 s, 0.79 s long)
+
+TIBETAN BOWL - 3
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/518703/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tibetan_bowl_struck_01.flac  (from 4.92 s, 1.22 s long)
+    tibetan_bowl_struck_02.flac  (from 6.15 s, 1.20 s long)
+    tibetan_bowl_struck_03.flac  (from 8.43 s, 1.52 s long)
+    tibetan_bowl_struck_04.flac  (from 10.84 s, 1.01 s long)
+    tibetan_bowl_struck_05.flac  (from 12.66 s, 3.24 s long)
+
+ghost gong 2
+  Author:   electra
+  Original: https://freesound.org/people/electra/sounds/473728/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gong_rubbed_moan.flac  (from 0.12 s, 4.50 s long)
+
+Super Ball-low
+  Author:   topazioferitas
+  Original: https://freesound.org/people/topazioferitas/sounds/475369/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gong_rubbed_low_01.flac  (from 2.90 s, 4.00 s long)
+    gong_rubbed_low_02.flac  (from 7.00 s, 4.95 s long)

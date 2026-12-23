@@ -1,0 +1,80 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-katana. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Katana unsheathing.
+  Author:   Scottrex05
+  Original: https://freesound.org/people/Scottrex05/sounds/593484/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    katana_draw_slow_01.flac  (from 1.75 s, 1.75 s long)
+    katana_loosened_01.flac  (from 1.17 s, 0.45 s long)
+
+Katana sheath.
+  Author:   Scottrex05
+  Original: https://freesound.org/people/Scottrex05/sounds/593485/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    katana_guard_click_01.flac  (from 5.88 s, 0.32 s long)
+    katana_guard_click_02.flac  (from 1.56 s, 0.39 s long)
+    katana_slides_home_01.flac  (from 2.60 s, 1.95 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Katana_Sheath_Fast
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    katana_into_sheath_fast_01.flac  (from 0.10 s, 0.88 s long)
+    katana_into_sheath_fast_02.flac  (from 1.15 s, 0.77 s long)
+    katana_into_sheath_fast_03.flac  (from 2.18 s, 0.82 s long)
+    katana_into_sheath_fast_04.flac  (from 3.28 s, 0.77 s long)
+    katana_into_sheath_fast_05.flac  (from 4.32 s, 0.73 s long)
+    katana_into_sheath_fast_06.flac  (from 5.28 s, 0.82 s long)
+    katana_into_sheath_fast_07.flac  (from 6.32 s, 0.73 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Katana_Sheath_Slow
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    katana_into_sheath_slow_01.flac  (from 0.35 s, 2.55 s long)
+    katana_into_sheath_slow_02.flac  (from 3.65 s, 2.65 s long)
+    katana_into_sheath_slow_03.flac  (from 7.10 s, 2.30 s long)
+    katana_into_sheath_slow_04.flac  (from 10.95 s, 3.65 s long)
+
+Medieval sound effects - Weapon Textures: medieval_sfx_textures_1_of_2_Katana_Swing
+  Author:   MedicineStorm
+  Original: https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    katana_swing_01.flac  (from 0.22 s, 0.44 s long)
+    katana_swing_02.flac  (from 1.20 s, 0.42 s long)
+    katana_swing_03.flac  (from 2.18 s, 0.42 s long)
+    katana_swing_04.flac  (from 3.35 s, 0.43 s long)
+    katana_swing_05.flac  (from 4.42 s, 0.43 s long)
+    katana_swing_06.flac  (from 5.66 s, 0.44 s long)
+    katana_swing_07.flac  (from 6.85 s, 0.45 s long)
+    katana_swing_08.flac  (from 7.85 s, 0.45 s long)
+
+sheath sword.
+  Author:   Qat
+  Original: https://freesound.org/people/Qat/sounds/107590/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lacquer_sheath_01.flac  (from 0.03 s, 0.60 s long)
+
+Unsheathing the sword.
+  Author:   ihitokage
+  Original: https://freesound.org/people/ihitokage/sounds/395364/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sword_unsheathed_long_01.flac  (from 0.18 s, 1.57 s long)

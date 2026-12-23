@@ -1,0 +1,111 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-rope. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+hamp rope creaks.
+  Author:   6polnic
+  Original: https://freesound.org/people/6polnic/sounds/231438/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hemp_creak_01.flac  (from 22.40 s, 0.95 s long)
+    hemp_creak_02.flac  (from 23.55 s, 1.10 s long)
+    hemp_creak_03.flac  (from 24.78 s, 1.17 s long)
+    hemp_creak_04.flac  (from 25.99 s, 1.11 s long)
+    hemp_creak_05.flac  (from 27.16 s, 0.99 s long)
+    hemp_creak_06.flac  (from 28.25 s, 1.15 s long)
+    hemp_creak_07.flac  (from 77.30 s, 1.40 s long)
+    hemp_creak_08.flac  (from 92.60 s, 1.30 s long)
+    hemp_creak_09.flac  (from 137.90 s, 1.10 s long)
+    hemp_creak_10.flac  (from 143.62 s, 1.28 s long)
+
+Rope Pulling:Handling.
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_tug_01.flac  (from 0.13 s, 0.27 s long)
+    rope_tug_02.flac  (from 1.44 s, 0.26 s long)
+    rope_tug_03.flac  (from 3.42 s, 0.28 s long)
+    rope_tug_04.flac  (from 4.05 s, 0.25 s long)
+    rope_tug_05.flac  (from 6.46 s, 0.24 s long)
+    rope_handling_01.flac  (from 0.51 s, 0.49 s long)
+    rope_handling_02.flac  (from 2.18 s, 0.54 s long)
+    rope_handling_03.flac  (from 5.39 s, 0.61 s long)
+
+Mooring Rope.
+  Author:   Rmutt
+  Original: https://freesound.org/people/Rmutt/sounds/145721/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mooring_strain_01.flac  (from 54.30 s, 2.65 s long)
+    mooring_strain_02.flac  (from 58.00 s, 1.95 s long)
+
+Rope - leash - medium - stretched - tighten - whoosh.
+  Author:   ValentinPetiteau
+  Original: https://freesound.org/people/ValentinPetiteau/sounds/624485/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leash_snap_taut_01.flac  (from 0.48 s, 0.67 s long)
+    leash_snap_taut_02.flac  (from 2.02 s, 0.64 s long)
+    leash_snap_taut_03.flac  (from 3.19 s, 0.66 s long)
+
+cable fall.
+  Author:   cupido-1
+  Original: https://freesound.org/people/cupido-1/sounds/556503/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_lands_01.flac  (from 2.78 s, 0.82 s long)
+    rope_lands_02.flac  (from 6.64 s, 0.56 s long)
+    rope_lands_03.flac  (from 10.15 s, 0.55 s long)
+    rope_lands_04.flac  (from 14.08 s, 0.42 s long)
+    rope_lands_05.flac  (from 17.36 s, 0.44 s long)
+    rope_lands_06.flac  (from 20.98 s, 0.72 s long)
+    rope_lands_07.flac  (from 29.39 s, 0.71 s long)
+    rope_lands_08.flac  (from 32.58 s, 1.36 s long)
+    rope_lands_09.flac  (from 35.31 s, 0.49 s long)
+    rope_lands_10.flac  (from 41.37 s, 0.73 s long)
+
+ROPE GOES TIGHT.
+  Author:   dansotak
+  Original: https://freesound.org/people/dansotak/sounds/137711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_snap_tight_01.flac  (from 5.92 s, 0.28 s long)
+    rope_snap_tight_02.flac  (from 9.28 s, 0.32 s long)
+    rope_snap_tight_03.flac  (from 11.80 s, 0.25 s long)
+    rope_snap_tight_04.flac  (from 14.34 s, 0.36 s long)
+    rope_snap_tight_05.flac  (from 17.32 s, 0.28 s long)
+
+String tightens and whips.
+  Author:   romeoplank
+  Original: https://freesound.org/people/romeoplank/sounds/337668/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    string_whip_01.flac  (from 0.50 s, 1.10 s long)
+    string_whip_02.flac  (from 2.06 s, 0.35 s long)
+    string_whip_03.flac  (from 2.48 s, 0.42 s long)
+
+cut rope.
+  Author:   zepurple
+  Original: https://freesound.org/people/zepurple/sounds/540266/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cut_rope_01.flac  (from 0.00 s, 0.60 s long)
+
+Whoosh Rope.
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/473583/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_whoosh_01.flac  (from 0.07 s, 0.33 s long)

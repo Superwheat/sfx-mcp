@@ -1,0 +1,156 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: transitions-cloth. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Umbrella Flapping - Senn K6 SD 788T
+  Author:   lunchmoney
+  Original: https://freesound.org/people/lunchmoney/sounds/383112/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    umbrella_flap_01.flac  (from 22.94 s, 0.6 s long)
+    umbrella_flap_02.flac  (from 10.29 s, 0.65 s long)
+    umbrella_flap_03.flac  (from 18.47 s, 0.6 s long)
+    umbrella_flap_04.flac  (from 11.48 s, 0.6 s long)
+    umbrella_flap_05.flac  (from 5.41 s, 0.65 s long)
+    umbrella_flap_06.flac  (from 13.80 s, 0.65 s long)
+    umbrella_flap_07.flac  (from 21.59 s, 0.65 s long)
+    umbrella_flap_08.flac  (from 23.94 s, 0.65 s long)
+    umbrella_flap_09.flac  (from 26.10 s, 0.67 s long)
+    umbrella_flap_10.flac  (from 7.75 s, 0.65 s long)
+
+Fabric flaps
+  Author:   PelicanPolice
+  Original: https://freesound.org/people/PelicanPolice/sounds/580967/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tshirt_shake_01.flac  (from 3.50 s, 0.65 s long)
+    tshirt_shake_02.flac  (from 11.83 s, 0.65 s long)
+    tshirt_shake_03.flac  (from 31.12 s, 0.55 s long)
+    tshirt_shake_04.flac  (from 36.14 s, 0.55 s long)
+    tshirt_shake_05.flac  (from 8.03 s, 0.55 s long)
+
+Leather Jacket Wooshes
+  Author:   jtnewlin13
+  Original: https://freesound.org/people/jtnewlin13/sounds/349863/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leather_jacket_swing_01.flac  (from 2.05 s, 0.6 s long)
+    leather_jacket_swing_02.flac  (from 21.08 s, 0.65 s long)
+    leather_jacket_swing_03.flac  (from 13.54 s, 0.6 s long)
+
+Various Curtains opening and closing
+  Author:   BuddyGuyTrask
+  Original: https://freesound.org/people/BuddyGuyTrask/sounds/326949/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    curtain_draw_01.flac  (from 1.37 s, 1.4 s long)
+    curtain_draw_02.flac  (from 5.71 s, 1.1 s long)
+    curtain_draw_03.flac  (from 9.87 s, 1.05 s long)
+    curtain_draw_04.flac  (from 13.63 s, 0.9 s long)
+
+Foley Whoosh Clothes
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/495390/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jacket_swing_01.flac  (from 0.00 s, 0.51 s long)
+    jacket_swing_02.flac  (from 1.25 s, 0.75 s long)
+    jacket_swing_03.flac  (from 2.70 s, 0.7 s long)
+    jacket_swing_04.flac  (from 3.81 s, 0.75 s long)
+    jacket_swing_05.flac  (from 5.01 s, 0.7 s long)
+    jacket_swing_06.flac  (from 6.13 s, 0.7 s long)
+
+Shirt Whoosh 2
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/391447/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shirt_swish_01.flac  (from 0.24 s, 0.8 s long)
+    shirt_swish_02.flac  (from 3.35 s, 0.8 s long)
+    shirt_swish_03.flac  (from 6.79 s, 0.8 s long)
+    shirt_swish_04.flac  (from 8.45 s, 0.8 s long)
+
+Shirt Whoosh 1
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/391448/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shirt_swish_05.flac  (from 0.31 s, 0.8 s long)
+    shirt_swish_06.flac  (from 6.60 s, 0.85 s long)
+    shirt_swish_07.flac  (from 9.44 s, 0.85 s long)
+
+Fabric flap 1
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475441/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fabric_flap_01.flac  (from 3.59 s, 0.85 s long)
+    fabric_flap_02.flac  (from 5.10 s, 0.9 s long)
+    fabric_flap_03.flac  (from 6.91 s, 0.85 s long)
+    fabric_flap_04.flac  (from 8.14 s, 0.8 s long)
+    fabric_flap_05.flac  (from 12.91 s, 0.8 s long)
+    fabric_flap_06.flac  (from 11.61 s, 0.85 s long)
+
+Blanket Shaking Movement 2 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/493272/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blanket_shake_01.flac  (from 0.01 s, 0.78 s long)
+
+Fluffing A Blanket
+  Author:   HeyHeyHHere
+  Original: https://freesound.org/people/HeyHeyHHere/sounds/489066/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blanket_shake_02.flac  (from 4.11 s, 0.8 s long)
+    blanket_shake_03.flac  (from 5.24 s, 1.05 s long)
+    blanket_shake_04.flac  (from 6.59 s, 0.65 s long)
+    blanket_shake_05.flac  (from 7.88 s, 0.95 s long)
+    blanket_shake_06.flac  (from 8.93 s, 1.0 s long)
+    blanket_shake_07.flac  (from 10.00 s, 1.0 s long)
+    blanket_shake_08.flac  (from 11.01 s, 1.1 s long)
+
+Whoosh medium tone
+  Author:   Techienanna
+  Original: https://freesound.org/people/Techienanna/sounds/584127/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    curtain_sweep_01.flac  (from 0.00 s, 0.97 s long)
+
+Blanket Shaking Movement 2 5
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/493276/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blanket_shake_09.flac  (from 0.08 s, 1.06 s long)
+
+Blanket Shaking Movement 1 5
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/493282/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blanket_shake_10.flac  (from 0.03 s, 1.02 s long)
+
+Movement
+  Author:   2create
+  Original: https://freesound.org/people/2create/sounds/391551/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    body_movement_air_01.flac  (from 0.44 s, 0.7 s long)

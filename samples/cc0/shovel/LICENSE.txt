@@ -1,0 +1,50 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: shovel. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Digging v1
+  Author:   wormletter
+  Original: https://freesound.org/people/wormletter/sounds/513866/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shovel_dig_gravelly_dirt_01.flac  (from 0.07 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_02.flac  (from 1.89 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_03.flac  (from 3.93 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_04.flac  (from 5.78 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_05.flac  (from 7.81 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_06.flac  (from 11.55 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_07.flac  (from 15.12 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_08.flac  (from 16.93 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_09.flac  (from 26.06 s, 0.77 s long)
+    shovel_dig_gravelly_dirt_10.flac  (from 29.48 s, 0.77 s long)
+
+Shovel in dirt
+  Author:   RavenWolfProds
+  Original: https://freesound.org/people/RavenWolfProds/sounds/503672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shovel_dig_and_throw_dirt_01.flac  (from 0.04 s, 1.18 s long)
+    shovel_dig_and_throw_dirt_02.flac  (from 1.46 s, 1.13 s long)
+    shovel_dig_and_throw_dirt_03.flac  (from 2.83 s, 1.03 s long)
+    shovel_dig_and_throw_dirt_04.flac  (from 4.01 s, 1.08 s long)
+    shovel_dig_and_throw_dirt_05.flac  (from 5.20 s, 1.03 s long)
+    shovel_dig_and_throw_dirt_06.flac  (from 6.29 s, 1.03 s long)
+    shovel_dig_and_throw_dirt_07.flac  (from 7.39 s, 1.08 s long)
+    shovel_dig_and_throw_dirt_08.flac  (from 8.53 s, 0.85 s long)
+    shovel_dig_and_throw_dirt_09.flac  (from 9.42 s, 1.23 s long)
+
+Spade digging
+  Author:   Spyboticer
+  Original: https://freesound.org/people/Spyboticer/sounds/407186/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spade_chop_dirt_01.flac  (from 2.57 s, 0.42 s long)
+    spade_chop_dirt_02.flac  (from 7.55 s, 0.82 s long)
+    spade_chop_dirt_03.flac  (from 3.28 s, 0.42 s long)
+    spade_chop_dirt_04.flac  (from 12.46 s, 0.42 s long)
+    spade_chop_dirt_05.flac  (from 10.84 s, 0.42 s long)

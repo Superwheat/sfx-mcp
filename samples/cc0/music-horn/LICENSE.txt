@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-horn. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Battle horn 1
+  Author:   kirmm
+  Original: https://freesound.org/people/kirmm/sounds/392180/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    battle_horn_01.flac  (from 0.05 s, 2.44 s long)
+
+Horn002
+  Author:   freefire66
+  Original: https://freesound.org/people/freefire66/sounds/175946/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    medieval_horn_01.flac  (from 0.96 s, 2.19 s long)
+
+F Horn - sustain - A3 (MOHorn sus A2 v3 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373261/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    french_horn_a3_01.flac  (from 0.00 s, 2.55 s long)
+
+F Horn - sustain - C4 (MOHorn sus C3 v3 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373263/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    french_horn_c4_01.flac  (from 0.02 s, 2.92 s long)
+
+F Horn - sustain - E#3 (MOHorn sus F2 v3 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373266/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    french_horn_f3_01.flac  (from 0.03 s, 2.25 s long)
+
+Prillarhorn
+  Author:   Hedmarking
+  Original: https://freesound.org/people/Hedmarking/sounds/179064/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    prillarhorn_01.flac  (from 0.15 s, 2.47 s long)

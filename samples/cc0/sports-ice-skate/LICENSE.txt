@@ -1,0 +1,36 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-ice-skate. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Skates on Ice
+  Author:   Rehanjo
+  Original: https://freesound.org/people/Rehanjo/sounds/593623/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glide_a1.flac  (from 0.02 s, 1.02 s long)
+    glide_a2.flac  (from 1.33 s, 1.55 s long)
+    glide_a3.flac  (from 3.08 s, 1.35 s long)
+    glide_a4.flac  (from 4.52 s, 1.12 s long)
+    glide_a5.flac  (from 5.83 s, 0.7 s long)
+
+skate fx
+  Author:   splodge123
+  Original: https://freesound.org/people/splodge123/sounds/249833/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rink_b1.flac  (from 5.00 s, 5.9 s long)
+    rink_b2.flac  (from 30.00 s, 2.4 s long)
+    rink_b3.flac  (from 33.90 s, 2 s long)
+
+Skating
+  Author:   13FPanska_Marval_Lukas
+  Original: https://freesound.org/people/13FPanska_Marval_Lukas/sounds/379329/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rink_c1.flac  (from 1.92 s, 1.2 s long)
+    rink_c2.flac  (from 3.00 s, 1.2 s long)

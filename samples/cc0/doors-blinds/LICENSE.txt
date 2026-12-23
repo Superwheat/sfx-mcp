@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-blinds. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+window-blinds-raise-02
+  Author:   newagesoup
+  Original: https://freesound.org/people/newagesoup/sounds/347891/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blinds_raise_a_01.flac  (from 0.14 s, 1.31 s long)
+
+window-blinds-raise-lower-flutter-turn
+  Author:   newagesoup
+  Original: https://freesound.org/people/newagesoup/sounds/347890/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blinds_raise_a_02.flac  (from 12.76 s, 1.0 s long)
+    blinds_raise_a_03.flac  (from 14.60 s, 1.3 s long)
+    blinds_lower_a_01.flac  (from 9.88 s, 1.17 s long)
+    blinds_lower_a_02.flac  (from 11.11 s, 1.37 s long)
+    blinds_flutter_c_01.flac  (from 0.08 s, 2.59 s long)
+    blinds_flutter_c_02.flac  (from 3.37 s, 3.39 s long)
+    blinds_flutter_c_03.flac  (from 7.12 s, 0.48 s long)
+    blinds_flutter_c_04.flac  (from 7.84 s, 0.43 s long)
+    blinds_flutter_c_05.flac  (from 8.48 s, 0.64 s long)
+    blinds_flutter_c_06.flac  (from 9.24 s, 0.4 s long)
+
+venetian blinds pull down quick various metal rattle
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450040/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    venetian_blinds_pull_b_01.flac  (from 0.03 s, 0.87 s long)
+    venetian_blinds_pull_b_02.flac  (from 0.99 s, 0.79 s long)
+    venetian_blinds_pull_b_03.flac  (from 1.88 s, 0.64 s long)
+    venetian_blinds_pull_b_04.flac  (from 2.69 s, 0.51 s long)
+
+Blinds Open
+  Author:   timgormly
+  Original: https://freesound.org/people/timgormly/sounds/145385/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blinds_raise_d_01.flac  (from 0.10 s, 1.24 s long)
+
+Blinds Opening & Closing - Shuffles & Squeaks
+  Author:   gsb1039
+  Original: https://freesound.org/people/gsb1039/sounds/568833/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blinds_ratchet_e_01.flac  (from 39.26 s, 1.27 s long)
+    blinds_ratchet_e_02.flac  (from 9.36 s, 0.98 s long)
+    blinds_ratchet_e_03.flac  (from 3.62 s, 0.86 s long)
+    blinds_ratchet_e_04.flac  (from 18.37 s, 0.92 s long)
+    blinds_ratchet_e_05.flac  (from 43.30 s, 0.78 s long)

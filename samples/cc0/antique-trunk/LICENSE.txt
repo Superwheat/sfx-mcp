@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: antique-trunk. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Opening Antique Trunk - Latches and Opening
+  Author:   OverlookHotelRecords (formerly rodincoil)
+  Original: https://freesound.org/people/OverlookHotelRecords/sounds/271378/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    antique_trunk_latches_and_open_01.flac  (from 0.33 s, 6.22 s long)
+    antique_trunk_latches_open_01.flac  (from 0.32 s, 2.32 s long)
+    antique_trunk_lid_open_01.flac  (from 2.99 s, 3.56 s long)
+
+Opening Antique Trunk - More Latches
+  Author:   OverlookHotelRecords (formerly rodincoil)
+  Original: https://freesound.org/people/OverlookHotelRecords/sounds/271377/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    antique_trunk_latch_sequence_01.flac  (from 6.89 s, 1.56 s long)
+    antique_trunk_latch_sequence_02.flac  (from 27.25 s, 1.28 s long)
+    antique_trunk_latch_sequence_03.flac  (from 32.07 s, 1.23 s long)
+    antique_trunk_latch_sequence_04.flac  (from 36.42 s, 0.98 s long)
+    antique_trunk_latch_sequence_05.flac  (from 38.16 s, 1.04 s long)
+    antique_trunk_latch_sequence_06.flac  (from 39.44 s, 0.86 s long)
+    antique_trunk_latch_sequence_07.flac  (from 40.82 s, 0.73 s long)
+    antique_trunk_latch_click_01.flac  (from 9.59 s, 0.15 s long)
+    antique_trunk_latch_click_02.flac  (from 12.70 s, 0.14 s long)
+    antique_trunk_latch_click_03.flac  (from 17.06 s, 0.14 s long)
+    antique_trunk_latch_click_04.flac  (from 23.56 s, 0.13 s long)
+    antique_trunk_latch_click_05.flac  (from 24.07 s, 0.12 s long)
+    antique_trunk_latch_click_06.flac  (from 28.28 s, 0.13 s long)
+    antique_trunk_latch_click_07.flac  (from 30.20 s, 0.13 s long)
+    antique_trunk_latch_click_08.flac  (from 34.89 s, 0.12 s long)
+    antique_trunk_latch_click_09.flac  (from 35.40 s, 0.11 s long)

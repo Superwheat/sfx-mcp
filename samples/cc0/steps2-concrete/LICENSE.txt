@@ -1,0 +1,24 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-concrete. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Footsteps Walking On Concrete Floor Medium Pace
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/565711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    concrete_floor_step_01.flac  (from 1.49 s, 0.45 s long)
+    concrete_floor_step_02.flac  (from 2.94 s, 0.38 s long)
+    concrete_floor_step_03.flac  (from 4.85 s, 0.39 s long)
+    concrete_floor_step_04.flac  (from 6.32 s, 0.27 s long)
+    concrete_floor_step_05.flac  (from 8.68 s, 0.41 s long)
+    concrete_floor_step_06.flac  (from 9.15 s, 0.41 s long)
+    concrete_floor_step_07.flac  (from 9.61 s, 0.35 s long)
+    concrete_floor_step_08.flac  (from 11.04 s, 0.41 s long)
+    concrete_floor_step_09.flac  (from 11.99 s, 0.40 s long)
+    concrete_floor_step_10.flac  (from 12.92 s, 0.34 s long)
+    concrete_floor_step_11.flac  (from 17.71 s, 0.36 s long)
+    concrete_floor_step_12.flac  (from 40.34 s, 0.39 s long)

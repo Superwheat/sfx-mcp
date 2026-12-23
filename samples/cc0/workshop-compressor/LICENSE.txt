@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-compressor. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+electric air compressor close mono
+  Author:   firanthir
+  Original: https://freesound.org/people/firanthir/sounds/338970/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    garage_compressor_run_01.flac  (from 4.85 s, 11.46 s long)
+
+Air compessor pumping up pressure
+  Author:   The-Sacha-Rush
+  Original: https://freesound.org/people/The-Sacha-Rush/sounds/455305/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    workshop_compressor_run_01.flac  (from 12.85 s, 10.05 s long)
+
+Industrial-compressor
+  Author:   Astounded
+  Original: https://freesound.org/people/Astounded/sounds/478118/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    piston_compressor_run_01.flac  (from 24.35 s, 12.23 s long)

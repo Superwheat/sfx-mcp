@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-conveyor. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Print Shop Paper Conveyor 2
+  Author:   ecfike
+  Original: https://freesound.org/people/ecfike/sounds/474455/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    print_shop_conveyor_running_01.flac  (from 5.00 s, 13.5 s long)
+
+Print Shop Conveyor 1
+  Author:   ecfike
+  Original: https://freesound.org/people/ecfike/sounds/474448/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    print_shop_conveyor_items_passing_01.flac  (from 70.00 s, 13.5 s long)
+    print_shop_conveyor_item_01.flac  (from 21.50 s, 2 s long)
+
+Industrial Conveyor Belt
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/519027/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    industrial_belt_conveyor_running_01.flac  (from 26.00 s, 12 s long)

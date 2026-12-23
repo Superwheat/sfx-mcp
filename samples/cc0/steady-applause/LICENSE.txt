@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-applause. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Applaus 02
+  Author:   Chaoshamster
+  Original: https://freesound.org/people/Chaoshamster/sounds/371520/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    applause_a_01.flac  (from 8.00 s, 37.00 s long)
+
+Ovation
+  Author:   tosha73
+  Original: https://freesound.org/people/tosha73/sounds/504647/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ovation_01.flac  (from 1.50 s, 34.50 s long)
+
+Audience clapping
+  Author:   makkaydani
+  Original: https://freesound.org/people/makkaydani/sounds/570892/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    applause_c_01.flac  (from 65.60 s, 9.80 s long)

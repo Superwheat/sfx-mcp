@@ -1,0 +1,73 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-vhs. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: 0554-vhs-tape-ejected-from-vcr
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    vhs_eject_01.flac  (from 0.03 s, 0.75 s long)
+
+03 PLAY START
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613333/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_load_01.flac  (from 0.34 s, 2.96 s long)
+    vhs_load_02.flac  (from 3.56 s, 0.83 s long)
+
+21 EJECTING VHS
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613347/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_eject_02.flac  (from 0.27 s, 3.44 s long)
+
+vcr rewind
+  Author:   airblock
+  Original: https://freesound.org/people/airblock/sounds/407721/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_rewind_end_01.flac  (from 88.00 s, 5.30 s long)
+    vhs_rewind_run_01.flac  (from 60.00 s, 5.95 s long)
+
+01 INSERTING VHS IN BAY
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613335/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_insert_01.flac  (from 0.26 s, 2.39 s long)
+
+15 REWIND START
+  Author:   gear_clinkz
+  Original: https://freesound.org/people/gear_clinkz/sounds/613354/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_rewind_start_01.flac  (from 2.60 s, 3.19 s long)
+    vhs_key_press_01.flac  (from 0.09 s, 0.71 s long)
+
+vcr click
+  Author:   airblock
+  Original: https://freesound.org/people/airblock/sounds/407720/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_key_press_02.flac  (from 0.02 s, 0.28 s long)
+
+VHS player rewind
+  Author:   cribbler
+  Original: https://freesound.org/people/cribbler/sounds/511454/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vhs_rewind_spin_up_01.flac  (from 8.90 s, 5.90 s long)
+    vhs_rewind_run_down_01.flac  (from 57.60 s, 5.80 s long)

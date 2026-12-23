@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-flamethrower. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Foley Object FlameThrower Loop Stereo
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/563138/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flamethrower_a_01.flac  (from 0.05 s, 11.70 s long)
+
+FLAME THROWER
+  Author:   Guialgarve
+  Original: https://freesound.org/people/Guialgarve/sounds/572395/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    road_burner_01.flac  (from 3.60 s, 9.50 s long)
+
+Flamethrower
+  Author:   sidequesting
+  Original: https://freesound.org/people/sidequesting/sounds/494085/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flamethrower_c_01.flac  (from 8.20 s, 6.80 s long)

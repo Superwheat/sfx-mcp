@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-fridge. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Door: Fridge
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/475290/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fridge_door_open_01.flac  (from 0.02 s, 0.98 s long)
+    fridge_door_open_02.flac  (from 4.02 s, 0.98 s long)
+    fridge_door_open_03.flac  (from 8.03 s, 0.97 s long)
+    fridge_door_close_01.flac  (from 2.02 s, 0.98 s long)
+    fridge_door_close_02.flac  (from 6.03 s, 0.97 s long)
+    fridge_door_close_03.flac  (from 10.02 s, 0.98 s long)
+
+20180220 Fridge door
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/563990/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_fridge_door_open_01.flac  (from 0.12 s, 0.83 s long)
+    small_fridge_door_open_02.flac  (from 3.20 s, 0.8 s long)
+    small_fridge_door_open_03.flac  (from 13.20 s, 0.8 s long)
+    small_fridge_door_open_04.flac  (from 16.62 s, 0.78 s long)
+    small_fridge_door_close_01.flac  (from 1.78 s, 0.92 s long)
+    small_fridge_door_close_02.flac  (from 4.69 s, 0.91 s long)
+    small_fridge_door_close_03.flac  (from 14.72 s, 0.98 s long)
+    small_fridge_door_close_04.flac  (from 18.46 s, 0.94 s long)
+    small_fridge_door_close_05.flac  (from 21.82 s, 0.98 s long)
+
+Fridge Filled Open Close Bottles
+  Author:   LamaMakesMusic
+  Original: https://freesound.org/people/LamaMakesMusic/sounds/403527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    full_fridge_open_01.flac  (from 0.25 s, 1.8 s long)
+    full_fridge_close_01.flac  (from 3.42 s, 0.88 s long)
+
+Fridge Door Close
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/442999/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_fridge_close_01.flac  (from 0.12 s, 1.18 s long)

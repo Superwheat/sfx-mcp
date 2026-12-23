@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: pistol-9mm. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+gun 9mm mech cock m10
+  Author:   johanwestling
+  Original: https://freesound.org/people/johanwestling/sounds/377790/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pistol_9mm_slide_rack_01.flac  (from 1.92 s, 0.79 s long)
+    pistol_9mm_slide_rack_02.flac  (from 22.30 s, 0.9 s long)
+    pistol_9mm_slide_rack_03.flac  (from 44.16 s, 0.48 s long)
+    pistol_9mm_slide_rack_04.flac  (from 45.21 s, 0.48 s long)
+    pistol_9mm_slide_rack_05.flac  (from 46.27 s, 0.49 s long)
+    pistol_9mm_slide_rack_06.flac  (from 47.32 s, 0.53 s long)
+    pistol_9mm_slide_rack_07.flac  (from 48.42 s, 0.51 s long)
+    pistol_9mm_slide_rack_08.flac  (from 49.46 s, 0.5 s long)
+    pistol_9mm_slide_release_01.flac  (from 2.48 s, 0.11 s long)
+    pistol_9mm_slide_release_02.flac  (from 10.51 s, 0.12 s long)
+    pistol_9mm_slide_release_03.flac  (from 11.79 s, 0.12 s long)
+    pistol_9mm_slide_release_04.flac  (from 14.46 s, 0.12 s long)
+    pistol_9mm_slide_release_05.flac  (from 18.42 s, 0.13 s long)
+    pistol_9mm_slide_release_06.flac  (from 21.35 s, 0.12 s long)
+    pistol_9mm_slide_release_07.flac  (from 29.21 s, 0.12 s long)
+    pistol_9mm_slide_release_08.flac  (from 31.96 s, 0.12 s long)
+    pistol_9mm_slide_release_09.flac  (from 38.55 s, 0.11 s long)
+    pistol_9mm_slide_release_10.flac  (from 45.45 s, 0.12 s long)
+
+9mm Pistol Quick Load
+  Author:   EverydaySounds
+  Original: https://freesound.org/people/EverydaySounds/sounds/125074/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    taurus_9mm_quick_rack_01.flac  (from 2.75 s, 0.42 s long)
+    taurus_9mm_quick_rack_02.flac  (from 3.45 s, 0.47 s long)
+    taurus_9mm_quick_rack_03.flac  (from 4.11 s, 0.48 s long)
+    taurus_9mm_quick_rack_04.flac  (from 4.80 s, 0.5 s long)
+    taurus_9mm_quick_rack_05.flac  (from 5.40 s, 0.5 s long)

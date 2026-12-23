@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: coins-pour. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Coins Being Poured
+  Author:   FractalStudios
+  Original: https://freesound.org/people/FractalStudios/sounds/363089/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coins_pour_jar_01.flac  (from 1.18 s, 2.84 s long)
+    coins_pour_jar_02.flac  (from 4.03 s, 1.97 s long)
+
+Take-108 Coins 1
+  Author:   BrodieSound
+  Original: https://freesound.org/people/BrodieSound/sounds/631599/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coins_tipped_onto_table_01.flac  (from 8.97 s, 1.98 s long)
+    coins_tipped_onto_table_02.flac  (from 5.85 s, 2.1 s long)
+    coins_tipped_onto_table_03.flac  (from 4.63 s, 2.23 s long)
+
+coins-falling-022
+  Author:   Gerent
+  Original: https://freesound.org/people/Gerent/sounds/558991/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_handful_onto_pile_01.flac  (from 0.56 s, 0.44 s long)

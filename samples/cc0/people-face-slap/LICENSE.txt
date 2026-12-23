@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-face-slap. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Face Slap - Sound Pack
+  Author:   haratman
+  Original: https://freesound.org/people/haratman/sounds/414513/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    open_hand_01.flac  (from 0.54 s, 0.51 s long)
+    open_hand_03.flac  (from 3.66 s, 0.49 s long)
+
+Slap in the face
+  Author:   fernandohzilio
+  Original: https://freesound.org/people/fernandohzilio/sounds/587153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    own_cheek_01.flac  (from 2.25 s, 0.37 s long)
+
+Huge Slap in the Face
+  Author:   ArrowheadProductions
+  Original: https://freesound.org/people/ArrowheadProductions/sounds/564230/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    huge_slap_01.flac  (from 0.46 s, 0.40 s long)

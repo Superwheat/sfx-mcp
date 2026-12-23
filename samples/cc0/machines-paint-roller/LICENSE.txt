@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-paint-roller. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: mcu paint roller
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    roller_on_wall_01.flac  (from 2.66 s, 2.99 s long)
+    roller_on_wall_02.flac  (from 7.00 s, 2.45 s long)
+    roller_on_wall_03.flac  (from 9.60 s, 2.85 s long)
+    roller_on_wall_06.flac  (from 23.30 s, 2.65 s long)
+    roller_on_wall_07.flac  (from 25.98 s, 2.37 s long)
+    roller_on_wall_08.flac  (from 33.75 s, 2.35 s long)
+
+rolling paint
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito perceptu/sounds/103352/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    wet_roller_stroke_01.flac  (from 11.36 s, 1.76 s long)
+    wet_roller_stroke_02.flac  (from 13.87 s, 1.81 s long)
+    wet_roller_stroke_03.flac  (from 15.69 s, 1.16 s long)
+    wet_roller_stroke_04.flac  (from 32.73 s, 1.14 s long)
+    wet_roller_stroke_05.flac  (from 33.87 s, 1.40 s long)
+    wet_roller_stroke_06.flac  (from 36.40 s, 1.22 s long)
+    wet_roller_stroke_07.flac  (from 38.22 s, 1.34 s long)
+    wet_roller_stroke_08.flac  (from 39.58 s, 1.28 s long)
+    wet_roller_stroke_09.flac  (from 42.84 s, 0.96 s long)
+    wet_roller_stroke_10.flac  (from 43.81 s, 0.79 s long)
+    wet_roller_stroke_11.flac  (from 47.34 s, 2.28 s long)
+    wet_roller_stroke_12.flac  (from 50.15 s, 1.43 s long)

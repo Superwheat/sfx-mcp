@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-rope. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+hamp rope creaks
+  Author:   6polnic
+  Original: https://freesound.org/people/6polnic/sounds/231438/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hemp_rope_creak_01.flac  (from 13.57 s, 0.37 s long)
+    hemp_rope_creak_02.flac  (from 14.66 s, 0.43 s long)
+    hemp_rope_creak_03.flac  (from 15.91 s, 0.41 s long)
+    hemp_rope_creak_04.flac  (from 16.98 s, 0.45 s long)
+    hemp_rope_creak_05.flac  (from 18.23 s, 0.36 s long)
+    hemp_rope_creak_06.flac  (from 19.26 s, 0.39 s long)
+    hemp_rope_creak_07.flac  (from 20.45 s, 0.31 s long)
+    hemp_rope_creak_08.flac  (from 21.56 s, 0.47 s long)
+    hemp_rope_creak_09.flac  (from 24.78 s, 0.91 s long)
+
+Mooring Rope
+  Author:   Rmutt
+  Original: https://freesound.org/people/Rmutt/sounds/145721/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mooring_rope_strain_01.flac  (from 21.54 s, 0.96 s long)
+    mooring_rope_strain_02.flac  (from 24.98 s, 0.66 s long)
+    mooring_rope_strain_03.flac  (from 36.16 s, 0.91 s long)
+    mooring_rope_strain_04.flac  (from 38.41 s, 0.57 s long)
+    mooring_rope_strain_05.flac  (from 39.26 s, 0.65 s long)
+    mooring_rope_strain_06.flac  (from 58.24 s, 0.91 s long)
+    mooring_rope_strain_07.flac  (from 31.48 s, 1.21 s long)
+
+Rope Pulling:Handling
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_grab_01.flac  (from 0.13 s, 0.33 s long)
+    rope_grab_02.flac  (from 1.44 s, 0.25 s long)
+    rope_grab_03.flac  (from 3.42 s, 0.27 s long)
+    rope_grab_04.flac  (from 4.06 s, 0.27 s long)
+    rope_grab_05.flac  (from 6.45 s, 0.31 s long)
+    rope_handle_01.flac  (from 0.50 s, 0.49 s long)
+    rope_handle_02.flac  (from 2.20 s, 0.47 s long)
+    rope_handle_03.flac  (from 5.40 s, 0.57 s long)
+    rope_handle_04.flac  (from 6.79 s, 0.46 s long)

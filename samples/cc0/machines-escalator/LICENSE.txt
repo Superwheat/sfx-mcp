@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-escalator. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Escalator sounds running escalator 2
+  Author:   sleppane
+  Original: https://freesound.org/people/sleppane/sounds/499519/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    kone_escalator_runs_01.flac  (from 8.86 s, 10.70 s long)
+
+Squeaky Escalator
+  Author:   AmazingRolo
+  Original: https://freesound.org/people/AmazingRolo/sounds/144112/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    paris_escalator_squeaks_01.flac  (from 9.76 s, 14.03 s long)
+
+Escalator 2
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/328952/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dutch_station_escalator_01.flac  (from 5.86 s, 10.30 s long)

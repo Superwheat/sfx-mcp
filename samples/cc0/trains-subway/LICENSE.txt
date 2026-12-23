@@ -1,0 +1,69 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-subway. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+moscow-metro-arriving
+  Author:   stereostereo
+  Original: https://freesound.org/people/stereostereo/sounds/254646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_arrive_moscow_01.flac  (from 3.50 s, 17.00 s long)
+
+London Underground: train arriving
+  Author:   peridactyloptrix
+  Original: https://freesound.org/people/peridactyloptrix/sounds/213893/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_arrive_london_01.flac  (from 22.00 s, 18.30 s long)
+
+approaching underground train London tube station
+  Author:   JoeDinesSound
+  Original: https://freesound.org/people/JoeDinesSound/sounds/341275/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_arrive_london_02.flac  (from 2.00 s, 17.00 s long)
+
+Inside London Underground Train
+  Author:   JoeDinesSound
+  Original: https://freesound.org/people/JoeDinesSound/sounds/341264/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_ride_london_01.flac  (from 4.30 s, 11.00 s long)
+
+metro, ext, Warszawa, 2017, train type 81 (Russian), door close, take off, Centrum, station ambience, Poland
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/430986/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_departs_warsaw_01.flac  (from 5.90 s, 13.00 s long)
+
+Metro 161021 0318
+  Author:   AlexanderChe
+  Original: https://freesound.org/people/AlexanderChe/sounds/363716/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_ride_moscow_02.flac  (from 24.90 s, 18.50 s long)
+
+80 BI BUDAPEST Metro ride Nepliget to Centre 170120-202150
+  Author:   SoundEnsemble
+  Original: https://freesound.org/people/SoundEnsemble/sounds/517342/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_ride_budapest_01.flac  (from 40.95 s, 12.05 s long)
+
+metro subway Montreal leave right
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450911/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_departs_montreal_01.flac  (from 0.90 s, 19.10 s long)

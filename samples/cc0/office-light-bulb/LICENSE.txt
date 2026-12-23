@@ -1,0 +1,36 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-light-bulb. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+putting light bulb in and out of socket
+  Author:   buzbe20
+  Original: https://freesound.org/people/buzbe20/sounds/389770/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bulb_screw_01.flac  (from 0.56 s, 2.86 s long)
+    bulb_screw_02.flac  (from 3.48 s, 3.94 s long)
+    bulb_screw_03.flac  (from 12.86 s, 3.90 s long)
+    lamp_switch_click_01.flac  (from 9.86 s, 0.34 s long)
+
+Screwing in a light bulb
+  Author:   obooth3
+  Original: https://freesound.org/people/obooth3/sounds/446495/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bulb_rusty_socket_01.flac  (from 1.39 s, 1.86 s long)
+    bulb_rusty_socket_02.flac  (from 6.06 s, 4.19 s long)
+    bulb_rusty_socket_03.flac  (from 13.66 s, 1.90 s long)
+    bulb_rusty_socket_04.flac  (from 15.78 s, 2.22 s long)
+    bulb_rusty_socket_05.flac  (from 18.70 s, 1.45 s long)
+
+The Designer's Choice: 0802-lightbulb-unscrew-screw
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    bulb_turn_01.flac  (from 0.00 s, 5.50 s long)

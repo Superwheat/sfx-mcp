@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-gull. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Herring Gull 1
+  Author:   Canardo55
+  Original: https://freesound.org/people/Canardo55/sounds/538016/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    herring_gull_call_01.flac  (from 8.37 s, 0.57 s long)
+    herring_gull_call_02.flac  (from 8.94 s, 0.33 s long)
+    herring_gull_call_03.flac  (from 9.27 s, 0.32 s long)
+    herring_gull_call_04.flac  (from 9.59 s, 0.32 s long)
+    herring_gull_call_05.flac  (from 9.91 s, 0.32 s long)
+    herring_gull_call_06.flac  (from 10.23 s, 0.31 s long)
+    herring_gull_call_07.flac  (from 10.54 s, 0.32 s long)
+    herring_gull_call_08.flac  (from 10.86 s, 0.32 s long)
+    herring_gull_call_09.flac  (from 11.18 s, 0.33 s long)
+    herring_gull_call_10.flac  (from 11.51 s, 0.34 s long)
+    herring_gull_call_11.flac  (from 11.87 s, 0.41 s long)
+    herring_gull_call_12.flac  (from 12.32 s, 0.62 s long)
+    herring_gull_call_13.flac  (from 13.87 s, 0.53 s long)
+    herring_gull_call_14.flac  (from 14.55 s, 0.53 s long)
+    herring_gull_call_15.flac  (from 20.96 s, 0.43 s long)
+    herring_gull_long_call_01.flac  (from 8.37 s, 4.58 s long)
+
+Glaucous Gull B St John 190601
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574275/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glaucous_gull_cry_01.flac  (from 3.25 s, 0.71 s long)
+    glaucous_gull_cry_02.flac  (from 3.98 s, 0.96 s long)
+    glaucous_gull_cry_03.flac  (from 4.95 s, 0.95 s long)
+    glaucous_gull_cry_04.flac  (from 6.08 s, 0.95 s long)
+    glaucous_gull_cry_05.flac  (from 7.49 s, 0.95 s long)
+    glaucous_gull_cry_06.flac  (from 8.56 s, 0.95 s long)
+    glaucous_gull_cry_07.flac  (from 9.80 s, 1.05 s long)
+    glaucous_gull_cry_08.flac  (from 10.87 s, 0.95 s long)
+    glaucous_gull_cry_09.flac  (from 11.94 s, 0.95 s long)
+    glaucous_gull_cry_10.flac  (from 14.03 s, 0.95 s long)
+
+Seagull single call
+  Author:   steaq
+  Original: https://freesound.org/people/steaq/sounds/263786/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gull_yelp_01.flac  (from 0.00 s, 0.41 s long)

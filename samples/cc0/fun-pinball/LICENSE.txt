@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-pinball. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+pinball-bumper hits
+  Author:   schafferdavid
+  Original: https://freesound.org/people/schafferdavid/sounds/450265/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_bumper_01.flac  (from 3.49 s, 0.45 s long)
+    pinball_bumper_02.flac  (from 1.15 s, 0.30 s long)
+    pinball_bumper_03.flac  (from 1.45 s, 0.15 s long)
+    pinball_bumper_04.flac  (from 1.95 s, 0.22 s long)
+    pinball_bumper_05.flac  (from 4.21 s, 0.34 s long)
+    pinball_bumper_06.flac  (from 3.92 s, 0.33 s long)
+
+pinball-ball being launched by plunger
+  Author:   schafferdavid
+  Original: https://freesound.org/people/schafferdavid/sounds/450267/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_launch_01.flac  (from 1.37 s, 3.03 s long)
+
+Instant Drain
+  Author:   bassmosphere
+  Original: https://freesound.org/people/bassmosphere/sounds/384702/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_launch_02.flac  (from 0.14 s, 2.21 s long)
+
+gondolier gobble plunge
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/172269/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_launch_03.flac  (from 5.32 s, 2.38 s long)
+
+slickchick pops
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/172275/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_bumper_loud_01.flac  (from 0.11 s, 0.23 s long)
+    pinball_bumper_loud_02.flac  (from 0.55 s, 0.14 s long)
+    pinball_bumper_loud_03.flac  (from 1.94 s, 0.36 s long)
+
+nipit flips n gator
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/172267/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_flip_01.flac  (from 0.10 s, 0.37 s long)
+    pinball_flip_02.flac  (from 1.58 s, 0.37 s long)
+    pinball_flip_03.flac  (from 2.26 s, 0.62 s long)
+    pinball_flip_04.flac  (from 4.37 s, 0.43 s long)
+    pinball_flip_05.flac  (from 4.96 s, 0.69 s long)
+    pinball_flip_06.flac  (from 5.68 s, 0.72 s long)
+
+pinball-flipper hits
+  Author:   schafferdavid
+  Original: https://freesound.org/people/schafferdavid/sounds/450270/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pinball_flipper_01.flac  (from 2.50 s, 0.55 s long)
+    pinball_flipper_02.flac  (from 3.22 s, 0.56 s long)
+    pinball_flipper_03.flac  (from 5.31 s, 0.54 s long)
+    pinball_flipper_04.flac  (from 6.74 s, 0.67 s long)
+    pinball_flipper_05.flac  (from 8.27 s, 0.83 s long)
+    pinball_flipper_06.flac  (from 9.88 s, 0.62 s long)
+    pinball_flipper_07.flac  (from 3.88 s, 1.37 s long)

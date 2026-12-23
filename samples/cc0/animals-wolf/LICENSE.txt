@@ -1,0 +1,35 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-wolf. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cooper Creek 20160313 014852 solitary wolf howl very clear
+  Author:   betchkal
+  Original: https://freesound.org/people/betchkal/sounds/500646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lone_howl_01.flac  (from 1.85 s, 5.95 s long)
+    lone_howl_02.flac  (from 11.42 s, 5.93 s long)
+    lone_howl_03.flac  (from 29.24 s, 5.96 s long)
+    lone_howl_04.flac  (from 40.50 s, 5.95 s long)
+
+Bay Mtn Wolves
+  Author:   bbklong
+  Original: https://freesound.org/people/bbklong/sounds/361040/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wolf_pack_howl_01.flac  (from 33.30 s, 5.70 s long)
+    wolf_pack_howl_02.flac  (from 0.00 s, 5.90 s long)
+    wolf_pack_howl_03.flac  (from 15.80 s, 5.90 s long)
+
+Wolves - Yellowstone National Park
+  Author:   Nivatius
+  Original: https://freesound.org/people/Nivatius/sounds/519592/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    valley_howls_01.flac  (from 0.20 s, 5.85 s long)
+    valley_howls_02.flac  (from 28.55 s, 5.85 s long)

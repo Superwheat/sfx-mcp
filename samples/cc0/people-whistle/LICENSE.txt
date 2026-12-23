@@ -1,0 +1,18 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-whistle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Attention Whistle
+  Author:   taure
+  Original: https://freesound.org/people/taure/sounds/411638/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fingers_in_mouth_01.flac  (from 0.80 s, 1.00 s long)
+    fingers_in_mouth_03.flac  (from 4.40 s, 0.80 s long)
+    fingers_in_mouth_04.flac  (from 5.85 s, 1.13 s long)
+    fingers_in_mouth_05.flac  (from 7.68 s, 0.80 s long)
+    fingers_in_mouth_06.flac  (from 9.22 s, 0.77 s long)
+    fingers_in_mouth_07.flac  (from 10.88 s, 0.87 s long)

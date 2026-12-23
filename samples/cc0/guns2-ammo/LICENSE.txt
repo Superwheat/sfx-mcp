@@ -1,0 +1,50 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-ammo. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Rifle Cartridges clanging.
+  Author:   ibirdfilm
+  Original: https://freesound.org/people/ibirdfilm/sounds/128157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rifle_cartridges_clang_01.flac  (from 4.52 s, 1.98 s long)
+    rifle_cartridges_clang_02.flac  (from 6.76 s, 1.99 s long)
+    rifle_cartridges_clang_03.flac  (from 9.56 s, 1.79 s long)
+    rifle_cartridges_clang_04.flac  (from 12.39 s, 1.71 s long)
+    rifle_cartridges_clang_05.flac  (from 15.61 s, 1.79 s long)
+
+chain drop.
+  Author:   satanicupsman
+  Original: https://freesound.org/people/satanicupsman/sounds/147589/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chain_links_drop_01.flac  (from 0.10 s, 0.52 s long)
+    chain_links_drop_02.flac  (from 0.90 s, 0.50 s long)
+    chain_links_drop_03.flac  (from 3.52 s, 0.48 s long)
+    chain_links_drop_04.flac  (from 6.62 s, 0.48 s long)
+    chain_links_drop_05.flac  (from 8.50 s, 0.50 s long)
+    chain_links_drop_06.flac  (from 12.60 s, 0.50 s long)
+
+Steel chain soft drop.
+  Author:   ani_music
+  Original: https://freesound.org/people/ani_music/sounds/167913/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_links_drop_01.flac  (from 0.05 s, 1.55 s long)
+
+Ammo Box.
+  Author:   hotdogtornados
+  Original: https://freesound.org/people/hotdogtornados/sounds/240329/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ammo_can_clunk_01.flac  (from 1.00 s, 0.32 s long)
+    ammo_can_clunk_02.flac  (from 1.32 s, 0.23 s long)
+    ammo_can_clunk_03.flac  (from 1.55 s, 0.29 s long)
+    ammo_can_clunk_04.flac  (from 1.87 s, 0.51 s long)
+    ammo_can_handle_rattle_01.flac  (from 0.06 s, 0.54 s long)

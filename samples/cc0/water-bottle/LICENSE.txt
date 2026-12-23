@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-bottle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+wine pouring 77mel 190213
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574563/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wine_pour_1.flac  (from 1.33 s, 5.67 s long)
+    wine_pour_end_1.flac  (from 51.55 s, 3.45 s long)
+    wine_pour_end_2.flac  (from 19.03 s, 3.27 s long)
+    wine_pour_end_3.flac  (from 6.55 s, 2.85 s long)
+
+Pour liquid - bottle - close - gloup - bubbles - alcohol
+  Author:   ValentinPetiteau
+  Original: https://freesound.org/people/ValentinPetiteau/sounds/610390/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glugs_1.flac  (from 0.12 s, 2.53 s long)
+    glugs_2.flac  (from 11.12 s, 3.33 s long)
+    glugs_3.flac  (from 23.40 s, 1.55 s long)
+    glugs_4.flac  (from 26.70 s, 1.9 s long)
+    gulp_1.flac  (from 3.08 s, 0.77 s long)
+    gulp_2.flac  (from 9.10 s, 0.9 s long)
+
+Big Liquid Gurgle Pour Splash FF205
+  Author:   martinimeniscus
+  Original: https://freesound.org/people/martinimeniscus/sounds/162893/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jug_glugs_1.flac  (from 3.60 s, 2.8 s long)
+    jug_glugs_2.flac  (from 9.20 s, 2.8 s long)
+
+bottlepour44
+  Author:   ahill86
+  Original: https://freesound.org/people/ahill86/sounds/206154/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glug_pour_1.flac  (from 2.05 s, 5.95 s long)
+    three_glugs_1.flac  (from 0.55 s, 1.2 s long)
+
+Whiskey
+  Author:   FunkApache
+  Original: https://freesound.org/people/FunkApache/sounds/438942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whiskey_pour_1.flac  (from 1.55 s, 4.35 s long)

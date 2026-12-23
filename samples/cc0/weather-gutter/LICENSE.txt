@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: weather-gutter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+dribbling rain (snow melt from roof) [1]
+  Author:   pillonoise
+  Original: https://freesound.org/people/pillonoise/sounds/329575/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roof_meltwater_dribble_01.flac  (from 44.00 s, 14.5 s long)
+
+Drainpipe Water Drops
+  Author:   Brsjak
+  Original: https://freesound.org/people/Brsjak/sounds/623133/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gutter_drainpipe_01.flac  (from 28.00 s, 14.5 s long)
+
+rain tincan
+  Author:   gecop
+  Original: https://freesound.org/people/gecop/sounds/570591/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rain_tin_can_01.flac  (from 50.00 s, 14.5 s long)
+
+Drops on a drain pipe
+  Author:   tonant
+  Original: https://freesound.org/people/tonant/sounds/339428/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gutter_pipe_drip_01.flac  (from 45.30 s, 14.5 s long)
+    drip_on_drainpipe_01.flac  (from 48.17 s, 0.38 s long)
+    drip_on_drainpipe_02.flac  (from 59.32 s, 0.38 s long)
+    drip_on_drainpipe_03.flac  (from 80.32 s, 0.38 s long)
+    drip_on_drainpipe_04.flac  (from 64.63 s, 0.38 s long)

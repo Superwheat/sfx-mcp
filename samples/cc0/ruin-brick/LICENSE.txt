@@ -1,0 +1,105 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-brick. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bricks
+  Author:   tumiwiththesounds
+  Original: https://freesound.org/people/tumiwiththesounds/sounds/501937/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_brick_01.flac  (from 0.34 s, 0.42 s long)
+    brick_on_brick_02.flac  (from 0.90 s, 0.42 s long)
+    brick_on_brick_03.flac  (from 1.44 s, 0.42 s long)
+    brick_on_brick_04.flac  (from 2.21 s, 0.42 s long)
+    brick_on_brick_05.flac  (from 2.78 s, 0.42 s long)
+    brick_on_brick_06.flac  (from 3.34 s, 0.42 s long)
+    brick_on_brick_07.flac  (from 3.96 s, 0.42 s long)
+    brick_on_brick_08.flac  (from 4.61 s, 0.42 s long)
+
+stone on stone
+  Author:   Fenodyrie
+  Original: https://freesound.org/people/Fenodyrie/sounds/565914/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_block_knock_01.flac  (from 2.87 s, 0.42 s long)
+    stone_block_knock_02.flac  (from 3.46 s, 0.42 s long)
+    stone_block_knock_03.flac  (from 5.19 s, 0.42 s long)
+    stone_block_knock_04.flac  (from 6.43 s, 0.42 s long)
+    stone_block_knock_05.flac  (from 7.66 s, 0.42 s long)
+    stone_block_knock_06.flac  (from 34.56 s, 0.42 s long)
+    stone_block_knock_07.flac  (from 37.15 s, 0.42 s long)
+    stone_block_knock_08.flac  (from 42.45 s, 0.42 s long)
+    stone_block_knock_09.flac  (from 43.79 s, 0.42 s long)
+    stone_block_knock_10.flac  (from 27.95 s, 0.42 s long)
+
+Brick Drop on Gravel 1
+  Author:   dichardson
+  Original: https://freesound.org/people/dichardson/sounds/570961/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_gravel_01.flac  (from 0.05 s, 0.52 s long)
+
+Brick Drop on Paver 2
+  Author:   dichardson
+  Original: https://freesound.org/people/dichardson/sounds/570963/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_paver_a_01.flac  (from 0.05 s, 0.34 s long)
+
+Brick Drop on Paver 1
+  Author:   dichardson
+  Original: https://freesound.org/people/dichardson/sounds/570964/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_paver_b_01.flac  (from 0.03 s, 0.22 s long)
+
+Brick Drop on Grass 1
+  Author:   dichardson
+  Original: https://freesound.org/people/dichardson/sounds/570966/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_grass_01.flac  (from 0.04 s, 0.36 s long)
+
+Paver Drop on Gravel 1
+  Author:   dichardson
+  Original: https://freesound.org/people/dichardson/sounds/570973/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paver_on_gravel_01.flac  (from 0.09 s, 0.58 s long)
+
+Brick tumble on concrete
+  Author:   kragdigital
+  Original: https://freesound.org/people/kragdigital/sounds/475283/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_tumble_01.flac  (from 0.55 s, 0.50 s long)
+    brick_tumble_02.flac  (from 1.22 s, 0.60 s long)
+    brick_tumble_03.flac  (from 2.63 s, 0.85 s long)
+    brick_tumble_04.flac  (from 5.10 s, 0.70 s long)
+    brick_tumble_05.flac  (from 7.10 s, 0.95 s long)
+    brick_tumble_06.flac  (from 8.86 s, 0.85 s long)
+    brick_tumble_07.flac  (from 10.71 s, 0.50 s long)
+    brick_tumble_08.flac  (from 12.09 s, 0.60 s long)
+
+Packing Bricks
+  Author:   Kiano.ow
+  Original: https://freesound.org/people/Kiano.ow/sounds/594140/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_stack_01.flac  (from 2.91 s, 0.46 s long)
+    brick_stack_02.flac  (from 4.59 s, 0.46 s long)
+    brick_stack_03.flac  (from 9.35 s, 0.46 s long)
+    brick_stack_04.flac  (from 13.43 s, 0.46 s long)
+    brick_stack_05.flac  (from 15.52 s, 0.46 s long)
+    brick_stack_06.flac  (from 16.47 s, 0.46 s long)

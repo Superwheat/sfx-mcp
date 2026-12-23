@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-door-chain. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Deadbolt1
+  Author:   orestes910
+  Original: https://freesound.org/people/orestes910/sounds/108844/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chain_lock_slide_a_01.flac  (from 2.55 s, 1.1 s long)
+    chain_lock_slide_a_02.flac  (from 7.50 s, 0.65 s long)
+    chain_lock_slide_a_03.flac  (from 1.40 s, 0.6 s long)
+    chain_lock_drop_a_01.flac  (from 9.07 s, 0.53 s long)
+
+Metal Door Chain
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/470644/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    door_chain_rattle_b_01.flac  (from 0.21 s, 0.79 s long)
+    door_chain_rattle_b_02.flac  (from 5.09 s, 0.81 s long)
+    door_chain_rattle_b_03.flac  (from 9.59 s, 0.81 s long)
+    door_chain_rattle_b_04.flac  (from 13.42 s, 0.93 s long)
+    door_chain_rattle_b_05.flac  (from 18.41 s, 1.34 s long)
+    door_chain_rattle_b_06.flac  (from 22.34 s, 0.71 s long)
+
+Metal Door Chain 2
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/470645/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_chain_rattle_c_01.flac  (from 2.83 s, 1.52 s long)

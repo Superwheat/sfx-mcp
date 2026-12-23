@@ -1,0 +1,26 @@
+Every recording here is CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
+
+Wringing
+  Author:   16G_Panska_Veinlich_Jakub
+  Original: https://freesound.org/people/16G_Panska_Veinlich_Jakub/sounds/498583/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rag_wring_01.flac  (from 1.20 s, 3.10 s long)
+    rag_wring_02.flac  (from 4.75 s, 1.30 s long)
+
+wringing wet cloth onto paving
+  Author:   phonoflora
+  Original: https://freesound.org/people/phonoflora/sounds/518474/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    towel_wring_01.flac  (from 1.75 s, 3.60 s long)
+
+mop dripping in water bucket
+  Author:   daboy291
+  Original: https://freesound.org/people/daboy291/sounds/138073/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mop_drip_01.flac  (from 0.35 s, 3.40 s long)

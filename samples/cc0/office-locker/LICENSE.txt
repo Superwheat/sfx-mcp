@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-locker. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+LockerOpenClose
+  Author:   ehohnke
+  Original: https://freesound.org/people/ehohnke/sounds/242227/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    locker_latch_lift_01.flac  (from 0.33 s, 1.77 s long)
+    locker_latch_lift_02.flac  (from 7.12 s, 1.30 s long)
+    locker_latch_lift_03.flac  (from 12.56 s, 1.24 s long)
+    locker_slam_01.flac  (from 2.22 s, 1.02 s long)
+    locker_slam_02.flac  (from 8.70 s, 1.60 s long)
+    locker_slam_03.flac  (from 13.97 s, 0.91 s long)
+
+squeaky metal locker open close 3
+  Author:   toddcircle
+  Original: https://freesound.org/people/toddcircle/sounds/442365/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeaky_locker_latch_01.flac  (from 4.18 s, 0.48 s long)
+    squeaky_locker_open_01.flac  (from 4.68 s, 2.32 s long)
+    squeaky_locker_close_01.flac  (from 1.70 s, 1.50 s long)
+
+squeaky metal locker open close
+  Author:   toddcircle
+  Original: https://freesound.org/people/toddcircle/sounds/442370/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeaky_locker_open_02.flac  (from 3.47 s, 2.83 s long)
+    squeaky_locker_close_02.flac  (from 0.32 s, 1.93 s long)
+
+Locker Slam 2
+  Author:   chripei
+  Original: https://freesound.org/people/chripei/sounds/393658/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gym_locker_slam_01.flac  (from 0.30 s, 0.75 s long)
+
+Locker Slam 1
+  Author:   chripei
+  Original: https://freesound.org/people/chripei/sounds/393659/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gym_locker_slam_02.flac  (from 0.25 s, 0.83 s long)
+
+locker open close 2
+  Author:   bsumusictech
+  Original: https://freesound.org/people/bsumusictech/sounds/62643/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_locker_close_01.flac  (from 6.18 s, 0.82 s long)
+    music_locker_close_02.flac  (from 7.18 s, 1.02 s long)
+    music_locker_close_03.flac  (from 15.83 s, 0.77 s long)
+    music_locker_handle_01.flac  (from 1.29 s, 2.01 s long)
+    music_locker_handle_02.flac  (from 3.64 s, 1.36 s long)
+
+locker open close
+  Author:   bsumusictech
+  Original: https://freesound.org/people/bsumusictech/sounds/62645/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_locker_close_04.flac  (from 20.60 s, 1.10 s long)
+    music_locker_handle_03.flac  (from 1.08 s, 1.52 s long)
+    music_locker_handle_04.flac  (from 7.34 s, 0.96 s long)
+    music_locker_open_01.flac  (from 5.06 s, 1.64 s long)
+
+Locker Open Close
+  Author:   diegoverdoodt
+  Original: https://freesound.org/people/diegoverdoodt/sounds/232548/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hall_locker_open_01.flac  (from 0.82 s, 0.68 s long)
+    hall_locker_close_01.flac  (from 2.50 s, 1.00 s long)

@@ -1,0 +1,52 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-knife. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Knife Sharpen - Steel
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_on_steel_01.flac  (from 0.30 s, 1.0 s long)
+    knife_on_steel_02.flac  (from 1.38 s, 1.12 s long)
+    knife_on_steel_03.flac  (from 2.56 s, 1.04 s long)
+    knife_on_steel_04.flac  (from 3.62 s, 1.08 s long)
+    knife_on_steel_05.flac  (from 4.74 s, 0.91 s long)
+    knife_on_steel_06.flac  (from 5.67 s, 1.33 s long)
+    knife_on_steel_07.flac  (from 7.59 s, 1.31 s long)
+    knife_on_steel_08.flac  (from 9.28 s, 1.22 s long)
+    knife_on_steel_09.flac  (from 10.90 s, 1.1 s long)
+    knife_on_steel_10.flac  (from 12.28 s, 0.92 s long)
+
+Sharpening Knife 2
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/522932/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_sharpened_01.flac  (from 1.75 s, 0.5 s long)
+    knife_sharpened_02.flac  (from 2.83 s, 0.57 s long)
+    knife_sharpened_03.flac  (from 6.64 s, 0.56 s long)
+
+Sharpening Knife 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/522161/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_strokes_01.flac  (from 32.82 s, 1.73 s long)
+    knife_strokes_02.flac  (from 33.67 s, 1.68 s long)
+    knife_strokes_03.flac  (from 17.40 s, 1.6 s long)
+    knife_strokes_04.flac  (from 8.98 s, 1.77 s long)
+    knife_strokes_05.flac  (from 1.62 s, 1.78 s long)
+
+KnifeScrape01
+  Author:   wilhellboy
+  Original: https://freesound.org/people/wilhellboy/sounds/351366/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_scrape_on_steel_01.flac  (from 0.43 s, 0.77 s long)

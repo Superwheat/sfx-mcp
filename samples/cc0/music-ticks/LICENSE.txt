@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-ticks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+FrogBlock02
+  Author:   Jagadamba
+  Original: https://freesound.org/people/Jagadamba/sounds/219160/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    frog_block_01.flac  (from 0.00 s, 0.29 s long)
+
+Claves (claves ff
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    claves_01.flac  (from 0.00 s, 0.60 s long)
+
+Woodclick (wood click f
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375737/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_click_01.flac  (from 0.00 s, 0.45 s long)
+
+METRONOME 04
+  Author:   OleSouWester
+  Original: https://freesound.org/people/OleSouWester/sounds/474027/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metronome_01.flac  (from 0.41 s, 0.42 s long)
+    metronome_02.flac  (from 1.26 s, 0.42 s long)
+    metronome_03.flac  (from 2.11 s, 0.41 s long)
+    metronome_04.flac  (from 4.24 s, 0.41 s long)

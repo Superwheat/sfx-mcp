@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-vacuum. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Vacuum Cleaner 1
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50762/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vacuuming_01.flac  (from 2.20 s, 14.8 s long)
+    vacuuming_02.flac  (from 27.00 s, 15.5 s long)
+
+vacuum cleaner
+  Author:   Sempoo
+  Original: https://freesound.org/people/Sempoo/sounds/124041/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vacuum_full_power_01.flac  (from 50.00 s, 16.0 s long)
+
+Clara Vacuum
+  Author:   PerMagnusLindborg
+  Original: https://freesound.org/people/PerMagnusLindborg/sounds/353640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vacuuming_wooden_floor_01.flac  (from 36.00 s, 15.2 s long)

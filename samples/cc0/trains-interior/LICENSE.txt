@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-interior. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Steam Train Interior
+  Author:   allh
+  Original: https://freesound.org/people/allh/sounds/133099/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_carriage_wooden_01.flac  (from 99.50 s, 30.80 s long)
+
+Hungarian train ride
+  Author:   Phantompresence
+  Original: https://freesound.org/people/Phantompresence/sounds/151867/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hungarian_carriage_rattle_01.flac  (from 14.40 s, 21.90 s long)
+
+train, int, commuter, EN57AKM, ride, junctions, braking, stop, idle
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/430991/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    commuter_train_ride_01.flac  (from 52.00 s, 26.20 s long)
+
+train, int, commuter, EN57AKM, between cars, ride 1 station through tunnel, rail junctions at start, rubber creaks, Warszawa Srodmiescie - Powisle, Poland
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/430989/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    between_commuter_cars_01.flac  (from 57.50 s, 16.50 s long)

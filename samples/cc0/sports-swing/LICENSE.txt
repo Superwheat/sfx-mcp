@@ -1,0 +1,62 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-swing. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+clean swing squeaking
+  Author:   DanielVega
+  Original: https://freesound.org/people/DanielVega/sounds/610413/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeak_a1.flac  (from 0.00 s, 14 s long)
+
+swing squeak
+  Author:   voho
+  Original: https://freesound.org/people/voho/sounds/320477/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    outdoor_b1.flac  (from 0.05 s, 24.5 s long)
+
+Swing
+  Author:   karlis.stigis
+  Original: https://freesound.org/people/karlis.stigis/sounds/168640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chains_c1.flac  (from 0.00 s, 29.5 s long)
+    chains_c2.flac  (from 29.00 s, 28 s long)
+
+sfx swing hojdacka
+  Author:   bajko
+  Original: https://freesound.org/people/bajko/sounds/387896/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeal_d1.flac  (from 0.10 s, 16.3 s long)
+
+Swing
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/278861/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rasp_e1.flac  (from 0.00 s, 23.9 s long)
+
+swings
+  Author:   UncleSigmund
+  Original: https://freesound.org/people/UncleSigmund/sounds/257041/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lazy_f1.flac  (from 0.20 s, 28.2 s long)
+
+squeaky metal swing
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito%20perceptu/sounds/201949/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_g1.flac  (from 0.05 s, 29.5 s long)

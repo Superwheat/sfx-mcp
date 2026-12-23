@@ -1,0 +1,100 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-steam-hiss. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+boiler room, steam hiss, water release (distant), then another hiss - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460791/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boiler_vent_01.flac  (from 30.40 s, 1.80 s long)
+    boiler_vent_02.flac  (from 26.30 s, 2.10 s long)
+
+boiler room, release water, short - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460782/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boiler_water_release_01.flac  (from 1.10 s, 1.60 s long)
+
+steam safety valve
+  Author:   Engineer_815
+  Original: https://freesound.org/people/Engineer_815/sounds/493558/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    safety_valve_01.flac  (from 1.36 s, 5.04 s long)
+
+boiler room, loud steam hiss, ambience - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460781/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pipe_loud_01.flac  (from 24.00 s, 14.00 s long)
+
+boiler room, medium ambience, pipe and steam, close up - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460780/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steam_pipe_soft_01.flac  (from 60.00 s, 14.00 s long)
+
+Radiator - Steam
+  Author:   flood-mix
+  Original: https://freesound.org/people/flood-mix/sounds/413475/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    radiator_steam_01.flac  (from 4.90 s, 14.10 s long)
+    radiator_sputter_01.flac  (from 0.20 s, 4.70 s long)
+
+boiler room, old pressure wheel turn 1 - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460779/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pressure_wheel_turn_01.flac  (from 1.30 s, 0.90 s long)
+    pressure_wheel_turn_02.flac  (from 3.00 s, 1.00 s long)
+    pressure_wheel_turn_03.flac  (from 6.30 s, 0.90 s long)
+    pressure_wheel_turn_04.flac  (from 9.30 s, 1.00 s long)
+
+boiler room, old pressure wheel turn 2 - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460778/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pressure_wheel_squeal_01.flac  (from 0.30 s, 0.90 s long)
+    pressure_wheel_squeal_02.flac  (from 3.10 s, 0.80 s long)
+
+STEAM LOCOMOTIVE
+  Author:   SHOSHI7
+  Original: https://freesound.org/people/SHOSHI7/sounds/580169/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    locomotive_burst_01.flac  (from 12.70 s, 2.10 s long)
+    locomotive_burst_02.flac  (from 0.33 s, 1.87 s long)
+
+Steam train leaving the station
+  Author:   cauby43
+  Original: https://freesound.org/people/cauby43/sounds/473904/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    station_steam_blast_01.flac  (from 23.40 s, 1.95 s long)
+
+Steam Train Engine Pass (Stereo)
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/470646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    platform_steam_hiss_01.flac  (from 45.40 s, 1.60 s long)

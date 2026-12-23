@@ -1,0 +1,70 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-ice. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+ice cracks medium6 brittle
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452251/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_crackle_creep_01.flac  (from 1.00 s, 1.02 s long)
+    ice_crackle_creep_02.flac  (from 2.40 s, 2.35 s long)
+    ice_crackle_creep_03.flac  (from 7.46 s, 2.06 s long)
+    ice_crackle_creep_04.flac  (from 11.80 s, 1.75 s long)
+    ice_crackle_creep_05.flac  (from 15.09 s, 2.03 s long)
+    ice_crackle_creep_06.flac  (from 18.90 s, 1.65 s long)
+    ice_crackle_creep_07.flac  (from 21.98 s, 1.47 s long)
+
+Ice Splash big 3
+  Author:   Roovy
+  Original: https://freesound.org/people/Roovy/sounds/426671/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_lump_burst_01.flac  (from 0.09 s, 0.52 s long)
+
+Step Ice Break - 01
+  Author:   LamaMakesMusic
+  Original: https://freesound.org/people/LamaMakesMusic/sounds/403615/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_crust_step_01.flac  (from 0.19 s, 0.86 s long)
+    ice_crust_step_02.flac  (from 2.08 s, 0.52 s long)
+    ice_crust_step_03.flac  (from 8.28 s, 0.82 s long)
+    ice_crust_step_04.flac  (from 9.33 s, 0.47 s long)
+    ice_crust_step_05.flac  (from 10.15 s, 1.10 s long)
+    ice_crust_step_06.flac  (from 12.50 s, 0.92 s long)
+    ice_crust_step_07.flac  (from 20.93 s, 0.39 s long)
+    ice_crust_step_08.flac  (from 23.00 s, 0.42 s long)
+    ice_crust_step_09.flac  (from 28.44 s, 0.32 s long)
+    ice_crust_step_10.flac  (from 34.29 s, 0.33 s long)
+
+Ice Splash big 1
+  Author:   Roovy
+  Original: https://freesound.org/people/Roovy/sounds/426673/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_piece_on_road.flac  (from 0.11 s, 0.65 s long)
+
+Breaking ice bag
+  Author:   William020304
+  Original: https://freesound.org/people/William020304/sounds/593616/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_bag_slammed_01.flac  (from 0.01 s, 0.89 s long)
+    ice_bag_slammed_02.flac  (from 0.91 s, 0.98 s long)
+    ice_bag_slammed_03.flac  (from 1.88 s, 0.98 s long)
+
+Ice Hit 7
+  Author:   ecfike
+  Original: https://freesound.org/people/ecfike/sounds/177224/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_cracked_open.flac  (from 0.26 s, 0.99 s long)

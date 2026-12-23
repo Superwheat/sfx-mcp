@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-arcade. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Street Fighter Arcade Buttons
+  Author:   portwain
+  Original: https://freesound.org/people/portwain/sounds/261178/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    arcade_button_01.flac  (from 24.14 s, 0.26 s long)
+    arcade_button_02.flac  (from 21.28 s, 0.22 s long)
+    arcade_button_03.flac  (from 8.19 s, 0.23 s long)
+    arcade_button_04.flac  (from 24.61 s, 0.17 s long)
+    arcade_button_05.flac  (from 0.27 s, 0.39 s long)
+
+Asteroids Arcade Game Buttons
+  Author:   portwain
+  Original: https://freesound.org/people/portwain/sounds/261074/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    old_arcade_button_01.flac  (from 3.41 s, 0.21 s long)
+    old_arcade_button_02.flac  (from 0.33 s, 0.23 s long)
+    old_arcade_button_03.flac  (from 11.95 s, 0.20 s long)
+    old_arcade_button_04.flac  (from 3.85 s, 0.20 s long)
+
+Atari Joystick
+  Author:   portwain
+  Original: https://freesound.org/people/portwain/sounds/261171/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    joystick_01.flac  (from 0.93 s, 0.27 s long)
+    joystick_02.flac  (from 2.28 s, 0.32 s long)
+    joystick_03.flac  (from 3.77 s, 0.42 s long)
+    joystick_04.flac  (from 6.32 s, 0.30 s long)
+    joystick_05.flac  (from 4.28 s, 0.28 s long)
+    joystick_06.flac  (from 1.24 s, 0.48 s long)
+    joystick_07.flac  (from 1.75 s, 0.24 s long)

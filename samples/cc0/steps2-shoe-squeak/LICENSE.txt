@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-shoe-squeak. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Rubber Shoe Squeak
+  Author:   baidonovan
+  Original: https://freesound.org/people/baidonovan/sounds/187343/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rubber_shoe_squeak_01.flac  (from 0.07 s, 0.31 s long)
+
+shoesqueakingonfloor
+  Author:   BiancaDrey
+  Original: https://freesound.org/people/BiancaDrey/sounds/543574/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shoe_squeak_tile_floor_01.flac  (from 0.01 s, 0.51 s long)
+    shoe_squeak_tile_floor_02.flac  (from 0.85 s, 0.49 s long)
+    shoe_squeak_tile_floor_03.flac  (from 1.74 s, 0.53 s long)
+    shoe_squeak_tile_floor_04.flac  (from 3.53 s, 0.49 s long)
+    shoe_squeak_tile_floor_05.flac  (from 4.39 s, 0.57 s long)
+    shoe_squeak_tile_floor_06.flac  (from 5.22 s, 0.51 s long)
+    shoe_squeak_tile_floor_07.flac  (from 6.04 s, 0.35 s long)
+    shoe_squeak_tile_floor_08.flac  (from 6.88 s, 0.37 s long)
+    shoe_squeak_tile_floor_09.flac  (from 7.66 s, 0.29 s long)
+    shoe_squeak_tile_floor_10.flac  (from 8.48 s, 0.31 s long)
+    shoe_squeak_tile_floor_11.flac  (from 9.48 s, 0.57 s long)
+    shoe_squeak_tile_floor_12.flac  (from 10.60 s, 0.29 s long)
+
+Footsteps Squeaky Sneakers on marble tile
+  Author:   speedygonzo
+  Original: https://freesound.org/people/speedygonzo/sounds/235713/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeak_marble_01.flac  (from 5.46 s, 0.31 s long)
+    squeak_marble_02.flac  (from 7.29 s, 0.33 s long)
+    squeak_marble_03.flac  (from 9.39 s, 0.31 s long)
+    squeak_marble_04.flac  (from 10.93 s, 0.37 s long)
+    squeak_marble_05.flac  (from 13.16 s, 0.31 s long)
+    squeak_marble_06.flac  (from 14.45 s, 0.33 s long)
+    squeak_marble_07.flac  (from 21.74 s, 0.31 s long)
+    squeak_marble_08.flac  (from 22.55 s, 0.31 s long)
+    squeak_marble_09.flac  (from 23.88 s, 0.45 s long)
+    squeak_marble_10.flac  (from 28.83 s, 0.34 s long)
+    squeak_marble_11.flac  (from 30.22 s, 0.35 s long)
+    squeak_marble_12.flac  (from 32.23 s, 0.30 s long)
+    squeak_marble_13.flac  (from 34.59 s, 0.23 s long)
+    squeak_marble_14.flac  (from 40.31 s, 0.29 s long)
+    squeak_marble_15.flac  (from 42.30 s, 0.26 s long)
+    squeak_marble_16.flac  (from 44.61 s, 0.27 s long)

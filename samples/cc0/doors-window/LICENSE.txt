@@ -1,0 +1,35 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-window. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sash Window Open and Close
+  Author:   jamesdrake89
+  Original: https://freesound.org/people/jamesdrake89/sounds/565086/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sash_window_open_a_01.flac  (from 0.42 s, 1.68 s long)
+    sash_window_open_a_02.flac  (from 10.69 s, 0.86 s long)
+    sash_window_close_a_01.flac  (from 12.85 s, 1.4 s long)
+    sash_window_jerk_a_01.flac  (from 17.72 s, 2.68 s long)
+    sash_window_slide_a_01.flac  (from 22.05 s, 1.0 s long)
+    sash_window_slide_a_02.flac  (from 23.65 s, 1.75 s long)
+
+wooden roof windows opening and closing
+  Author:   Garuda1982
+  Original: https://freesound.org/people/Garuda1982/sounds/633984/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    roof_window_open_b_01.flac  (from 1.26 s, 3.44 s long)
+    roof_window_close_b_01.flac  (from 10.20 s, 3.3 s long)
+
+windowshut
+  Author:   vacuumfan7072
+  Original: https://freesound.org/people/vacuumfan7072/sounds/396033/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    window_shut_c_01.flac  (from 0.10 s, 0.51 s long)

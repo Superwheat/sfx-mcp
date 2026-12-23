@@ -1,0 +1,128 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-drones. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sound effects by Luca Martone
+  Author:   Luca Martone
+  Original: https://soundeffects.lucamartone.com
+  Licence:  CC0 1.0 Universal, per the notice on that site
+  Fetched:  the same site
+  Files:
+    aluminium_sheet_01.flac  (from 12.00 s, 14.00 s long, materials__Aluminum Sheet - Resonant Vibrations.wav)
+    brass_plate_01.flac  (from 268.50 s, 22.66 s long, materials__Brass Plate - Resonant Vibrations.wav)
+
+Wind blowing in an antenna on the High Atlas mountain (Morocco)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/160469/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    antenna_wind_01.flac  (from 92.00 s, 22.66 s long)
+
+Versilian Community Sample Library: Membranophones/Struck Membranophones/Bass Drum 2
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    bass_drum_roll_long_01.flac  (from 0.60 s, 14.20 s long, bassdrum_roll_ff.wav)
+    bass_drum_rub_01.flac  (from 0.00 s, 6.00 s long, bassdrum_rub12.wav)
+
+170722 MediumFerry BelowDeck F
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/398850/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    below_deck_01.flac  (from 22.00 s, 22.66 s long)
+
+Waterdale Bridge Contact Mic
+  Author:   darren154
+  Original: https://freesound.org/people/darren154/sounds/148316/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bridge_beam_01.flac  (from 76.00 s, 25.14 s long)
+    bridge_beam_02.flac  (from 127.50 s, 24.26 s long)
+
+170722 MediumFerry CarDeck F
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/398848/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_deck_01.flac  (from 47.00 s, 19.37 s long)
+
+Versilian Community Sample Library: Idiophones/Struck Idiophones/Suspended Cymbal 1
+  Author:   Versilian Studios (Sam Gossner) and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    cymbal_roll_low_01.flac  (from 14.00 s, 19.16 s long, susCymb1_roll_f1_nloop.wav)
+
+dark ventilator
+  Author:   SizEffects
+  Original: https://freesound.org/people/SizEffects/sounds/614891/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dark_vent_01.flac  (from 11.00 s, 22.66 s long)
+
+Wind blowing and howling in a barbed fence on the ground (Desert, Chile)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/147777/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fence_howl_01.flac  (from 2.40 s, 22.66 s long)
+
+VSCO 2 Community Edition: VSCO 1 Percussion/varMetal/Gong
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    gong_roll_long_01.flac  (from 7.00 s, 12.58 s long, gong_roll_long_f.wav)
+
+harmonicbridge
+  Author:   jbenoit01
+  Original: https://freesound.org/people/jbenoit01/sounds/535405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harmonic_bridge_01.flac  (from 46.50 s, 22.66 s long)
+
+Sea Organ Sonic Installation [Zadar - Croatia] 05
+  Author:   Skjor1
+  Original: https://freesound.org/people/Skjor1/sounds/321733/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sea_organ_01.flac  (from 6.00 s, 19.37 s long)
+
+Grandfather Mountain - singing bridge
+  Author:   rodincoil
+  Original: https://freesound.org/people/rodincoil/sounds/271530/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    singing_bridge_01.flac  (from 48.40 s, 22.66 s long)
+
+steelcable deck contact2
+  Author:   vnss
+  Original: https://freesound.org/people/vnss/sounds/100401/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_cable_01.flac  (from 2.00 s, 22.66 s long)
+
+train runs over metal bridge contact microphone
+  Author:   Garuda1982
+  Original: https://freesound.org/people/Garuda1982/sounds/632277/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    train_on_bridge_01.flac  (from 15.00 s, 19.50 s long)

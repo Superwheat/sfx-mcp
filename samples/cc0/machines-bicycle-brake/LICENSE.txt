@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-bicycle-brake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cycling brakes
+  Author:   Chilsville
+  Original: https://freesound.org/people/Chilsville/sounds/574120/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    squealing_brakes_01.flac  (from 0.14 s, 2.21 s long)
+    squealing_brakes_02.flac  (from 11.28 s, 2.32 s long)
+
+bycicle stop
+  Author:   cupido-1
+  Original: https://freesound.org/people/cupido-1/sounds/433537/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bike_stops_in_woods_01.flac  (from 0.28 s, 2.12 s long)
+
+bike-skid
+  Author:   gerfaut83
+  Original: https://freesound.org/people/gerfaut83/sounds/185346/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bike_skids_on_concrete_01.flac  (from 0.02 s, 1.15 s long)

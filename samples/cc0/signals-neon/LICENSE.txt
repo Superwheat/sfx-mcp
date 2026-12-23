@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-neon. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+neon sign buzz close nice detail 2 pitches +1st one has cool zap jolt in
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452512/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    neon_sign_buzz_01.flac  (from 2.35 s, 13.05 s long)
+
+Neon Lamp, Switch On, Hum
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/351430/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    neon_lamp_hum_01.flac  (from 6.70 s, 13.30 s long)

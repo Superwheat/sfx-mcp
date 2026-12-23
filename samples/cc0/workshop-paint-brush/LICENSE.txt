@@ -1,0 +1,44 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-paint-brush. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+paint brush
+  Author:   14FPanskaPavlik_Filip
+  Original: https://freesound.org/people/14FPanskaPavlik_Filip/sounds/420060/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brush_stroke_wall_01.flac  (from 1.32 s, 0.56 s long)
+    brush_stroke_wall_02.flac  (from 1.95 s, 0.62 s long)
+    brush_stroke_wall_03.flac  (from 2.62 s, 0.58 s long)
+    brush_stroke_wall_04.flac  (from 3.28 s, 0.6 s long)
+    brush_stroke_wall_05.flac  (from 3.97 s, 0.6 s long)
+    brush_stroke_wall_07.flac  (from 6.15 s, 0.48 s long)
+    brush_stroke_wall_08.flac  (from 6.90 s, 0.5 s long)
+    brush_stroke_wall_09.flac  (from 8.02 s, 0.44 s long)
+    brush_stroke_wall_11.flac  (from 9.17 s, 0.56 s long)
+    brush_stroke_wall_12.flac  (from 9.75 s, 0.57 s long)
+    brush_stroke_wall_13.flac  (from 10.36 s, 0.58 s long)
+
+Paint Brush 2
+  Author:   BenDrain
+  Original: https://freesound.org/people/BenDrain/sounds/487809/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wide_paint_brush_run_01.flac  (from 0.30 s, 5.3 s long)
+
+normal paint strokes 1-2
+  Author:   acrober
+  Original: https://freesound.org/people/acrober/sounds/86113/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wall_paint_strokes_run_01.flac  (from 0.05 s, 1.12 s long)
+    wall_paint_dab_01.flac  (from 1.41 s, 0.3 s long)
+    wall_paint_dab_02.flac  (from 1.91 s, 0.3 s long)
+    wall_paint_dab_03.flac  (from 2.44 s, 0.3 s long)
+    wall_paint_dab_04.flac  (from 2.95 s, 0.3 s long)
+    wall_paint_dab_05.flac  (from 3.49 s, 0.34 s long)

@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-maracas. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Large Bamboo Maraca
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/263884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bamboo_maraca_01.flac  (from 0.25 s, 0.19 s long)
+    bamboo_maraca_02.flac  (from 37.90 s, 1.05 s long)
+    bamboo_maraca_03.flac  (from 0.45 s, 0.29 s long)
+    bamboo_maraca_04.flac  (from 20.77 s, 0.73 s long)
+
+Maraca 1 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/482638/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    maraca_shake_01.flac  (from 0.07 s, 0.73 s long)
+
+lp mini maracas 1
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/610440/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    mini_maracas_01.flac  (from 0.00 s, 0.25 s long)
+
+Maraca Hit Strong
+  Author:   juancamiloorjuela
+  Original: https://freesound.org/people/juancamiloorjuela/sounds/204654/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    maraca_hit_01.flac  (from 0.00 s, 0.29 s long)

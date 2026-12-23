@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SFX MCP | Listening review</title>
+<style>
+:root { --ink:var(--foreground,#24262c); --dim:color-mix(in srgb,var(--ink) 70%,transparent); --line:var(--border,#dedfe2); }
+body { margin:0; color:var(--ink); font:14px/1.45 var(--font-sans,system-ui); }
+header,section,label,button,.pair { display:flex; align-items:center; gap:9px; }
+header,section { justify-content:space-between; }
+header,p { color:var(--dim); font-size:12px; }
+input { accent-color:var(--ink); margin:0; max-width:20vw; }
+article { border-top:1px solid var(--line); margin-top:12px; padding-top:12px; }
+h2 { font-size:15px; margin:0; overflow-wrap:anywhere; }
+p { margin:4px 0 8px; overflow-wrap:anywhere; }
+button { font:inherit; font-weight:550; color:inherit; cursor:pointer; padding:6px 11px; border-radius:var(--radius,9px); border:1px solid var(--line); white-space:nowrap; background:none; font-size:12px; }
+button::before { content:"\25B6"; font-size:10px; }
+button.playing::before { content:"\25A0"; }
+button:hover,button.playing { border-color:currentColor; }
+.track { --c:light-dark(#505db2,#a8b4ff); color:var(--c); flex:1; min-width:0; padding:12px; background:color-mix(in srgb,var(--c) 9%,transparent); }
+.track:last-child { --c:light-dark(#00775c,#51dab2); }
+.track.playing { background:color-mix(in srgb,var(--c) 17%,transparent); }
+svg { flex:1; min-width:0; height:30px; stroke:currentColor; stroke-width:1.9; }
+time { font:11px var(--font-mono,monospace); }
+footer { margin-top:14px; font-size:13px; }
+@media(max-width:480px) { .track { padding:9px; gap:5px; } time { display:none; } .pair { gap:6px; } }
+</style>
+</head>
+<body>
+<header>
+<label><input id="match" type="checkbox" checked>Match levels</label>
+<label>Volume<input id="volume" type="range" min="0" max="1" step=".01" value=".8"></label>
+</header>
+<main></main>
+<footer>Does the new version work, or what should change? You can also keep the original.</footer>
+<template>
+  <article>
+    <section><h2></h2><button>Old &rarr; New</button></section>
+    <p></p>
+    <div class="pair"><button class="track">Old</button><button class="track">New</button></div>
+  </article>
+</template>
+<script>
+const pairs = /*PAIRS*/;
+const player = new Audio(), volume = document.querySelector('#volume'), match = document.querySelector('#match');
+let active, owner, timer;
+function adjust() {
+  player.volume = Math.min(1, volume.value * (active ? (match.checked ? active.gain : active.original) : 1));
+}
+volume.oninput = match.onchange = adjust;
+function stop() {
+  clearTimeout(timer);
+  player.onended = null;
+  player.pause();
+  active?.classList.remove('playing');
+  owner?.classList.remove('playing');
+  owner = active = null;
+}
+function start(button, sequence) {
+  const cancel = button === owner || button === active;
+  stop();
+  if (cancel) return;
+  owner = button;
+  owner.classList.add('playing');
+  function next() {
+    active = sequence.shift();
+    active.classList.add('playing');
+    player.src = active.url;
+    adjust();
+    player.onended = () => {
+      active.classList.remove('playing');
+      if (sequence.length) timer = setTimeout(next, 320);
+      else stop();
+    };
+    player.play().catch(error => {
+      if (error.name === 'AbortError') return;
+      stop();
+      document.querySelector('footer').textContent = 'Playback failed. Open the saved HTML in a browser to listen.';
+    });
+  }
+  next();
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') stop(); });
+for (const { name, changes, clips } of pairs) {
+  const row = document.querySelector('template').content.cloneNode(true);
+  row.querySelector('h2').textContent = name;
+  row.querySelector('p').textContent = changes;
+  const buttons = [...row.querySelectorAll('.track')];
+  const both = row.querySelector('section button');
+  both.onclick = () => start(both, [...buttons]);
+  buttons.forEach((b, i) => {
+    const { audio, gain, original, wave, ms } = clips[i];
+    b.url = 'data:audio/wav;base64,' + audio;
+    b.gain = gain;
+    b.original = original;
+    b.setAttribute('aria-label', 'Play ' + b.textContent + ' ' + name);
+    const path = wave.map((h, j) => 'M' + (j*3+1) + ' ' + (15-h) + 'v' + (2*h)).join('');
+    b.innerHTML += '<svg viewBox="0 0 270 30" preserveAspectRatio="none"><path d="' + path + '"/></svg><time>' + ms + ' ms</time>';
+    b.onclick = () => start(b, [b]);
+  });
+  document.querySelector('main').append(row);
+}
+</script>
+</body>
+</html>

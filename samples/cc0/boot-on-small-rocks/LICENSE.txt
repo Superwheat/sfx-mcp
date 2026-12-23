@@ -1,0 +1,27 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: boot-on-small-rocks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+boot scuffle small rocks 2
+  Author:   oscaraudiogeek
+  Original: https://freesound.org/people/oscaraudiogeek/sounds/328933/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boot_drag_rocks_01.flac  (from 6.09 s, 0.73 s long)
+    boot_drag_rocks_02.flac  (from 6.82 s, 1.13 s long)
+    boot_drag_rocks_03.flac  (from 8.25 s, 0.87 s long)
+    boot_drag_rocks_04.flac  (from 9.13 s, 0.35 s long)
+    boot_drag_rocks_05.flac  (from 12.70 s, 0.32 s long)
+    boot_drag_rocks_06.flac  (from 13.08 s, 0.34 s long)
+    boot_drag_rocks_07.flac  (from 19.40 s, 0.48 s long)
+    boot_drag_rocks_08.flac  (from 20.42 s, 0.44 s long)
+    boot_drag_rocks_09.flac  (from 21.12 s, 0.40 s long)
+    boot_drag_rocks_10.flac  (from 22.34 s, 0.28 s long)
+    boot_drag_rocks_11.flac  (from 22.86 s, 0.42 s long)
+    boot_drag_rocks_12.flac  (from 24.70 s, 0.68 s long)
+    boot_drag_rocks_13.flac  (from 25.56 s, 0.62 s long)
+    boot_drag_rocks_14.flac  (from 26.64 s, 1.16 s long)
+    boot_drag_rocks_15.flac  (from 34.29 s, 1.43 s long)

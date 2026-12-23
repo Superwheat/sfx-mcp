@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-radio-clicks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    squelch_in_001.flac  (COMTran_Intercom In 001_VZ_GN.wav, from 0.00 s, 0.05 s long)
+    squelch_in_002.flac  (COMTran_Intercom In 002_VZ_GN.wav, from 0.00 s, 0.04 s long)
+    squelch_in_003.flac  (COMTran_Intercom In 003_VZ_GN.wav, from 0.00 s, 0.08 s long)
+    squelch_in_004.flac  (COMTran_Intercom In 004_VZ_GN.wav, from 0.00 s, 0.03 s long)
+    squelch_in_005.flac  (COMTran_Intercom In 005_VZ_GN.wav, from 0.00 s, 0.04 s long)
+    squelch_out_001.flac  (COMTran_Intercom Out 001_VZ_GN.wav, from 0.00 s, 0.13 s long)
+    squelch_out_002.flac  (COMTran_Intercom Out 002_VZ_GN.wav, from 0.00 s, 0.14 s long)
+    squelch_out_003.flac  (COMTran_Intercom Out 003_VZ_GN.wav, from 0.00 s, 0.05 s long)
+    squelch_out_004.flac  (COMTran_Intercom Out 004_VZ_GN.wav, from 0.00 s, 0.2 s long)
+    squelch_out_005.flac  (COMTran_Intercom Out 005_VZ_GN.wav, from 0.00 s, 0.22 s long)
+    squelch_out_006.flac  (COMTran_Intercom Out 006_VZ_GN.wav, from 0.00 s, 0.2 s long)
+    squelch_out_007.flac  (COMTran_Intercom Out 007_VZ_GN.wav, from 0.00 s, 0.2 s long)
+    squelch_out_008.flac  (COMTran_Intercom Out 008_VZ_GN.wav, from 0.00 s, 0.15 s long)
+    squelch_out_009.flac  (COMTran_Intercom Out 009_VZ_GN.wav, from 0.00 s, 0.17 s long)
+    squelch_out_010.flac  (COMTran_Intercom Out 010_VZ_GN.wav, from 0.00 s, 0.82 s long)
+    squelch_out_011.flac  (COMTran_Intercom Out 011_VZ_GN.wav, from 0.00 s, 0.15 s long)
+    squelch_out_012.flac  (COMTran_Intercom Out 012_VZ_GN.wav, from 0.00 s, 0.17 s long)
+    squelch_out_013.flac  (COMTran_Intercom Out 013_VZ_GN.wav, from 0.00 s, 0.1 s long)
+    squelch_out_014.flac  (COMTran_Intercom Out 014_VZ_GN.wav, from 0.00 s, 0.1 s long)
+    squelch_out_015.flac  (COMTran_Intercom Out 015_VZ_GN.wav, from 0.00 s, 0.1 s long)
+    squelch_out_016.flac  (COMTran_Intercom Out 016_VZ_GN.wav, from 0.00 s, 0.04 s long)
+    squelch_out_017.flac  (COMTran_Intercom Out 017_VZ_GN.wav, from 0.00 s, 0.12 s long)
+    squelch_out_018.flac  (COMTran_Intercom Out 018_VZ_GN.wav, from 0.00 s, 0.09 s long)
+    squelch_out_019.flac  (COMTran_Intercom Out 019_VZ_GN.wav, from 0.00 s, 0.2 s long)
+    squelch_out_020.flac  (COMTran_Intercom Out 020_VZ_GN.wav, from 0.00 s, 0.13 s long)

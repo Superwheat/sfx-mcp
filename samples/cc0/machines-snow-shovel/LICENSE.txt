@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-snow-shovel. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Shoveling Snow
+  Author:   taman21
+  Original: https://freesound.org/people/taman21/sounds/506875/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    shovel_snow_scoop_01.flac  (from 2.40 s, 1.15 s long)
+    shovel_snow_scoop_04.flac  (from 7.68 s, 1.32 s long)
+    shovel_snow_scoop_06.flac  (from 19.60 s, 1.20 s long)
+
+2021-01-12-shoveling-snow
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/578121/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    snow_shovel_push_01.flac  (from 2.33 s, 0.72 s long)
+    snow_shovel_push_02.flac  (from 6.22 s, 1.03 s long)
+    snow_shovel_push_04.flac  (from 13.12 s, 0.83 s long)
+    snow_thrown_off_01.flac  (from 7.87 s, 0.88 s long)
+    snow_thrown_off_02.flac  (from 19.72 s, 0.68 s long)
+
+Snow Shoveling
+  Author:   crowcountingman
+  Original: https://freesound.org/people/crowcountingman/sounds/615841/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    snow_dug_and_tossed_01.flac  (from 8.17 s, 1.98 s long)
+    snow_dug_and_tossed_02.flac  (from 14.88 s, 2.07 s long)
+    snow_dug_and_tossed_03.flac  (from 17.38 s, 2.22 s long)
+    snow_dug_and_tossed_04.flac  (from 25.62 s, 1.58 s long)
+    snow_dug_and_tossed_05.flac  (from 27.48 s, 1.82 s long)
+    snow_dug_and_tossed_06.flac  (from 29.93 s, 1.87 s long)
+    snow_dug_and_tossed_07.flac  (from 32.60 s, 1.60 s long)
+    snow_dug_and_tossed_08.flac  (from 41.17 s, 1.83 s long)

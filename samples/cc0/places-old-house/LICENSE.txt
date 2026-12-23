@@ -1,0 +1,23 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-old-house. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Creaky Lake Cabin.
+  Author:   surrogatemedia
+  Original: https://freesound.org/people/surrogatemedia/sounds/530994/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    creaky_cabin_01.flac  (from 19.00 s, 11.1 s long)
+    creaky_cabin_02.flac  (from 4.00 s, 11.1 s long)
+
+old attic wind.
+  Author:   Yuval
+  Original: https://freesound.org/people/Yuval/sounds/187292/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    attic_wind_01.flac  (from 85.50 s, 11.1 s long)
+    attic_wind_02.flac  (from 54.50 s, 11.1 s long)

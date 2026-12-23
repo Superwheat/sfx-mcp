@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-school-bell. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+AC bel
+  Author:   wancle
+  Original: https://freesound.org/people/wancle/sounds/184149/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bell_a_01.flac  (from 0.02 s, 3.96 s long)
+
+School bell
+  Author:   anthonyfragassi95
+  Original: https://freesound.org/people/anthonyfragassi95/sounds/557753/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bell_b_01.flac  (from 3.00 s, 5.20 s long)
+
+Modern School Bell
+  Author:   BennettFilmTeacher
+  Original: https://freesound.org/people/BennettFilmTeacher/sounds/403459/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bell_c_01.flac  (from 0.10 s, 5.15 s long)

@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-pan-hit. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Pan impact 4
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164573/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    saucepan_hit_01.flac  (from 0.19 s, 1.16 s long)
+
+cooking pot hit 1
+  Author:   fleurescence
+  Original: https://freesound.org/people/fleurescence/sounds/573127/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cooking_pot_hit_01.flac  (from 0.00 s, 0.24 s long)
+
+Pot Bash
+  Author:   RoyalRose
+  Original: https://freesound.org/people/RoyalRose/sounds/560305/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    saucepan_wooden_spoon_01.flac  (from 2.28 s, 0.69 s long)
+    saucepan_wooden_spoon_02.flac  (from 3.00 s, 0.95 s long)
+    saucepan_wooden_spoon_03.flac  (from 4.56 s, 0.86 s long)
+    saucepan_wooden_spoon_04.flac  (from 5.48 s, 0.57 s long)
+    saucepan_wooden_spoon_05.flac  (from 6.07 s, 0.88 s long)
+    saucepan_wooden_spoon_06.flac  (from 7.08 s, 0.66 s long)
+    saucepan_wooden_spoon_07.flac  (from 7.77 s, 0.59 s long)
+    saucepan_wooden_spoon_08.flac  (from 1.40 s, 0.32 s long)
+
+pan hit2
+  Author:   ryancacophony
+  Original: https://freesound.org/people/ryancacophony/sounds/201998/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_ringing_pan_01.flac  (from 0.41 s, 3.19 s long)
+
+wooden spoon hitting 12in cast iron pan
+  Author:   itinerantmonk108
+  Original: https://freesound.org/people/itinerantmonk108/sounds/554175/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cast_iron_pan_01.flac  (from 0.23 s, 0.87 s long)
+    cast_iron_pan_02.flac  (from 1.79 s, 0.71 s long)
+    cast_iron_pan_03.flac  (from 3.76 s, 0.84 s long)
+    cast_iron_pan_04.flac  (from 5.53 s, 0.82 s long)
+    cast_iron_pan_05.flac  (from 7.39 s, 0.71 s long)
+    cast_iron_pan_06.flac  (from 13.31 s, 0.64 s long)
+    cast_iron_pan_07.flac  (from 14.96 s, 0.54 s long)
+
+Pan impact 11
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164575/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    saucepan_hit_02.flac  (from 0.15 s, 0.16 s long)

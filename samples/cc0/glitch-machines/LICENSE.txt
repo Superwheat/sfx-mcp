@@ -1,0 +1,24 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-machines. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    machine_data_cruncher.flac  (CMPTDriv_Data Cruncher_VZ_GN.wav, from 0.00 s, 10.02 s long)
+    machine_data_drill_004.flac  (SCIMach_Data Drill 004_VZ_GN.wav, from 0.00 s, 10 s long)
+    machine_decryption_server.flac  (CMPTDriv_Decryption Server_VZ_GN.wav, from 0.00 s, 9.06 s long)
+    machine_digital_fog_horn_001.flac  (CMPTMisc_Digital Fog Horn 001_VZ_GN.wav, from 0.00 s, 1.69 s long)
+    machine_digital_fog_horn_003.flac  (CMPTMisc_Digital Fog Horn 003_VZ_GN.wav, from 0.00 s, 1.12 s long)
+    machine_hard_drive_goes_eeeeee.flac  (CMPTDriv_Hard Drive Goes EEEEEE_VZ_GN.wav, from 0.00 s, 9.06 s long)
+    machine_jammer.flac  (CMPTDriv_Jammer_VZ_GN.wav, from 0.00 s, 10.52 s long)
+    machine_laz0rs.flac  (CMPTMisc_Laz0rs_VZ_GN.wav, from 0.00 s, 10.71 s long)
+    machine_melodic_data.flac  (CMPTMisc_Melodic Data_VZ_GN.wav, from 0.00 s, 9.26 s long)
+    machine_quad_damage.flac  (CMPTMisc_Quad Damage_VZ_GN.wav, from 0.00 s, 1.02 s long)
+    machine_receiver.flac  (CMPTDriv_Receiver_VZ_GN.wav, from 0.00 s, 10.52 s long)
+    machine_scrambler.flac  (CMPTDriv_Scrambler_VZ_GN.wav, from 0.00 s, 10.02 s long)

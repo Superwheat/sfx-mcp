@@ -1,0 +1,199 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-dog. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Throaty dog bark
+  Author:   iccleste
+  Original: https://freesound.org/people/iccleste/sounds/260773/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    labrador_bark_01.flac  (from 0.00 s, 0.62 s long)
+    labrador_bark_02.flac  (from 0.95 s, 0.77 s long)
+    labrador_bark_03.flac  (from 2.56 s, 0.71 s long)
+
+BOUNDER BARKS
+  Author:   electronpink
+  Original: https://freesound.org/people/electronpink/sounds/400994/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mixed_breed_bark_01.flac  (from 0.26 s, 0.34 s long)
+    mixed_breed_bark_02.flac  (from 1.95 s, 0.55 s long)
+    mixed_breed_bark_03.flac  (from 6.99 s, 0.56 s long)
+    mixed_breed_bark_04.flac  (from 8.07 s, 0.39 s long)
+    mixed_breed_huff.flac  (from 4.75 s, 0.85 s long)
+
+A dog barking (close recording)
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/199261/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    close_dog_bark_01.flac  (from 2.81 s, 0.31 s long)
+    close_dog_bark_02.flac  (from 3.40 s, 0.32 s long)
+    close_dog_bark_03.flac  (from 3.88 s, 0.34 s long)
+    close_dog_bark_04.flac  (from 4.99 s, 0.31 s long)
+    close_dog_bark_05.flac  (from 7.76 s, 0.33 s long)
+    close_dog_bark_06.flac  (from 9.89 s, 0.30 s long)
+    close_dog_bark_07.flac  (from 10.32 s, 0.38 s long)
+    close_dog_bark_series.flac  (from 0.34 s, 1.65 s long)
+
+Dog Barking Single 4
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/483186/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jack_russell_bark.flac  (from 0.46 s, 0.62 s long)
+
+Single bark of a dog
+  Author:   exe2be
+  Original: https://freesound.org/people/exe2be/sounds/535457/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    husky_bark.flac  (from 0.00 s, 0.44 s long)
+
+Dog Shih Tzu Bark Single 01
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/372524/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shih_tzu_bark.flac  (from 0.01 s, 0.27 s long)
+
+Female Great Dane Bark1
+  Author:   tnorr6969
+  Original: https://freesound.org/people/tnorr6969/sounds/511177/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    great_dane_bark_01.flac  (from 0.12 s, 0.30 s long)
+    great_dane_bark_02.flac  (from 0.42 s, 0.35 s long)
+
+LBS FX DOG Small Alert Bark001
+  Author:   LittleBigSounds
+  Original: https://freesound.org/people/LittleBigSounds/sounds/163459/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_dog_bark_01.flac  (from 0.29 s, 0.40 s long)
+    small_dog_bark_02.flac  (from 0.71 s, 0.44 s long)
+
+Dog barks exterior (mono)
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/383483/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wolfhound_bark_01.flac  (from 5.28 s, 0.38 s long)
+    wolfhound_bark_02.flac  (from 10.94 s, 0.36 s long)
+    wolfhound_bark_03.flac  (from 16.45 s, 0.37 s long)
+    wolfhound_bark_04.flac  (from 26.97 s, 0.27 s long)
+
+Dog Growl
+  Author:   nicoproson
+  Original: https://freesound.org/people/nicoproson/sounds/195869/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jack_russell_growl_01.flac  (from 15.02 s, 2.33 s long)
+    jack_russell_growl_02.flac  (from 17.60 s, 2.15 s long)
+    jack_russell_growl_03.flac  (from 21.95 s, 2.15 s long)
+    jack_russell_growl_04.flac  (from 28.80 s, 2.30 s long)
+    jack_russell_growl_05.flac  (from 34.28 s, 1.34 s long)
+    jack_russell_growl_06.flac  (from 35.62 s, 1.93 s long)
+    jack_russell_growl_07.flac  (from 37.62 s, 1.78 s long)
+    jack_russell_growl_08.flac  (from 52.80 s, 1.80 s long)
+    jack_russell_growl_09.flac  (from 55.15 s, 2.60 s long)
+
+Medium Dog Growl
+  Author:   lukofinc
+  Original: https://freesound.org/people/lukofinc/sounds/246227/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shepherd_growl_01.flac  (from 0.70 s, 1.30 s long)
+    shepherd_growl_02.flac  (from 5.36 s, 3.24 s long)
+    shepherd_growl_03.flac  (from 12.45 s, 1.25 s long)
+    shepherd_growl_04.flac  (from 20.85 s, 1.10 s long)
+    shepherd_growl_05.flac  (from 24.20 s, 1.05 s long)
+
+Dog Shih Tzu Growling 01
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/372531/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shih_tzu_growl.flac  (from 0.00 s, 1.08 s long)
+
+Berger Blanc Suisse whining
+  Author:   Walking.With.Microphones
+  Original: https://freesound.org/people/Walking.With.Microphones/sounds/495806/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    white_shepherd_whine_01.flac  (from 0.79 s, 1.51 s long)
+    white_shepherd_whine_02.flac  (from 5.50 s, 1.65 s long)
+    white_shepherd_whine_03.flac  (from 7.15 s, 1.47 s long)
+    white_shepherd_whine_04.flac  (from 8.62 s, 1.36 s long)
+
+dog small whine wants attention
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/455745/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rising_whine.flac  (from 1.45 s, 2.60 s long)
+
+Whining Dog
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/462660/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_whine_01.flac  (from 0.08 s, 1.28 s long)
+    soft_whine_02.flac  (from 1.44 s, 2.06 s long)
+    soft_whine_03.flac  (from 9.08 s, 1.20 s long)
+
+Dog Whining 1
+  Author:   Filmscore
+  Original: https://freesound.org/people/Filmscore/sounds/516874/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    short_whimper_01.flac  (from 0.00 s, 0.70 s long)
+    short_whimper_02.flac  (from 1.87 s, 0.73 s long)
+    short_whimper_03.flac  (from 4.06 s, 0.82 s long)
+    short_whimper_04.flac  (from 7.27 s, 0.73 s long)
+    short_whimper_05.flac  (from 12.60 s, 0.60 s long)
+    short_whimper_06.flac  (from 25.23 s, 1.05 s long)
+    short_whimper_07.flac  (from 30.39 s, 0.76 s long)
+
+Dog Retreiver fast panting 16
+  Author:   AGFX
+  Original: https://freesound.org/people/AGFX/sounds/221497/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    retriever_panting_03.flac  (from 43.50 s, 14.50 s long)
+
+Dog Breathing
+  Author:   dmnvz
+  Original: https://freesound.org/people/dmnvz/sounds/397882/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crisp_panting_01.flac  (from 0.15 s, 8.10 s long)
+    crisp_panting_02.flac  (from 9.02 s, 5.31 s long)
+
+5 Beagle Panting
+  Author:   16G_Panska_Dolezal_Stepan
+  Original: https://freesound.org/people/16G_Panska_Dolezal_Stepan/sounds/498702/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    beagle_panting_01.flac  (from 2.02 s, 5.48 s long)

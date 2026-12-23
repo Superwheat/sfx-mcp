@@ -1,0 +1,96 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-rockslide. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+rockfall2a
+  Author:   AlanCat
+  Original: https://freesound.org/people/AlanCat/sounds/389303/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cliff_rockfall_01.flac  (from 0.26 s, 5.90 s long)
+    cliff_rockfall_02.flac  (from 6.63 s, 5.90 s long)
+    cliff_rockfall_03.flac  (from 8.00 s, 5.90 s long)
+
+avl01
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/162671/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_avalanche_a_01.flac  (from 0.85 s, 5.95 s long)
+
+avl03
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/162669/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_avalanche_b_01.flac  (from 2.60 s, 5.90 s long)
+    stone_avalanche_b_02.flac  (from 5.00 s, 5.90 s long)
+
+avl07
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/162672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_avalanche_c_01.flac  (from 0.30 s, 4.90 s long)
+    stone_avalanche_c_02.flac  (from 8.30 s, 3.15 s long)
+
+Stein Aufschlag mit langem Decay 04
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105281/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_a_01.flac  (from 0.11 s, 1.30 s long)
+    boulder_bounce_a_02.flac  (from 0.38 s, 0.36 s long)
+    boulder_bounce_a_03.flac  (from 0.79 s, 0.60 s long)
+
+Stein Aufschlag mit langem Decay 03
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105280/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_d_01.flac  (from 0.05 s, 1.70 s long)
+
+Stein Aufschlag mit langem Decay 06
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105283/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_e_01.flac  (from 0.06 s, 1.54 s long)
+    boulder_bounce_e_02.flac  (from 0.92 s, 0.75 s long)
+    boulder_bounce_e_03.flac  (from 1.14 s, 0.50 s long)
+
+Stein Aufschlag mit langem Decay 08
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105285/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_f_01.flac  (from 0.10 s, 1.40 s long)
+    boulder_bounce_f_02.flac  (from 0.83 s, 0.65 s long)
+
+Stein Aufschlag mit langem Decay 01
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105278/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_c_01.flac  (from 0.23 s, 1.50 s long)
+    boulder_bounce_c_02.flac  (from 1.04 s, 0.62 s long)
+
+Stein Aufschlag mit langem Decay 07
+  Author:   mbezzola
+  Original: https://freesound.org/people/mbezzola/sounds/105284/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boulder_bounce_b_01.flac  (from 0.15 s, 1.10 s long)
+    boulder_bounce_b_02.flac  (from 0.30 s, 0.90 s long)

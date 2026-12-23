@@ -1,0 +1,65 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-seatbelt. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Peugeot 206  - Security Belt
+  Author:   shoryzow
+  Original: https://freesound.org/people/shoryzow/sounds/576990/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_belt_click_01.flac  (from 0.04 s, 0.23 s long)
+    peugeot_belt_click_02.flac  (from 2.56 s, 0.31 s long)
+
+click-seatbelt-1-cs
+  Author:   csproductions
+  Original: https://freesound.org/people/csproductions/sounds/36838/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_click_01.flac  (from 0.10 s, 0.5 s long)
+
+car seatbelt clicking
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50900/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_click_02.flac  (from 0.22 s, 0.18 s long)
+
+Seatbelt close - Suzuki
+  Author:   LOVEBURD
+  Original: https://freesound.org/people/LOVEBURD/sounds/329609/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    suzuki_belt_click_01.flac  (from 1.08 s, 0.42 s long)
+
+Pulling and locking seat belt
+  Author:   videofueralle
+  Original: https://freesound.org/people/videofueralle/sounds/614173/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_lock_01.flac  (from 4.41 s, 0.72 s long)
+    belt_pulled_out_01.flac  (from 1.95 s, 2.45 s long)
+
+2 SEAT BELT CLICKS
+  Author:   metrostock99
+  Original: https://freesound.org/people/metrostock99/sounds/345064/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_click_03.flac  (from 0.13 s, 0.63 s long)
+    belt_click_04.flac  (from 1.17 s, 0.55 s long)
+
+Seat belt pulling and clicking
+  Author:   evsecrets
+  Original: https://freesound.org/people/evsecrets/sounds/170743/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_pull_and_click_01.flac  (from 0.55 s, 2.43 s long)
+    belt_pull_and_click_02.flac  (from 11.75 s, 2.0 s long)

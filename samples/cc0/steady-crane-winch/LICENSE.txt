@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-crane-winch. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Harbour-crane-shroud1
+  Author:   SiriusParsec
+  Original: https://freesound.org/people/SiriusParsec/sounds/538195/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harbour_crane_01.flac  (from 16.30 s, 15.70 s long)
+
+Homemade hydraulic hoist
+  Author:   chainsaw_dinner_party
+  Original: https://freesound.org/people/chainsaw_dinner_party/sounds/403075/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hydraulic_hoist_01.flac  (from 1.50 s, 7.60 s long)
+
+Electric Hoist
+  Author:   tosha73
+  Original: https://freesound.org/people/tosha73/sounds/502699/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_hoist_01.flac  (from 1.40 s, 10.20 s long)

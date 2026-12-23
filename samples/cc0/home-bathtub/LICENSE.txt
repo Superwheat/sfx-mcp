@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-bathtub. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bathtub turning tap on off filling with water 06
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/574877/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_filling_01.flac  (from 2.00 s, 15.06 s long)
+
+Bathtub tap
+  Author:   Jedo
+  Original: https://freesound.org/people/Jedo/sounds/396861/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_filling_02.flac  (from 48.40 s, 13.2 s long)
+
+pouring water into the bath (both water taps)
+  Author:   Zabuhailo
+  Original: https://freesound.org/people/Zabuhailo/sounds/143245/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    both_taps_01.flac  (from 24.00 s, 15.66 s long)

@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-cymbals. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Versilian Community Sample Library.
+  Author:   Versilian Studios and contributors
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    clash_cymbals_choked_01.flac  (from 0.00 s of cymbal_crash1_short1.wav, 1.20 s long)
+    clash_cymbals_choked_02.flac  (from 0.00 s of cymbal_crash1_short2.wav, 1.20 s long)
+    clash_cymbals_loud_01.flac  (from 0.00 s of cymbal_crash1_ff2.wav, 3.20 s long)
+    clash_cymbals_loud_02.flac  (from 0.00 s of cymbal_crash1_ff3.wav, 3.20 s long)
+    clash_cymbals_medium_01.flac  (from 0.00 s of cymbal_crash1_mf2.wav, 2.60 s long)
+
+VSCO 2 Community Edition.
+  Author:   Versilian Studios
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    timpani_02.flac  (from 0.00 s of Timpani2_Hit_v3_rr1_Sum.wav, 2.00 s long)
+    timpani_03.flac  (from 0.00 s of Timpani3_Hit_v3_rr1_Sum.wav, 2.00 s long)
+    timpani_05.flac  (from 0.00 s of Timpani5_Hit_v3_rr1_Sum.wav, 2.00 s long)
+    bass_drum_05.flac  (from 0.00 s of BDrumNewhit_v5_rr1_Sum.wav, 1.80 s long)
+    bass_drum_07.flac  (from 0.00 s of BDrumNewhit_v7_rr1_Sum.wav, 1.80 s long)

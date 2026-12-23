@@ -1,0 +1,91 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-cranks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Adding Machine Hand Crank
+  Author:   weaveofkev
+  Original: https://freesound.org/people/weaveofkev/sounds/396467/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    adding_machine_crank_pull_01.flac  (from 0.02 s, 1.1 s long)
+    adding_machine_crank_return_01.flac  (from 1.36 s, 1.3 s long)
+
+Turn crank Old Metal Machine Loop
+  Author:   AslakHostaker
+  Original: https://freesound.org/people/AslakHostaker/sounds/395042/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_machine_crank_turn_01.flac  (from 1.72 s, 1.56 s long)
+    old_machine_crank_turn_02.flac  (from 3.36 s, 1.62 s long)
+    old_machine_crank_turn_03.flac  (from 0.05 s, 1.58 s long)
+
+crank 01
+  Author:   kikuchiyo
+  Original: https://freesound.org/people/kikuchiyo/sounds/214851/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    workshop_crank_turn_01.flac  (from 0.02 s, 2.13 s long)
+
+Mechanical Gear Handle
+  Author:   KVProds
+  Original: https://freesound.org/people/KVProds/sounds/535892/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gear_handle_turn_01.flac  (from 0.55 s, 1.75 s long)
+    gear_handle_turn_02.flac  (from 2.74 s, 2.95 s long)
+    gear_handle_turn_03.flac  (from 7.25 s, 2.45 s long)
+
+Antique Coffee Grinder (Empty)
+  Author:   alexanderdanner
+  Original: https://freesound.org/people/alexanderdanner/sounds/418791/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coffee_grinder_grind_01.flac  (from 34.55 s, 2.6 s long)
+    coffee_grinder_grind_02.flac  (from 25.70 s, 2.6 s long)
+    coffee_grinder_stop_01.flac  (from 40.60 s, 2.1 s long)
+    coffee_grinder_stop_02.flac  (from 31.60 s, 1.9 s long)
+    coffee_grinder_running_01.flac  (from 10.30 s, 7 s long)
+
+Opening and closing greenhouse windows
+  Author:   pimstoltz
+  Original: https://freesound.org/people/pimstoltz/sounds/520884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    greenhouse_crank_turn_01.flac  (from 7.79 s, 1.95 s long)
+    greenhouse_crank_turn_02.flac  (from 9.01 s, 1.95 s long)
+    greenhouse_window_clunk_01.flac  (from 2.44 s, 0.6 s long)
+    greenhouse_window_clunk_02.flac  (from 4.38 s, 0.6 s long)
+    greenhouse_window_clunk_03.flac  (from 32.16 s, 0.6 s long)
+    greenhouse_crank_winding_01.flac  (from 34.90 s, 5.8 s long)
+
+AddingMachine LEVER fast 01
+  Author:   brokenrobotaudio
+  Original: https://freesound.org/people/brokenrobotaudio/sounds/450085/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    adding_machine_lever_01.flac  (from 0.03 s, 1.15 s long)
+
+AddingMachine LEVER slow 03
+  Author:   brokenrobotaudio
+  Original: https://freesound.org/people/brokenrobotaudio/sounds/450088/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    adding_machine_lever_02.flac  (from 0.18 s, 1.4 s long)
+
+Hand-crank Generator (slow)
+  Author:   epichero
+  Original: https://freesound.org/people/epichero/sounds/155390/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_crank_generator_01.flac  (from 0.40 s, 7 s long)

@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-gulp. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+gulpCartoony.
+  Author:   gary_in_wv
+  Original: https://freesound.org/people/gary_in_wv/sounds/449868/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    cartoony_gulp_01.flac  (from 0.00 s, 0.27 s long)
+
+Single Dry Gulp of Saliva.
+  Author:   GemstoneProductions99
+  Original: https://freesound.org/people/GemstoneProductions99/sounds/570878/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dry_gulp_01.flac  (from 0.54 s, 0.38 s long)
+
+Single Gulp From Drinking Water.
+  Author:   GemstoneProductions99
+  Original: https://freesound.org/people/GemstoneProductions99/sounds/570877/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    water_gulp_01.flac  (from 0.52 s, 0.46 s long)
+
+heavy swallow.
+  Author:   DrMaysta
+  Original: https://freesound.org/people/DrMaysta/sounds/368711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    heavy_swallow_01.flac  (from 0.08 s, 0.72 s long)
+
+Gulping.
+  Author:   nataliedmc
+  Original: https://freesound.org/people/nataliedmc/sounds/465405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    throat_gulp_01.flac  (from 0.28 s, 0.15 s long)
+    throat_gulp_02.flac  (from 0.83 s, 0.20 s long)

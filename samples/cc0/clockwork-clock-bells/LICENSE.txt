@@ -1,0 +1,98 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-clock-bells. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Antique fireplace clock bell one strike
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/347139/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fireplace_clock_strike_01.flac  (from 2.24 s, 5.9 s long)
+    fireplace_clock_release_01.flac  (from 0.26 s, 0.4 s long)
+
+10oclock
+  Author:   DLTBGYD
+  Original: https://freesound.org/people/DLTBGYD/sounds/394640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wall_clock_strike_01.flac  (from 39.08 s, 5.5 s long)
+    wall_clock_strike_02.flac  (from 22.50 s, 1.95 s long)
+    wall_clock_three_strikes_01.flac  (from 24.48 s, 5.3 s long)
+
+Ticking and 12 chime of an old Junghans Wall Clock 
+  Author:   blackstorm88
+  Original: https://freesound.org/people/blackstorm88/sounds/533928/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    junghans_wall_clock_strike_01.flac  (from 22.58 s, 5.9 s long)
+    junghans_wall_clock_four_strikes_01.flac  (from 6.23 s, 5.6 s long)
+
+German Grandfather Clock Tick & Chime x12
+  Author:   3bagbrew
+  Original: https://freesound.org/people/3bagbrew/sounds/609763/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grandfather_clock_strike_01.flac  (from 55.43 s, 5.9 s long)
+    grandfather_clock_strike_02.flac  (from 27.60 s, 2.4 s long)
+    grandfather_clock_three_strikes_01.flac  (from 29.95 s, 5.9 s long)
+
+Grandfather Clock Striking 12
+  Author:   DiArchangeli
+  Original: https://freesound.org/people/DiArchangeli/sounds/458591/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deep_grandfather_clock_strike_01.flac  (from 32.66 s, 5.9 s long)
+
+JunghansClockStrikes
+  Author:   RandomRecord19
+  Original: https://freesound.org/people/RandomRecord19/sounds/626185/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    junghans_clock_strike_01.flac  (from 46.97 s, 5.5 s long)
+    junghans_clock_three_strikes_01.flac  (from 39.30 s, 5.8 s long)
+
+Cuckoo-clock
+  Author:   tripjazz
+  Original: https://freesound.org/people/tripjazz/sounds/620795/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    black_forest_cuckoo_three_calls_01.flac  (from 19.38 s, 3.9 s long)
+    black_forest_cuckoo_door_01.flac  (from 11.84 s, 0.5 s long)
+    black_forest_cuckoo_calling_01.flac  (from 12.42 s, 5.6 s long)
+
+Cuckoo Clock Chimes 12
+  Author:   DiArchangeli
+  Original: https://freesound.org/people/DiArchangeli/sounds/462930/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chalet_cuckoo_three_calls_01.flac  (from 7.80 s, 3.2 s long)
+    chalet_cuckoo_calling_01.flac  (from 0.72 s, 5.9 s long)
+
+cuckooclock
+  Author:   slumbermonkey
+  Original: https://freesound.org/people/slumbermonkey/sounds/84465/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_cuckoo_two_calls_01.flac  (from 9.66 s, 1.36 s long)
+    small_cuckoo_one_call_01.flac  (from 19.44 s, 0.8 s long)
+    small_cuckoo_calling_01.flac  (from 3.30 s, 5.5 s long)
+
+cuckoo-clock
+  Author:   cyoung510
+  Original: https://freesound.org/people/cyoung510/sounds/535532/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    parlour_cuckoo_two_calls_01.flac  (from 12.30 s, 2.45 s long)
+    parlour_cuckoo_calling_01.flac  (from 9.60 s, 5 s long)

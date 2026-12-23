@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-jump-rope. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+jumping rope
+  Author:   vhschool2019
+  Original: https://freesound.org/people/vhschool2019/sounds/461119/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gym_a1.flac  (from 0.35 s, 4.12 s long)
+
+20131202 Springseil H2nXY
+  Author:   Soundscape_Leuphana
+  Original: https://freesound.org/people/Soundscape_Leuphana/sounds/210160/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    floor_b1.flac  (from 0.02 s, 7.2 s long)
+
+man on jumping rope
+  Author:   bruno.auzet
+  Original: https://freesound.org/people/bruno.auzet/sounds/524569/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_c1.flac  (from 8.00 s, 14 s long)
+    long_c2.flac  (from 60.00 s, 20 s long)

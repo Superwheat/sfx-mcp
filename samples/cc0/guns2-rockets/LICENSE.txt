@@ -1,0 +1,25 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-rockets. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Rocket Launch.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/182794/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rocket_launch_01.flac  (from 0.57 s, 6.17 s long)
+    rocket_launch_02.flac  (from 7.25 s, 5.94 s long)
+    rocket_launch_03.flac  (from 19.20 s, 5.90 s long)
+
+rpg launcher  three shots.
+  Author:   klangfabrik
+  Original: https://freesound.org/people/klangfabrik/sounds/249298/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rpg_shot_01.flac  (from 0.10 s, 3.30 s long)
+    rpg_shot_02.flac  (from 3.94 s, 3.26 s long)
+    rpg_shot_03.flac  (from 7.86 s, 3.48 s long)

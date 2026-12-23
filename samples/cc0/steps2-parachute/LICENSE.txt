@@ -1,0 +1,36 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-parachute. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+02-Sombrilla
+  Author:   ZeritFreeman
+  Original: https://freesound.org/people/ZeritFreeman/sounds/472336/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    canopy_flutter_umbrella_01.flac  (from 0.54 s, 0.91 s long)
+    canopy_flutter_umbrella_02.flac  (from 1.00 s, 0.99 s long)
+    canopy_flutter_umbrella_03.flac  (from 1.74 s, 0.99 s long)
+
+Parachute Opening 2 Options
+  Author:   2create
+  Original: https://freesound.org/people/2create/sounds/620310/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    canopy_open_coat_01.flac  (from 0.31 s, 1.36 s long)
+    canopy_open_coat_02.flac  (from 2.28 s, 1.51 s long)
+
+Fabric being shaken
+  Author:   Hashdemboii
+  Original: https://freesound.org/people/Hashdemboii/sounds/493237/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jacket_shake_01.flac  (from 3.29 s, 0.91 s long)
+    jacket_shake_02.flac  (from 4.10 s, 0.57 s long)
+    jacket_shake_03.flac  (from 2.91 s, 0.43 s long)
+    jacket_shake_04.flac  (from 5.74 s, 0.65 s long)
+    jacket_shake_05.flac  (from 7.17 s, 0.71 s long)

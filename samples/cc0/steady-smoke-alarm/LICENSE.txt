@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-smoke-alarm. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+ALRMElec Smoke Detector Test Noise ladako 20cm from mic
+  Author:   ladako
+  Original: https://freesound.org/people/ladako/sounds/608737/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smoke_alarm_a_01.flac  (from 0.00 s, 8.00 s long)
+
+Smoke detector alarm, close perspective
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/369848/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smoke_alarm_b_01.flac  (from 0.00 s, 8.00 s long)
+
+smoke alarm piep piep
+  Author:   Jan18101997
+  Original: https://freesound.org/people/Jan18101997/sounds/170944/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smoke_alarm_fast_01.flac  (from 0.00 s, 6.70 s long)

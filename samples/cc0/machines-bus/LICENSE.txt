@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-bus. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+bus engine
+  Author:   brunobegot
+  Original: https://freesound.org/people/brunobegot/sounds/441877/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bus_standing_01.flac  (from 0.00 s, 9.47 s long)
+
+school bus truck ext idle engine close1
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451667/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    school_bus_idles_01.flac  (from 7.81 s, 9.79 s long)
+
+bus engine from start to shutdown outside
+  Author:   13FPanska_Sychra_Petr
+  Original: https://freesound.org/people/13FPanska_Sychra_Petr/sounds/379381/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bus_starts_idles_stops_01.flac  (from 2.60 s, 10.30 s long)

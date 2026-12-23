@@ -1,0 +1,79 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-twigs. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Footsteps Boots Gritty Ground (Woods&Barks)
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/530383/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bark_boot_01.flac  (from 0.01 s, 0.43 s long)
+    bark_boot_02.flac  (from 1.00 s, 0.41 s long)
+    bark_boot_03.flac  (from 1.87 s, 0.41 s long)
+    bark_boot_04.flac  (from 2.73 s, 0.41 s long)
+    bark_boot_05.flac  (from 3.62 s, 0.41 s long)
+    bark_boot_06.flac  (from 5.46 s, 0.41 s long)
+    bark_boot_07.flac  (from 6.31 s, 0.34 s long)
+    bark_boot_08.flac  (from 7.11 s, 0.34 s long)
+    bark_boot_09.flac  (from 7.93 s, 0.44 s long)
+    bark_boot_10.flac  (from 8.86 s, 0.34 s long)
+
+old fallen tree stepping
+  Author:   krypaw
+  Original: https://freesound.org/people/krypaw/sounds/584893/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rotten_log_step_01.flac  (from 10.74 s, 0.66 s long)
+    rotten_log_step_02.flac  (from 24.26 s, 0.66 s long)
+    rotten_log_step_03.flac  (from 28.25 s, 0.57 s long)
+    rotten_log_step_04.flac  (from 37.69 s, 0.27 s long)
+    rotten_log_step_05.flac  (from 43.39 s, 0.27 s long)
+    rotten_log_step_06.flac  (from 49.13 s, 0.61 s long)
+    rotten_log_step_07.flac  (from 58.74 s, 0.56 s long)
+    rotten_log_step_08.flac  (from 60.43 s, 0.71 s long)
+    rotten_log_step_09.flac  (from 70.21 s, 0.61 s long)
+    rotten_log_step_10.flac  (from 5.61 s, 0.43 s long)
+
+Twig being snapped (multiple takes)
+  Author:   ZoshP
+  Original: https://freesound.org/people/ZoshP/sounds/552006/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    twig_snap_01.flac  (from 1.92 s, 0.20 s long)
+    twig_snap_02.flac  (from 3.05 s, 0.20 s long)
+    twig_snap_03.flac  (from 4.84 s, 0.18 s long)
+    twig_snap_04.flac  (from 6.06 s, 0.18 s long)
+    twig_snap_05.flac  (from 7.08 s, 0.28 s long)
+    twig_snap_06.flac  (from 7.96 s, 0.17 s long)
+    twig_snap_07.flac  (from 9.87 s, 0.22 s long)
+    twig_snap_08.flac  (from 10.96 s, 0.24 s long)
+    twig_snap_09.flac  (from 12.99 s, 0.21 s long)
+    twig_snap_10.flac  (from 13.96 s, 0.19 s long)
+
+Foot on branches and twigs
+  Author:   xkeril
+  Original: https://freesound.org/people/xkeril/sounds/610126/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    twigs_underfoot_01.flac  (from 1.60 s, 0.31 s long)
+    twigs_underfoot_02.flac  (from 4.77 s, 0.43 s long)
+    twigs_underfoot_03.flac  (from 9.98 s, 0.34 s long)
+    twigs_underfoot_04.flac  (from 10.29 s, 0.43 s long)
+    twigs_underfoot_05.flac  (from 11.71 s, 0.41 s long)
+    twigs_underfoot_06.flac  (from 12.71 s, 0.37 s long)
+    twigs_underfoot_07.flac  (from 14.63 s, 0.47 s long)
+    twigs_underfoot_08.flac  (from 17.09 s, 0.31 s long)
+    twigs_underfoot_09.flac  (from 18.11 s, 0.43 s long)
+    twigs_underfoot_10.flac  (from 21.91 s, 0.34 s long)
+    twigs_underfoot_11.flac  (from 23.08 s, 0.43 s long)
+    twigs_underfoot_12.flac  (from 23.41 s, 0.34 s long)
+    twigs_underfoot_13.flac  (from 27.93 s, 0.43 s long)
+    twigs_underfoot_14.flac  (from 31.83 s, 0.34 s long)
+    twigs_underfoot_15.flac  (from 19.73 s, 0.30 s long)
+    twigs_underfoot_16.flac  (from 32.92 s, 0.26 s long)

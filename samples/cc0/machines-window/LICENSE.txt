@@ -1,0 +1,102 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-window. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: car electric window down
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    window_motor_down_inside_01.flac  (from 0.02 s, 3.46 s long)
+
+The Designer's Choice: car electric window up
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    window_motor_up_inside_01.flac  (from 0.00 s, 3.90 s long)
+
+Car window up
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/276292/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    window_motor_up_clean_01.flac  (from 2.69 s, 4.16 s long)
+
+Car window down
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/276293/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    window_motor_down_clean_01.flac  (from 2.40 s, 3.56 s long)
+
+car electrical window 5 squeaky button opens
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50894/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    window_motor_down_squeaky_01.flac  (from 0.12 s, 3.98 s long)
+
+car electrical window 6 squeaky button closes
+  Author:   RutgerMuller
+  Original: https://freesound.org/people/RutgerMuller/sounds/50895/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    window_motor_up_squeaky_01.flac  (from 0.17 s, 4.33 s long)
+
+car window open
+  Author:   AndrewAlexander
+  Original: https://freesound.org/people/AndrewAlexander/sounds/369057/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    crv_window_down_inside_01.flac  (from 0.01 s, 3.60 s long)
+
+car window close
+  Author:   AndrewAlexander
+  Original: https://freesound.org/people/AndrewAlexander/sounds/369060/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    crv_window_up_inside_01.flac  (from 0.29 s, 3.99 s long)
+
+car window up peugeot 307
+  Author:   wangzhuokun
+  Original: https://freesound.org/people/wangzhuokun/sounds/436005/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    peugeot_window_up_inside_01.flac  (from 0.00 s, 3.50 s long)
+
+Peugeot 206  - Windows
+  Author:   shoryzow
+  Original: https://freesound.org/people/shoryzow/sounds/577001/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    peugeot_206_window_down_01.flac  (from 0.00 s, 3.12 s long)
+    peugeot_206_window_up_01.flac  (from 3.66 s, 3.19 s long)
+
+Vehicle Essentials: Vehicle_Truck_Electric_Window_Closing_Mono
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_window_closes_01.flac  (from 0.00 s, 4.41 s long)
+
+Vehicle Essentials: Vehicle_Truck_Electric_Window_Opening_Mono
+  Author:   Nox Sound Design
+  Original: https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+  Licence:  CC0 1.0. "All sounds are released under CC0, allowing you to use them freely without attribution or restrictions."
+  Fetched:  the free download on that itch.io page, 2026-12-23 (WAV)
+  Files:
+    truck_window_opens_01.flac  (from 0.00 s, 3.15 s long)

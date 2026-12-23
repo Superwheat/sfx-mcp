@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-snowmobile. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+snowmobile pull away fast rev hyperdrive
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450939/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    snowmobile_pulls_away_01.flac  (from 0.05 s, 4.23 s long)
+
+snowmobile start, pull away fast speed nice detail +cough, spit
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450950/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    snowmobile_starts_and_leaves_01.flac  (from 2.33 s, 5.97 s long)
+
+snowmobile rattly harsh close start, idle, rev, and pull away
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450946/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    snowmobile_revs_and_leaves_01.flac  (from 18.80 s, 4.54 s long)
+    snowmobile_starts_idles_01.flac  (from 5.95 s, 2.80 s long)

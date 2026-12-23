@@ -1,0 +1,49 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-turnstile. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Turnstile RX
+  Author:   strikingtwice
+  Original: https://freesound.org/people/strikingtwice/sounds/260208/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metro_turnstile_pass_01.flac  (from 48.03 s, 2.1 s long)
+    metro_turnstile_pass_02.flac  (from 52.38 s, 1.95 s long)
+    metro_turnstile_pass_03.flac  (from 55.84 s, 2.6 s long)
+    metro_turnstile_pass_04.flac  (from 61.06 s, 1.8 s long)
+    metro_turnstile_pass_05.flac  (from 100.91 s, 1.65 s long)
+    metro_turnstile_pass_06.flac  (from 108.89 s, 1.65 s long)
+    metro_turnstile_clunk_01.flac  (from 17.48 s, 0.65 s long)
+    metro_turnstile_clunk_02.flac  (from 125.95 s, 1.4 s long)
+    metro_turnstile_clunk_03.flac  (from 18.29 s, 0.65 s long)
+    metro_turnstile_clunk_04.flac  (from 19.05 s, 0.65 s long)
+    metro_turnstile_clunk_05.flac  (from 131.31 s, 1.4 s long)
+    metro_turnstile_spin_01.flac  (from 142.70 s, 4.6 s long)
+
+4 Turnstile turning
+  Author:   15FPanska_Hecl_Filip
+  Original: https://freesound.org/people/15FPanska_Hecl_Filip/sounds/461152/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    school_turnstile_clunk_01.flac  (from 1.82 s, 1.7 s long)
+    school_turnstile_turn_01.flac  (from 1.16 s, 2.3 s long)
+
+Paisaje-sonoro-uem-Torno
+  Author:   almalaut
+  Original: https://freesound.org/people/almalaut/sounds/377892/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    campus_turnstile_01.flac  (from 0.72 s, 1.6 s long)
+
+04 - Turnstile
+  Author:   14GSionJ
+  Original: https://freesound.org/people/14GSionJ/sounds/419380/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    school_turnstile_bar_01.flac  (from 0.03 s, 0.88 s long)

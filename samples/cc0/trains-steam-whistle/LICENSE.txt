@@ -1,0 +1,71 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-steam-whistle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+parowoz px48 stereo
+  Author:   monosfera
+  Original: https://freesound.org/people/monosfera/sounds/569836/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    px48_whistle_long_01.flac  (from 76.22 s, 2.92 s long)
+
+small steam locomotive hiss and honk sound effect
+  Author:   Garuda1982
+  Original: https://freesound.org/people/Garuda1982/sounds/575649/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chime_whistle_01.flac  (from 16.84 s, 2.56 s long)
+    distant_steam_whistle_01.flac  (from 11.40 s, 2.20 s long)
+
+Steam Whistle
+  Author:   James2nd
+  Original: https://freesound.org/people/James2nd/sounds/344526/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mill_whistle_01.flac  (from 3.18 s, 4.32 s long)
+
+Santa Special Steam Train
+  Author:   iainmccurdy
+  Original: https://freesound.org/people/iainmccurdy/sounds/498409/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    santa_train_double_toot_01.flac  (from 32.18 s, 0.94 s long)
+    santa_train_short_toot_01.flac  (from 3.53 s, 1.17 s long)
+
+Steam Train Engine Pass (Stereo)
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/470646/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    goods_engine_toot_01.flac  (from 42.37 s, 2.93 s long)
+
+Steam Whistle
+  Author:   mike_stranks
+  Original: https://freesound.org/people/mike_stranks/sounds/407394/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    traction_engine_toot_toot_01.flac  (from 4.78 s, 0.92 s long)
+
+Sound Steam engine 70 083
+  Author:   ice91prinzeugen
+  Original: https://freesound.org/people/ice91prinzeugen/sounds/201845/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    engine_70083_two_blasts_01.flac  (from 10.42 s, 2.83 s long)
+
+Bahnhofstraße 56
+  Author:   ChaliceWell
+  Original: https://freesound.org/people/ChaliceWell/sounds/586278/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    station_whistle_blip_01.flac  (from 6.11 s, 1.39 s long)

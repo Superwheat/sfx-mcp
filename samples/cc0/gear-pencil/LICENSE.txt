@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-pencil. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+writing-short-12.
+  Author:   newagesoup
+  Original: https://freesound.org/people/newagesoup/sounds/335496/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sharp_pencil_scribble_01.flac  (from 0.18 s, 0.52 s long)
+
+Pencil Scribble 1-2.
+  Author:   lucaslara
+  Original: https://freesound.org/people/lucaslara/sounds/154431/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    machine_pencil_01.flac  (from 2.55 s, 1.07 s long)
+
+Pencil Scratch 1.
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/320151/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pencil_on_card_01.flac  (from 3.00 s, 1.10 s long)
+    pencil_on_card_02.flac  (from 4.55 s, 0.55 s long)
+    pencil_on_card_03.flac  (from 5.20 s, 1.75 s long)
+    pencil_on_card_04.flac  (from 7.75 s, 0.85 s long)
+
+Pencil Scribbling.
+  Author:   esperri
+  Original: https://freesound.org/people/esperri/sounds/119144/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    light_pencil_01.flac  (from 3.25 s, 0.85 s long)
+    light_pencil_02.flac  (from 4.20 s, 2.20 s long)
+
+Writing Pencil 1 01.
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/551558/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    writing_pencil_a_01.flac  (from 0.66 s, 0.66 s long)
+    writing_pencil_a_02.flac  (from 1.32 s, 0.44 s long)
+    writing_pencil_a_03.flac  (from 1.75 s, 0.90 s long)
+    writing_pencil_a_04.flac  (from 2.64 s, 0.62 s long)
+    writing_pencil_a_05.flac  (from 3.24 s, 0.81 s long)
+
+Writing Pencil 2 02.
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/551571/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    writing_pencil_b_01.flac  (from 0.28 s, 0.64 s long)
+    writing_pencil_b_02.flac  (from 1.74 s, 0.36 s long)
+    writing_pencil_b_03.flac  (from 2.09 s, 0.71 s long)
+    writing_pencil_b_04.flac  (from 2.89 s, 0.97 s long)

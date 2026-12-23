@@ -1,0 +1,74 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-skid. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Nissan Maxima handbrake turn (04-25-2009)
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/71741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nissan_handbrake_turn_01.flac  (from 6.00 s, 2.3 s long)
+    nissan_tyre_chirp_01.flac  (from 5.05 s, 1.0 s long)
+
+AE0090 Volvo 740 GLE handbrake turn 01
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/76804/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    volvo_handbrake_turn_01.flac  (from 7.42 s, 2.58 s long)
+
+Chrysler LHS tire squeal 04 (04-25-2009)
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/71739/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chrysler_long_skid_01.flac  (from 2.40 s, 5.0 s long)
+    chrysler_skid_to_stop_01.flac  (from 11.40 s, 3.9 s long)
+
+Chrysler LHS tire squeal 02 (04-25-2009)
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/71737/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chrysler_tyre_squeal_01.flac  (from 5.75 s, 0.9 s long)
+    chrysler_tyre_squeal_02.flac  (from 4.02 s, 0.98 s long)
+
+Chrysler LHS tire squeal 01 (04-25-2009)
+  Author:   audible-edge
+  Original: https://freesound.org/people/audible-edge/sounds/71736/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chrysler_tyre_squeal_03.flac  (from 5.90 s, 0.85 s long)
+
+car park skiding corner
+  Author:   martian
+  Original: https://freesound.org/people/martian/sounds/178889/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_park_skid_01.flac  (from 4.20 s, 2.9 s long)
+    car_park_skid_02.flac  (from 0.30 s, 2.1 s long)
+
+race car subaru screeching tires 
+  Author:   pawelbas
+  Original: https://freesound.org/people/pawelbas/sounds/165076/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rally_car_skid_02.flac  (from 25.60 s, 3.0 s long)
+
+palenie opon
+  Author:   monosfera
+  Original: https://freesound.org/people/monosfera/sounds/628044/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burning_tyres_01.flac  (from 2.00 s, 5.9 s long)
+    burning_tyres_02.flac  (from 9.00 s, 5.9 s long)

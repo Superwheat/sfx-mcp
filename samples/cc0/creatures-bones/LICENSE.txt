@@ -1,0 +1,85 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-bones. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Smaller Horn dropped on Stone floor
+  Author:   kessir
+  Original: https://freesound.org/people/kessir/sounds/264205/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    antler_drop_01.flac  (from 1.05 s, 0.45 s long)
+    antler_drop_02.flac  (from 3.18 s, 0.62 s long)
+    antler_drop_03.flac  (from 4.45 s, 0.47 s long)
+    antler_drop_04.flac  (from 6.90 s, 0.55 s long)
+    antler_drop_05.flac  (from 8.47 s, 0.58 s long)
+    antler_drop_06.flac  (from 10.12 s, 1.48 s long)
+    antler_drop_07.flac  (from 14.83 s, 0.72 s long)
+    antler_drop_08.flac  (from 16.94 s, 0.31 s long)
+    antler_drop_09.flac  (from 17.84 s, 0.31 s long)
+    antler_drop_10.flac  (from 20.96 s, 0.59 s long)
+    antler_drop_11.flac  (from 23.06 s, 0.44 s long)
+    antler_drop_12.flac  (from 24.72 s, 0.48 s long)
+    antler_drop_13.flac  (from 25.72 s, 0.70 s long)
+    antler_drop_14.flac  (from 27.22 s, 0.38 s long)
+    antler_drop_15.flac  (from 28.42 s, 1.28 s long)
+    antler_drop_16.flac  (from 31.32 s, 0.23 s long)
+    antler_drop_17.flac  (from 36.75 s, 0.75 s long)
+    antler_drop_18.flac  (from 38.78 s, 0.34 s long)
+    antler_drop_19.flac  (from 40.00 s, 0.28 s long)
+
+Falling Sticks
+  Author:   Shamewap
+  Original: https://freesound.org/people/Shamewap/sounds/389679/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    falling_sticks_01.flac  (from 0.30 s, 0.44 s long)
+    falling_sticks_02.flac  (from 1.18 s, 1.87 s long)
+    falling_sticks_03.flac  (from 3.13 s, 1.82 s long)
+    falling_sticks_04.flac  (from 5.80 s, 2.15 s long)
+
+Wood Jostling
+  Author:   ErikH2000
+  Original: https://freesound.org/people/ErikH2000/sounds/213066/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_pieces_jostled_01.flac  (from 0.04 s, 1.18 s long)
+    wood_pieces_jostled_02.flac  (from 2.13 s, 0.97 s long)
+    wood_pieces_jostled_03.flac  (from 3.17 s, 0.43 s long)
+    wood_pieces_jostled_04.flac  (from 3.74 s, 0.98 s long)
+    wood_pieces_jostled_05.flac  (from 5.86 s, 1.09 s long)
+    wood_pieces_jostled_06.flac  (from 8.44 s, 0.81 s long)
+    wood_pieces_jostled_07.flac  (from 11.00 s, 1.40 s long)
+    wood_pieces_jostled_08.flac  (from 12.80 s, 0.65 s long)
+    wood_pieces_jostled_09.flac  (from 13.72 s, 0.38 s long)
+    wood_pieces_jostled_10.flac  (from 16.13 s, 1.42 s long)
+    wood_pieces_jostled_11.flac  (from 18.68 s, 0.52 s long)
+    wood_pieces_jostled_12.flac  (from 19.64 s, 1.31 s long)
+    wood_pieces_jostled_13.flac  (from 21.52 s, 1.13 s long)
+
+Horn dropped on stone floor
+  Author:   kessir
+  Original: https://freesound.org/people/kessir/sounds/264202/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    horn_drop_01.flac  (from 0.85 s, 0.22 s long)
+    horn_drop_02.flac  (from 8.95 s, 0.24 s long)
+    horn_drop_03.flac  (from 18.55 s, 0.25 s long)
+    horn_drop_04.flac  (from 21.23 s, 0.20 s long)
+    horn_drop_05.flac  (from 23.93 s, 0.27 s long)
+    horn_drop_06.flac  (from 24.27 s, 0.15 s long)
+    horn_drop_07.flac  (from 26.68 s, 0.20 s long)
+    horn_drop_08.flac  (from 28.41 s, 0.24 s long)
+    horn_drop_09.flac  (from 31.01 s, 0.21 s long)
+    horn_drop_10.flac  (from 32.16 s, 0.26 s long)
+    horn_drop_11.flac  (from 35.61 s, 0.22 s long)
+    horn_rattle_01.flac  (from 13.40 s, 0.52 s long)
+    horn_rattle_02.flac  (from 16.52 s, 0.46 s long)
+    horn_rattle_03.flac  (from 33.85 s, 0.57 s long)
+    horn_rattle_04.flac  (from 36.98 s, 0.38 s long)
+    horn_rattle_05.flac  (from 39.60 s, 0.38 s long)

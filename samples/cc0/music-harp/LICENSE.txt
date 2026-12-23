@@ -1,0 +1,93 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-harp. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Harp - E3 (KSHarp E3 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373567/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_e3_01.flac  (from 0.04 s, 4.01 s long)
+
+Harp - F#3 (KSHarp G3 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373572/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_g3_01.flac  (from 0.06 s, 4.01 s long)
+
+Harp - B3 (KSHarp B3 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373559/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_b3_01.flac  (from 0.02 s, 4.01 s long)
+
+Harp - D4 (KSHarp D4 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373565/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_d4_01.flac  (from 0.01 s, 4.01 s long)
+
+Harp - E#4 (KSHarp F4 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373570/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_f4_01.flac  (from 0.00 s, 4.01 s long)
+
+Harp - A4 (KSHarp A4 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373556/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_a4_01.flac  (from 0.01 s, 4.01 s long)
+
+Harp - C5 (KSHarp C5 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373563/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_c5_01.flac  (from 0.01 s, 4.01 s long)
+
+Harp - E5 (KSHarp E5 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373568/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_e5_01.flac  (from 0.01 s, 4.01 s long)
+
+Harp - F#5 (KSHarp G5 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373573/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_g5_01.flac  (from 0.01 s, 4.01 s long)
+
+Harp - B5 (KSHarp B5 mf
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373560/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harp_b5_01.flac  (from 0.01 s, 3.51 s long)
+
+AutoHarp Chord Sweep All 01 
+  Author:   cmorris035
+  Original: https://freesound.org/people/cmorris035/sounds/254347/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    autoharp_sweep_01.flac  (from 0.30 s, 5.29 s long)

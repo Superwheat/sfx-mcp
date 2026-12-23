@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-electric-mixer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+egg beater
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito%20perceptu/sounds/97658/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    egg_beater_01.flac  (from 1.00 s, 29.00 s long)
+
+Blender
+  Author:   Fewes
+  Original: https://freesound.org/people/Fewes/sounds/170745/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_mixer_a_01.flac  (from 1.00 s, 23.00 s long)
+
+A2 mixer
+  Author:   Iamgiorgio
+  Original: https://freesound.org/people/Iamgiorgio/sounds/371074/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kitchen_mixer_01.flac  (from 1.70 s, 5.80 s long)
+
+07-hand mixer
+  Author:   15FPanskaKolarikova_Tereza
+  Original: https://freesound.org/people/15FPanskaKolarikova_Tereza/sounds/461367/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_mixer_b_01.flac  (from 14.60 s, 5.00 s long)

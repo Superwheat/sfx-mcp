@@ -1,0 +1,81 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-sand. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Footsteps Sand 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/571945/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dry_sand_a_01.flac  (from 0.01 s, 0.49 s long)
+    dry_sand_a_02.flac  (from 1.26 s, 0.39 s long)
+    dry_sand_a_03.flac  (from 5.30 s, 0.46 s long)
+    dry_sand_a_04.flac  (from 8.16 s, 0.71 s long)
+    dry_sand_a_05.flac  (from 11.15 s, 0.71 s long)
+
+Footsteps Sand 3
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/571951/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dry_sand_b_01.flac  (from 3.19 s, 0.70 s long)
+    dry_sand_b_02.flac  (from 4.06 s, 0.69 s long)
+    dry_sand_b_03.flac  (from 4.88 s, 0.33 s long)
+
+Footsteps MountainBoots Sand Long Mono
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/564893/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sand_boot_01.flac  (from 4.61 s, 0.65 s long)
+    sand_boot_02.flac  (from 5.75 s, 0.47 s long)
+    sand_boot_03.flac  (from 7.76 s, 0.48 s long)
+    sand_boot_04.flac  (from 8.80 s, 0.51 s long)
+    sand_boot_05.flac  (from 9.81 s, 0.53 s long)
+    sand_boot_06.flac  (from 10.84 s, 0.35 s long)
+    sand_boot_07.flac  (from 18.55 s, 0.63 s long)
+    sand_boot_08.flac  (from 19.68 s, 0.37 s long)
+    sand_boot_09.flac  (from 21.76 s, 0.57 s long)
+    sand_boot_10.flac  (from 22.88 s, 0.34 s long)
+    sand_boot_11.flac  (from 24.04 s, 0.38 s long)
+    sand_boot_12.flac  (from 25.14 s, 0.59 s long)
+    sand_boot_13.flac  (from 39.32 s, 0.29 s long)
+    sand_boot_14.flac  (from 44.67 s, 0.45 s long)
+    sand_boot_15.flac  (from 47.21 s, 0.57 s long)
+    sand_boot_16.flac  (from 49.33 s, 0.26 s long)
+    sand_boot_17.flac  (from 51.37 s, 0.32 s long)
+    sand_boot_18.flac  (from 52.37 s, 0.23 s long)
+    sand_boot_19.flac  (from 53.31 s, 0.30 s long)
+    sand_boot_20.flac  (from 54.36 s, 0.30 s long)
+    sand_boot_21.flac  (from 55.36 s, 0.22 s long)
+
+footsteps-wet-sand
+  Author:   audioninja001
+  Original: https://freesound.org/people/audioninja001/sounds/455062/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wet_sand_01.flac  (from 2.02 s, 0.51 s long)
+    wet_sand_02.flac  (from 6.80 s, 0.53 s long)
+    wet_sand_03.flac  (from 13.34 s, 0.61 s long)
+    wet_sand_04.flac  (from 14.63 s, 0.55 s long)
+    wet_sand_05.flac  (from 21.68 s, 0.56 s long)
+    wet_sand_06.flac  (from 22.29 s, 0.60 s long)
+    wet_sand_07.flac  (from 35.66 s, 0.59 s long)
+    wet_sand_08.flac  (from 43.98 s, 0.47 s long)
+    wet_sand_09.flac  (from 45.67 s, 0.67 s long)
+    wet_sand_10.flac  (from 47.55 s, 0.42 s long)
+    wet_sand_11.flac  (from 9.20 s, 0.53 s long)
+    wet_sand_12.flac  (from 15.80 s, 0.55 s long)
+    wet_sand_13.flac  (from 17.02 s, 0.57 s long)
+    wet_sand_14.flac  (from 18.79 s, 0.28 s long)
+    wet_sand_15.flac  (from 20.00 s, 0.52 s long)
+    wet_sand_16.flac  (from 31.99 s, 0.25 s long)
+    wet_sand_17.flac  (from 38.68 s, 0.52 s long)
+    wet_sand_18.flac  (from 45.14 s, 0.51 s long)
+    wet_sand_19.flac  (from 46.96 s, 0.49 s long)

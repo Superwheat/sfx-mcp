@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-didgeridoo. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Didgeridoo
+  Author:   dethrok
+  Original: https://freesound.org/people/dethrok/sounds/272165/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    didgeridoo_01.flac  (from 0.60 s, 18.15 s long)
+
+Didgeri Drone
+  Author:   rafiqizap
+  Original: https://freesound.org/people/rafiqizap/sounds/482703/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    didgeridoo_drone_01.flac  (from 0.10 s, 12.10 s long)

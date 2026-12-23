@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-duck-call. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Duck Caller
+  Author:   ThunderQuads
+  Original: https://freesound.org/people/ThunderQuads/sounds/467210/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    duck_call_quack_01.flac  (from 0.54 s, 0.56 s long)
+    duck_call_quack_02.flac  (from 3.50 s, 0.55 s long)
+    duck_call_quack_03.flac  (from 6.27 s, 0.73 s long)
+
+Duck Caller
+  Author:   ThunderQuads
+  Original: https://freesound.org/people/ThunderQuads/sounds/467210/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    duck_call_double_01.flac  (from 1.88 s, 0.97 s long)
+    duck_call_double_02.flac  (from 4.64 s, 0.71 s long)
+
+Silly Duck Call
+  Author:   itinerantmonk108
+  Original: https://freesound.org/people/itinerantmonk108/sounds/579422/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    silly_duck_call_01.flac  (from 0.10 s, 1.35 s long)
+    silly_duck_call_02.flac  (from 2.66 s, 0.78 s long)
+
+duck
+  Author:   Jonnyhoff91
+  Original: https://freesound.org/people/Jonnyhoff91/sounds/187261/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    low_duck_call_01.flac  (from 0.89 s, 0.30 s long)
+    low_duck_call_02.flac  (from 7.94 s, 0.22 s long)

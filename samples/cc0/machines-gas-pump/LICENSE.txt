@@ -1,0 +1,50 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-gas-pump. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Gas station pump and nozzle sounds
+  Author:   crockerg
+  Original: https://freesound.org/people/crockerg/sounds/396492/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    nozzle_click_01.flac  (from 25.10 s, 0.45 s long)
+    nozzle_click_02.flac  (from 26.78 s, 0.75 s long)
+    nozzle_click_03.flac  (from 35.42 s, 0.45 s long)
+    nozzle_click_04.flac  (from 36.18 s, 0.45 s long)
+    nozzle_hung_up_01.flac  (from 30.80 s, 1.10 s long)
+    nozzle_into_tank_01.flac  (from 4.73 s, 1.72 s long)
+    nozzle_into_tank_02.flac  (from 18.25 s, 1.40 s long)
+    nozzle_lifted_out_01.flac  (from 1.28 s, 0.97 s long)
+    nozzle_out_of_tank_01.flac  (from 28.20 s, 1.40 s long)
+    nozzle_trigger_01.flac  (from 22.70 s, 0.85 s long)
+
+Gas Pump
+  Author:   WryFighter
+  Original: https://freesound.org/people/WryFighter/sounds/451551/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    nozzle_clicks_off_01.flac  (from 37.87 s, 0.60 s long)
+    petrol_flows_01.flac  (from 9.51 s, 10.75 s long)
+
+filling station
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/384923/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    filling_station_pump_runs_01.flac  (from 45.41 s, 12.43 s long)
+    nozzle_clicks_off_02.flac  (from 90.90 s, 1.70 s long)
+    nozzle_into_tank_03.flac  (from 23.40 s, 1.40 s long)
+
+Fueling a car
+  Author:   XiiiSamples
+  Original: https://freesound.org/people/XiiiSamples/sounds/382268/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    night_station_pump_runs_01.flac  (from 23.11 s, 10.75 s long)
+    nozzle_hung_up_02.flac  (from 41.40 s, 2.90 s long)

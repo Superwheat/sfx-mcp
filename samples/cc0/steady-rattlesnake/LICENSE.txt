@@ -1,0 +1,22 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-rattlesnake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+G12-26-Rattlesnake Rattle
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/437958/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rattlesnake_01.flac  (from 10.00 s, 33.00 s long)
+
+edited 3- rattlesnake
+  Author:   logee72
+  Original: https://freesound.org/people/logee72/sounds/559759/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dry_rattle_01.flac  (from 4.45 s, 2.05 s long)
+    dry_rattle_02.flac  (from 6.60 s, 0.75 s long)

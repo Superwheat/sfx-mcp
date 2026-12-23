@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-low-brass. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VSCO 2 Community Edition.
+  Author:   Versilian Studios
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    trombone_short_as2_01.flac  (from 0.00 s of tenortbn_stac_A#1_v3_rr1.wav, 0.90 s long)
+    trombone_short_f3_01.flac  (from 0.00 s of tenortbn_stac_F2_v3_rr1.wav, 0.90 s long)
+    trombone_short_as3_01.flac  (from 0.00 s of tenortbn_stac_A#2_v3_rr1.wav, 0.90 s long)
+    trombone_short_d4_01.flac  (from 0.00 s of tenortbn_stac_D3_v3_rr1.wav, 0.90 s long)
+    trombone_short_f4_01.flac  (from 0.00 s of tenortbn_stac_F3_v3_rr1.wav, 0.90 s long)
+    trombone_held_as2_01.flac  (from 0.00 s of tenortbn_sus_A#1_v3_1.wav, 2.20 s long)
+    trombone_held_d3_01.flac  (from 0.01 s of tenortbn_sus_D2_v3_1.wav, 2.20 s long)
+    trombone_held_f3_01.flac  (from 0.01 s of tenortbn_sus_F2_v3_1.wav, 2.20 s long)
+    trombone_held_c4_01.flac  (from 0.01 s of tenortbn_sus_C3_v3_1.wav, 2.20 s long)
+    trombone_held_cs4_01.flac  (from 0.01 s of tenortbn_sus_C#3_v3_1.wav, 2.20 s long)
+    trombone_held_ds4_01.flac  (from 0.01 s of tenortbn_sus_D#3_v3_1.wav, 2.20 s long)
+    trombone_held_f4_01.flac  (from 0.01 s of tenortbn_sus_F3_v3_1.wav, 2.20 s long)
+    tuba_short_as1_01.flac  (from 0.00 s of Tuba3_stac_A#0_v2_rr1_Sum.wav, 0.80 s long)
+    tuba_short_as2_01.flac  (from 0.00 s of Tuba3_stac_A#1_v2_rr1_Sum.wav, 0.80 s long)
+    tuba_short_ds2_01.flac  (from 0.00 s of Tuba3_stac_D#1_v2_rr1_Sum.wav, 0.80 s long)
+    tuba_short_f2_01.flac  (from 0.00 s of Tuba3_stac_F1_v2_rr1_Sum.wav, 0.80 s long)
+    tuba_short_f3_01.flac  (from 0.00 s of Tuba3_stac_F2_v2_rr1_Sum.wav, 0.80 s long)
+    tuba_short_d3_01.flac  (from 0.00 s of Tuba3_stac_D2_v2_rr1_Sum.wav, 0.71 s long)
+    tuba_held_as1_01.flac  (from 0.02 s of Tuba3_sus_A#0_v3_rr1_Mid.wav, 2.20 s long)
+    tuba_held_as2_01.flac  (from 0.02 s of Tuba3_sus_A#1_v3_rr1_Mid.wav, 2.20 s long)
+    tuba_held_ds2_01.flac  (from 0.00 s of Tuba3_sus_D#1_v3_rr1_Mid.wav, 2.20 s long)
+    tuba_held_f2_01.flac  (from 0.02 s of Tuba3_sus_F1_v3_rr1_Mid.wav, 2.20 s long)
+    tuba_held_d3_01.flac  (from 0.01 s of Tuba3_sus_D2_v3_rr1_Mid.wav, 2.20 s long)
+    tuba_held_f3_01.flac  (from 0.01 s of Tuba3_sus_F2_v3_rr1_Mid.wav, 2.20 s long)
+    horn_short_as2_01.flac  (from 0.00 s of MOHorn_stac_A#1_v3_rr1.wav, 0.80 s long)
+    horn_short_d3_01.flac  (from 0.01 s of MOHorn_stac_D2_v3_rr1.wav, 0.79 s long)
+    horn_short_f3_01.flac  (from 0.00 s of MOHorn_stac_F2_v3_rr1.wav, 0.80 s long)
+    horn_short_a3_01.flac  (from 0.00 s of MOHorn_stac_A2_v3_rr1.wav, 0.80 s long)
+    horn_short_c4_01.flac  (from 0.00 s of MOHorn_stac_C3_v3_rr1.wav, 0.80 s long)
+    horn_short_d5_01.flac  (from 0.00 s of MOHorn_stac_D4_v3_rr1.wav, 0.80 s long)
+    horn_short_f5_01.flac  (from 0.00 s of MOHorn_stac_F4_v3_rr1.wav, 0.80 s long)
+    horn_held_as2_01.flac  (from 0.06 s of MOHorn_sus_A#1_v3_1.wav, 2.20 s long)
+    horn_held_d3_01.flac  (from 0.00 s of MOHorn_sus_D2_v3_1.wav, 2.20 s long)
+    horn_held_f3_01.flac  (from 0.00 s of MOHorn_sus_F2_v3_1.wav, 2.20 s long)
+    horn_held_a3_01.flac  (from 0.00 s of MOHorn_sus_A2_v3_1.wav, 2.20 s long)
+    horn_held_c4_01.flac  (from 0.00 s of MOHorn_sus_C3_v3_1.wav, 2.20 s long)

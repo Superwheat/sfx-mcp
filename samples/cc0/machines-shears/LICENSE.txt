@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-shears. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: cu pruners cut no branch crab claws
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    pruners_snip_01.flac  (from 0.07 s, 0.55 s long)
+    pruners_snip_02.flac  (from 2.25 s, 0.55 s long)
+    pruners_snip_03.flac  (from 4.74 s, 0.55 s long)
+    pruners_snip_04.flac  (from 7.08 s, 0.72 s long)
+    pruners_snip_05.flac  (from 9.32 s, 0.78 s long)
+    pruners_snip_06.flac  (from 11.49 s, 0.71 s long)
+    pruners_snip_07.flac  (from 13.50 s, 0.75 s long)
+    pruners_snip_08.flac  (from 15.98 s, 0.50 s long)
+
+tijera podadora
+  Author:   Mirandat7
+  Original: https://freesound.org/people/Mirandat7/sounds/614997/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    garden_shears_snip_01.flac  (from 0.60 s, 0.45 s long)
+    garden_shears_snip_02.flac  (from 1.36 s, 0.44 s long)
+    garden_shears_snip_03.flac  (from 2.04 s, 0.51 s long)
+    garden_shears_snip_04.flac  (from 2.79 s, 0.46 s long)
+    garden_shears_snip_05.flac  (from 3.93 s, 0.47 s long)
+    garden_shears_snip_06.flac  (from 5.13 s, 0.45 s long)
+    garden_shears_snip_07.flac  (from 6.14 s, 0.42 s long)
+    garden_shears_snip_08.flac  (from 6.62 s, 0.43 s long)
+    shears_cut_through_stem_01.flac  (from 16.68 s, 0.47 s long)
+    shears_cut_through_stem_02.flac  (from 22.24 s, 0.51 s long)
+    shears_cut_through_stem_03.flac  (from 23.05 s, 0.55 s long)
+    shears_cut_through_stem_04.flac  (from 24.80 s, 0.55 s long)
+    shears_cut_through_stem_05.flac  (from 29.80 s, 0.55 s long)
+
+cut topiary
+  Author:   zepurple
+  Original: https://freesound.org/people/zepurple/sounds/540265/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    hedge_shears_quick_snips_01.flac  (from 0.09 s, 0.86 s long)
+
+TIJERAS PODAR PRUNING SHEARS
+  Author:   fernandogisbert
+  Original: https://freesound.org/people/fernandogisbert/sounds/563654/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    pruning_shears_snap_01.flac  (from 15.31 s, 0.50 s long)
+    pruning_shears_snap_02.flac  (from 17.31 s, 0.50 s long)
+    pruning_shears_snap_03.flac  (from 22.39 s, 0.50 s long)
+    pruning_shears_snap_04.flac  (from 24.46 s, 0.50 s long)
+    pruning_shears_snap_05.flac  (from 26.31 s, 0.50 s long)
+    pruning_shears_snap_06.flac  (from 28.84 s, 0.50 s long)
+    pruning_shears_snap_07.flac  (from 30.92 s, 0.50 s long)
+    pruning_shears_snap_08.flac  (from 40.39 s, 0.50 s long)

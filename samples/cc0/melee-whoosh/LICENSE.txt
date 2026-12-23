@@ -1,0 +1,157 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-whoosh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Swinging staff whoosh (low) 10
+  Author:   Nightflame
+  Original: https://freesound.org/people/Nightflame/sounds/422502/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    staff_whoosh_low_01.flac  (from 0.00 s, 0.36 s long)
+
+Heavy Swing 1 4
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485243/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_swing_01.flac  (from 0.02 s, 0.4 s long)
+
+Swinging staff whoosh (low) 04
+  Author:   Nightflame
+  Original: https://freesound.org/people/Nightflame/sounds/422494/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    staff_whoosh_low_02.flac  (from 0.00 s, 0.3 s long)
+
+Swing 1 5
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485250/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swing_01.flac  (from 0.02 s, 0.33 s long)
+
+Swing 1 8
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485272/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swing_02.flac  (from 0.02 s, 0.38 s long)
+
+Whoosh Swipe Fight Sounds Sword Air
+  Author:   benniknop
+  Original: https://freesound.org/people/benniknop/sounds/317849/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_whoosh_01.flac  (from 26.95 s, 0.54 s long)
+    heavy_whoosh_02.flac  (from 27.91 s, 0.53 s long)
+    heavy_whoosh_03.flac  (from 28.62 s, 0.57 s long)
+    heavy_whoosh_04.flac  (from 29.50 s, 0.52 s long)
+    heavy_whoosh_05.flac  (from 30.27 s, 0.52 s long)
+    heavy_whoosh_06.flac  (from 31.58 s, 0.54 s long)
+    heavy_whoosh_07.flac  (from 95.30 s, 0.7 s long)
+    heavy_whoosh_08.flac  (from 97.98 s, 0.72 s long)
+    heavy_whoosh_09.flac  (from 99.33 s, 0.76 s long)
+    fast_whoosh_01.flac  (from 33.88 s, 0.32 s long)
+    fast_whoosh_02.flac  (from 34.55 s, 0.31 s long)
+    fast_whoosh_03.flac  (from 36.59 s, 0.33 s long)
+    fast_whoosh_04.flac  (from 39.50 s, 0.3 s long)
+    fast_whoosh_05.flac  (from 40.05 s, 0.33 s long)
+    fast_whoosh_06.flac  (from 45.79 s, 0.27 s long)
+    fast_whoosh_07.flac  (from 48.44 s, 0.35 s long)
+    fast_whoosh_08.flac  (from 52.72 s, 0.36 s long)
+    fast_whoosh_09.flac  (from 54.26 s, 0.29 s long)
+    weapon_whoosh_01.flac  (from 56.06 s, 0.54 s long)
+    weapon_whoosh_02.flac  (from 57.34 s, 0.48 s long)
+    weapon_whoosh_03.flac  (from 61.50 s, 0.56 s long)
+    weapon_whoosh_04.flac  (from 63.08 s, 0.55 s long)
+    weapon_whoosh_05.flac  (from 64.09 s, 0.58 s long)
+    weapon_whoosh_06.flac  (from 66.75 s, 0.56 s long)
+    weapon_whoosh_07.flac  (from 68.25 s, 0.52 s long)
+
+Clean fast Swoosh
+  Author:   Danjocross
+  Original: https://freesound.org/people/Danjocross/sounds/507466/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cable_whoosh_01.flac  (from 0.12 s, 0.74 s long)
+
+swish Bamboo pole w insect net 01
+  Author:   ra_gun
+  Original: https://freesound.org/people/ra_gun/sounds/75533/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    net_pole_whoosh_01.flac  (from 0.00 s, 0.24 s long)
+
+Swinging staff whoosh (strong) 02
+  Author:   Nightflame
+  Original: https://freesound.org/people/Nightflame/sounds/422504/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bamboo_staff_whoosh_01.flac  (from 0.00 s, 0.29 s long)
+
+Swinging staff whoosh (strong) 03
+  Author:   Nightflame
+  Original: https://freesound.org/people/Nightflame/sounds/422508/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bamboo_staff_whoosh_02.flac  (from 0.00 s, 0.29 s long)
+
+Swinging staff whoosh (low) 08
+  Author:   Nightflame
+  Original: https://freesound.org/people/Nightflame/sounds/422498/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bamboo_staff_whoosh_03.flac  (from 0.00 s, 0.33 s long)
+
+Wooden Stick Swing 1 7
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485270/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wooden_stick_swing_01.flac  (from 0.00 s, 0.45 s long)
+
+Wooden Stick Swing 1 2
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485277/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wooden_stick_swing_02.flac  (from 0.00 s, 0.45 s long)
+
+Knife Swing 1 2
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485260/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_swing_01.flac  (from 0.00 s, 0.35 s long)
+
+swish Bamboo pole w insect net 06
+  Author:   ra_gun
+  Original: https://freesound.org/people/ra_gun/sounds/75538/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    net_pole_swish_01.flac  (from 0.00 s, 0.25 s long)
+
+Knife Swing 1 6
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/485264/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_swing_b_01.flac  (from 0.02 s, 0.43 s long)

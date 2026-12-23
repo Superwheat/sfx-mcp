@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-bed-dawn. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Dawn Chorus Scotland
+  Author:   PassingPlaces
+  Original: https://freesound.org/people/PassingPlaces/sounds/212420/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    scottish_dawn_01.flac  (from 5.50 s, 11.2 s long)
+    scottish_dawn_02.flac  (from 50.00 s, 11.2 s long)
+
+Numerous birds in Essex Woodland
+  Author:   jackmichaelking
+  Original: https://freesound.org/people/jackmichaelking/sounds/518671/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woodland_pigeons_wren_01.flac  (from 26.50 s, 11.2 s long)
+    woodland_pigeons_wren_02.flac  (from 61.50 s, 11.2 s long)
+
+Soundscape March 2020, featuring dawn chorus
+  Author:   naturenotesuk
+  Original: https://freesound.org/people/naturenotesuk/sounds/510996/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    garden_dawn_01.flac  (from 8.00 s, 11.2 s long)
+    garden_dawn_02.flac  (from 23.00 s, 11.2 s long)

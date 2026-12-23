@@ -1,0 +1,147 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-flesh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+SLAP
+  Author:   OleSouWester
+  Original: https://freesound.org/people/OleSouWester/sounds/461711/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    meat_slap_01.flac  (from 3.13 s, 0.52 s long)
+    meat_slap_02.flac  (from 11.36 s, 0.55 s long)
+
+d0 Meatslap on Glass 3
+  Author:   dav0r
+  Original: https://freesound.org/people/dav0r/sounds/223965/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    meat_slap_03.flac  (from 0.10 s, 0.8 s long)
+
+Chop Hard and Withdraw
+  Author:   editor_adp
+  Original: https://freesound.org/people/editor_adp/sounds/269483/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blade_into_flesh_01.flac  (from 0.14 s, 0.26 s long)
+    blade_into_flesh_02.flac  (from 2.18 s, 0.28 s long)
+    blade_into_flesh_03.flac  (from 2.71 s, 0.24 s long)
+    blade_into_flesh_04.flac  (from 3.33 s, 0.22 s long)
+
+Squash Breaking and Ripping - Senn K6 SD 788T
+  Author:   lunchmoney
+  Original: https://freesound.org/people/lunchmoney/sounds/383110/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flesh_tear_01.flac  (from 4.02 s, 0.83 s long)
+    flesh_tear_02.flac  (from 5.15 s, 0.27 s long)
+    flesh_tear_03.flac  (from 6.96 s, 0.39 s long)
+    flesh_tear_04.flac  (from 8.10 s, 0.3 s long)
+    flesh_tear_05.flac  (from 10.10 s, 0.5 s long)
+    flesh_tear_06.flac  (from 11.85 s, 0.4 s long)
+    flesh_tear_07.flac  (from 13.20 s, 0.75 s long)
+    flesh_tear_08.flac  (from 20.72 s, 0.68 s long)
+    flesh_tear_09.flac  (from 22.00 s, 0.6 s long)
+    flesh_tear_10.flac  (from 25.30 s, 0.3 s long)
+    flesh_tear_11.flac  (from 27.05 s, 0.3 s long)
+    flesh_tear_12.flac  (from 27.60 s, 0.4 s long)
+    flesh_tear_13.flac  (from 29.15 s, 0.65 s long)
+
+stabs
+  Author:   nicktermer
+  Original: https://freesound.org/people/nicktermer/sounds/259542/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_stab_body_01.flac  (from 0.18 s, 0.18 s long)
+    knife_stab_body_02.flac  (from 1.52 s, 0.18 s long)
+    knife_stab_body_03.flac  (from 2.75 s, 0.15 s long)
+    knife_stab_body_04.flac  (from 4.00 s, 0.16 s long)
+    knife_stab_body_05.flac  (from 5.18 s, 0.18 s long)
+    knife_stab_body_06.flac  (from 6.28 s, 0.17 s long)
+    knife_stab_body_07.flac  (from 7.39 s, 0.19 s long)
+    knife_stab_body_08.flac  (from 8.41 s, 0.17 s long)
+
+Sword Swings
+  Author:   SamsterBirdies
+  Original: https://freesound.org/people/SamsterBirdies/sounds/353708/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sword_into_fabric_01.flac  (from 1.36 s, 0.33 s long)
+
+Lettuce Hit 2
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/388028/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lettuce_hit_01.flac  (from 0.23 s, 0.68 s long)
+
+Long Wet Pepper Crunch with Rip
+  Author:   minituffy
+  Original: https://freesound.org/people/minituffy/sounds/385965/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pepper_crunch_and_rip_01.flac  (from 0.38 s, 1.4 s long)
+
+Tomato squish;wet
+  Author:   HonorHunter
+  Original: https://freesound.org/people/HonorHunter/sounds/271666/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tomato_squish_01.flac  (from 0.04 s, 0.32 s long)
+
+Lettuce Crushing Gore Sound
+  Author:   EminYILDIRIM
+  Original: https://freesound.org/people/EminYILDIRIM/sounds/535360/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lettuce_crushed_01.flac  (from 1.60 s, 0.45 s long)
+    lettuce_crushed_02.flac  (from 12.86 s, 0.49 s long)
+    lettuce_crushed_03.flac  (from 23.60 s, 0.4 s long)
+
+Wet Slaps
+  Author:   taure
+  Original: https://freesound.org/people/taure/sounds/387069/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wet_rag_slap_01.flac  (from 3.25 s, 0.35 s long)
+    wet_rag_slap_02.flac  (from 7.99 s, 0.31 s long)
+    wet_rag_slap_03.flac  (from 15.91 s, 0.29 s long)
+    wet_rag_slap_04.flac  (from 16.68 s, 0.32 s long)
+    wet_rag_slap_05.flac  (from 18.37 s, 0.33 s long)
+    wet_rag_slap_06.flac  (from 19.79 s, 0.31 s long)
+    wet_rag_slap_07.flac  (from 37.51 s, 0.29 s long)
+    wet_rag_slap_08.flac  (from 38.52 s, 0.28 s long)
+    wet_rag_slap_09.flac  (from 55.90 s, 0.3 s long)
+    wet_rag_slap_10.flac  (from 63.04 s, 0.26 s long)
+
+34. Clavada de espada Sword soft stab
+  Author:   cabusta9
+  Original: https://freesound.org/people/cabusta9/sounds/443762/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_blade_stab_01.flac  (from 0.00 s, 0.3 s long)
+
+Grapefruit Squish
+  Author:   DaleT92
+  Original: https://freesound.org/people/DaleT92/sounds/244102/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    grapefruit_squash_01.flac  (from 8.09 s, 0.33 s long)
+    grapefruit_squash_02.flac  (from 172.94 s, 0.31 s long)
+    wet_squeeze_01.flac  (from 70.10 s, 0.66 s long)
+    wet_squeeze_02.flac  (from 68.30 s, 0.22 s long)
+    wet_squeeze_03.flac  (from 71.48 s, 0.24 s long)

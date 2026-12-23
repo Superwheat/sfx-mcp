@@ -1,0 +1,97 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: moves-clap. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Hard supergroup stereo 5
+  Author:   hypernovajm
+  Original: https://freesound.org/people/hypernovajm/sounds/384163/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hands_three_03.flac  (from 0.00 s, 0.18 s long)
+
+High Five
+  Author:   chancelombardo
+  Original: https://freesound.org/people/chancelombardo/sounds/412157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_five_01.flac  (from 0.37 s, 0.28 s long)
+
+percussive group clap
+  Author:   DCphotofilm
+  Original: https://freesound.org/people/DCphotofilm/sounds/456800/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hands_four_01.flac  (from 3.68 s, 0.16 s long)
+    hands_four_03.flac  (from 11.10 s, 0.16 s long)
+    hands_four_04.flac  (from 13.55 s, 0.15 s long)
+
+High Five 01
+  Author:   121053699
+  Original: https://freesound.org/people/121053699/sounds/467997/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_five_02.flac  (from 0.26 s, 0.3 s long)
+
+Clap-5
+  Author:   Sorinious_Genious
+  Original: https://freesound.org/people/Sorinious_Genious/sounds/561117/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hands_many_01.flac  (from 0.00 s, 0.34 s long)
+
+Clap
+  Author:   therabidfrog
+  Original: https://freesound.org/people/therabidfrog/sounds/76408/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hands_circle_01.flac  (from 27.75 s, 0.25 s long)
+    hands_circle_04.flac  (from 28.97 s, 0.25 s long)
+
+1037-cu-applause-single-person-clapping
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  archive.org (the page above) (file dc/1037-cu-applause-single-person-clapping.flac)
+  Files:
+    hands_big_01.flac  (from 2.37 s, 0.26 s long)
+    hands_big_02.flac  (from 9.01 s, 0.24 s long)
+
+Clap_rr1
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr1.wav)
+  Files:
+    hands_group_01.flac  (from 0.00 s, 0.34 s long)
+
+Clap_rr4
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr4.wav)
+  Files:
+    hands_group_02.flac  (from 0.00 s, 0.31 s long)
+
+Clap_rr5
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr5.wav)
+  Files:
+    hands_group_04.flac  (from 0.00 s, 0.32 s long)
+
+Clap_rr6
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr6.wav)
+  Files:
+    hands_group_03.flac  (from 0.00 s, 0.32 s long)

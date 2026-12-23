@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-window-smash. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Glass Hit Impact.
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/396289/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    window_smash_indoors_01.flac  (from 12.17 s, 1.28 s long)
+    window_smash_indoors_02.flac  (from 27.53 s, 1.67 s long)
+    window_smash_indoors_03.flac  (from 23.25 s, 1.75 s long)
+    window_smash_indoors_04.flac  (from 75.70 s, 1.25 s long)
+    window_smash_indoors_05.flac  (from 72.21 s, 1.49 s long)
+    window_smash_indoors_06.flac  (from 21.71 s, 0.65 s long)
+    window_smash_indoors_07.flac  (from 71.17 s, 0.98 s long)
+    window_smash_indoors_08.flac  (from 77.74 s, 1.21 s long)
+    window_smash_indoors_09.flac  (from 78.99 s, 1.61 s long)
+    window_smash_indoors_10.flac  (from 47.64 s, 0.78 s long)
+    window_smash_indoors_11.flac  (from 32.22 s, 0.89 s long)
+    window_smash_indoors_12.flac  (from 33.13 s, 1.13 s long)
+    window_smash_indoors_13.flac  (from 31.17 s, 1.03 s long)
+    window_smash_indoors_14.flac  (from 0.15 s, 1.95 s long)
+    window_smash_indoors_15.flac  (from 4.33 s, 1.67 s long)
+    window_smash_indoors_16.flac  (from 9.02 s, 1.73 s long)
+    window_smash_indoors_17.flac  (from 14.35 s, 1.75 s long)
+    window_smash_indoors_18.flac  (from 27.50 s, 1.80 s long)
+    window_smash_indoors_19.flac  (from 63.70 s, 1.50 s long)
+    window_smash_indoors_20.flac  (from 73.90 s, 1.70 s long)
+
+various window breaks smashes.
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/575283/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    window_pane_smash_01.flac  (from 2.60 s, 1.20 s long)
+    window_pane_smash_02.flac  (from 8.25 s, 1.60 s long)
+    window_pane_smash_03.flac  (from 14.10 s, 1.10 s long)
+    window_pane_smash_04.flac  (from 20.59 s, 1.26 s long)
+    window_pane_smash_05.flac  (from 24.67 s, 0.93 s long)
+    window_pane_smash_06.flac  (from 28.03 s, 1.07 s long)
+    window_pane_smash_07.flac  (from 33.09 s, 1.51 s long)
+    window_pane_smash_08.flac  (from 37.20 s, 0.85 s long)
+    window_pane_smash_09.flac  (from 53.65 s, 0.70 s long)
+    window_pane_smash_10.flac  (from 65.08 s, 1.17 s long)
+    window_pane_smash_11.flac  (from 69.17 s, 1.23 s long)
+    window_pane_smash_12.flac  (from 72.48 s, 0.94 s long)
+    window_pane_smash_13.flac  (from 84.00 s, 0.95 s long)
+    window_pane_smash_14.flac  (from 87.68 s, 1.07 s long)
+    window_pane_smash_15.flac  (from 95.99 s, 1.06 s long)
+    window_pane_smash_16.flac  (from 98.39 s, 1.01 s long)
+    window_pane_smash_17.flac  (from 101.94 s, 1.11 s long)
+    glass_pieces_drop_01.flac  (from 57.02 s, 0.88 s long)
+    glass_pieces_drop_02.flac  (from 58.31 s, 1.41 s long)
+    glass_pieces_drop_03.flac  (from 61.05 s, 0.73 s long)
+    window_pane_smash_18.flac  (from 76.17 s, 1.43 s long)
+    window_pane_smash_19.flac  (from 79.78 s, 1.42 s long)

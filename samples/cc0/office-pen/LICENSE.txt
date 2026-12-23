@@ -1,0 +1,95 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-pen. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Pen Clicking 02
+  Author:   VithorMoraes
+  Original: https://freesound.org/people/VithorMoraes/sounds/391345/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pen_c414_press_01.flac  (from 1.21 s, 0.17 s long)
+    pen_c414_press_02.flac  (from 3.36 s, 0.14 s long)
+    pen_c414_press_03.flac  (from 5.26 s, 0.16 s long)
+    pen_c414_press_04.flac  (from 7.14 s, 0.19 s long)
+    pen_c414_press_05.flac  (from 8.83 s, 0.17 s long)
+    pen_c414_release_01.flac  (from 1.39 s, 0.17 s long)
+    pen_c414_release_02.flac  (from 3.51 s, 0.17 s long)
+    pen_c414_release_03.flac  (from 5.43 s, 0.17 s long)
+    pen_c414_release_04.flac  (from 7.34 s, 0.18 s long)
+    pen_c414_release_05.flac  (from 9.00 s, 0.18 s long)
+
+The Designer's Choice: 1604-retractable-pen-top-clicking
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    pen_desk_press_01.flac  (from 1.43 s, 0.21 s long)
+    pen_desk_press_02.flac  (from 7.36 s, 0.15 s long)
+    pen_desk_press_03.flac  (from 10.07 s, 0.12 s long)
+    pen_desk_press_04.flac  (from 13.10 s, 0.24 s long)
+    pen_desk_press_05.flac  (from 37.73 s, 0.12 s long)
+    pen_desk_press_06.flac  (from 25.50 s, 0.16 s long)
+    pen_desk_release_01.flac  (from 1.65 s, 0.21 s long)
+    pen_desk_release_02.flac  (from 29.03 s, 0.21 s long)
+    pen_desk_release_03.flac  (from 33.44 s, 0.20 s long)
+    pen_desk_release_04.flac  (from 36.47 s, 0.20 s long)
+    pen_desk_release_05.flac  (from 27.55 s, 0.20 s long)
+
+Pen click
+  Author:   JGarc
+  Original: https://freesound.org/people/JGarc/sounds/368783/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pen_thumb_press_01.flac  (from 0.34 s, 0.17 s long)
+    pen_thumb_press_02.flac  (from 1.59 s, 0.16 s long)
+    pen_thumb_press_03.flac  (from 2.68 s, 0.19 s long)
+    pen_thumb_press_04.flac  (from 4.27 s, 0.15 s long)
+    pen_thumb_press_05.flac  (from 5.37 s, 0.19 s long)
+    pen_thumb_press_06.flac  (from 6.59 s, 0.19 s long)
+    pen_thumb_press_07.flac  (from 8.08 s, 0.20 s long)
+    pen_thumb_press_08.flac  (from 9.69 s, 0.19 s long)
+    pen_thumb_release_01.flac  (from 0.12 s, 0.18 s long)
+    pen_thumb_release_02.flac  (from 1.91 s, 0.18 s long)
+    pen_thumb_release_03.flac  (from 3.03 s, 0.17 s long)
+    pen_thumb_release_04.flac  (from 6.01 s, 0.19 s long)
+    pen_thumb_release_05.flac  (from 7.37 s, 0.19 s long)
+    pen_thumb_release_06.flac  (from 9.22 s, 0.20 s long)
+
+penclick 3
+  Author:   alccalh
+  Original: https://freesound.org/people/alccalh/sounds/260093/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pen_springy_in_out_01.flac  (from 0.07 s, 0.57 s long)
+
+Retractable Pen Click In Out
+  Author:   dslrguide
+  Original: https://freesound.org/people/dslrguide/sounds/321484/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pen_springy_in_out_02.flac  (from 0.03 s, 0.53 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Mech Pencil Click 1.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    mechanical_pencil_click_01.flac  (from 0.00 s, 0.44 s long)
+    mechanical_pencil_click_02.flac  (from 0.44 s, 0.28 s long)
+
+bb - Books, Paper, Writing (Jan 2021): Mech Pencil Click 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    mechanical_pencil_click_03.flac  (from 0.00 s, 0.43 s long)
+    mechanical_pencil_click_04.flac  (from 0.44 s, 0.26 s long)

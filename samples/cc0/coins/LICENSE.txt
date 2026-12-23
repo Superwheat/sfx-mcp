@@ -1,0 +1,117 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: coins. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Gold Coins X2 Drop on a Heep of Others
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575574/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gold_coins_drop_on_coins_01.flac  (from 0.00 s, 0.64 s long)
+
+Single Gold Coin Drop on Others
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575577/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gold_coin_single_drop_on_coins_01.flac  (from 0.47 s, 0.19 s long)
+
+Gold Coins, Handling or Rummaging Through 01
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575566/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gold_coins_rummage_01.flac  (from 0.19 s, 2.98 s long)
+
+Gold Coins, Handling or Rummaging Through 02
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575565/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gold_coins_rummage_02.flac  (from 0.20 s, 3.75 s long)
+
+Gold Coins, Handling or Rummaging Through 03
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575567/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gold_coins_rummage_03.flac  (from 0.29 s, 4.0 s long)
+
+Pouch of Gold Coins Emptying out Onto Wood
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575571/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_empty_onto_wood_01.flac  (from 0.02 s, 2.37 s long)
+
+Pouch of Gold Coins, Pick up
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575575/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_pick_up_01.flac  (from 0.16 s, 1.34 s long)
+
+Pouch of Gold Coins, Rummaging Through
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575576/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_rummage_01.flac  (from 0.00 s, 8.39 s long)
+
+Pouch of Gold Coins, Drop on Soft Surface
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575580/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_drop_soft_01.flac  (from 0.00 s, 0.8 s long)
+
+Pouch ofGold Coins Place Down on Wood
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575583/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_place_on_wood_01.flac  (from 0.15 s, 0.67 s long)
+
+Pouch of Gold Coins Place Down on Wood 02
+  Author:   The_Frisbee_of_Peace
+  Original: https://freesound.org/people/The_Frisbee_of_Peace/sounds/575582/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_pouch_place_on_wood_02.flac  (from 0.05 s, 0.6 s long)
+
+Coin Bag Jangling Shake
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/565700/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_bag_shake_01.flac  (from 0.01 s, 1.39 s long)
+
+Coin Bag Pickup Drop
+  Author:   ralph.whitehead
+  Original: https://freesound.org/people/ralph.whitehead/sounds/565699/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coin_bag_pick_up_drop_01.flac  (from 0.38 s, 1.05 s long)
+
+Heavy Money Bag - 1
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/485716/
+  Licence:  CC0 1.0, confirmed on the Freesound page on 2026-12-22
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    money_bag_drop_01.flac  (from 0.47 s, 0.98 s long)

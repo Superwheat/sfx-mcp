@@ -1,0 +1,72 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-table-tennis. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ping pong hit
+  Author:   14FPanskaBubik_Lukas
+  Original: https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418556/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_a1.flac  (from 0.73 s, 0.2 s long)
+
+Ping Pong - Padded Paddle (thick)
+  Author:   el_boss
+  Original: https://freesound.org/people/el_boss/sounds/628635/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thick_b1.flac  (from 0.23 s, 0.35 s long)
+    thick_b2.flac  (from 0.65 s, 0.45 s long)
+    thick_b3.flac  (from 1.17 s, 0.42 s long)
+    thick_b4.flac  (from 2.25 s, 0.4 s long)
+    thick_b5.flac  (from 3.10 s, 0.38 s long)
+    thick_b6.flac  (from 4.39 s, 0.45 s long)
+
+Ping Pong - Ball on Table
+  Author:   el_boss
+  Original: https://freesound.org/people/el_boss/sounds/628637/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    table_c1.flac  (from 0.39 s, 0.28 s long)
+    table_c2.flac  (from 1.33 s, 0.25 s long)
+    table_c3.flac  (from 1.60 s, 0.23 s long)
+    table_c4.flac  (from 2.10 s, 0.2 s long)
+    table_c5.flac  (from 3.48 s, 0.35 s long)
+    table_c6.flac  (from 5.54 s, 0.35 s long)
+    table_c7.flac  (from 8.16 s, 0.35 s long)
+    table_c8.flac  (from 9.78 s, 0.3 s long)
+    table_series_c1.flac  (from 0.39 s, 2.85 s long)
+
+Ping pong ball hit
+  Author:   michorvath
+  Original: https://freesound.org/people/michorvath/sounds/269718/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hit_d1.flac  (from 0.07 s, 0.32 s long)
+
+Juggling ping pong ball with paddle
+  Author:   giddster
+  Original: https://freesound.org/people/giddster/sounds/414458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    paddle_d1.flac  (from 1.19 s, 0.3 s long)
+    paddle_d2.flac  (from 1.65 s, 0.3 s long)
+    paddle_d3.flac  (from 2.18 s, 0.3 s long)
+    paddle_d4.flac  (from 3.10 s, 0.3 s long)
+    paddle_d5.flac  (from 4.41 s, 0.3 s long)
+
+Ping pong impact the table
+  Author:   14FPanskaBubik_Lukas
+  Original: https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418555/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    table_e1.flac  (from 2.03 s, 0.3 s long)
+    table_e2.flac  (from 2.35 s, 0.28 s long)
+    table_e3.flac  (from 3.81 s, 0.17 s long)

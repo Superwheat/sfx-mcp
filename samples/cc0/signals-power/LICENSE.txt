@@ -1,0 +1,105 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-power. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Old server turning on and off
+  Author:   pimstoltz
+  Original: https://freesound.org/people/pimstoltz/sounds/520722/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    server_power_button_01.flac  (from 0.42 s, 5.60 s long)
+    server_spin_up_01.flac  (from 11.85 s, 6.15 s long)
+    server_spin_down_01.flac  (from 6.90 s, 4.90 s long)
+
+SystemShutdown
+  Author:   Zabuhailo
+  Original: https://freesound.org/people/Zabuhailo/sounds/146956/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pc_shutdown_01.flac  (from 20.30 s, 5.00 s long)
+
+HDD Startup & Shutdown
+  Author:   Janosch-JR
+  Original: https://freesound.org/people/Janosch-JR/sounds/476526/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    external_disk_power_off_01.flac  (from 15.84 s, 2.36 s long)
+
+SERVER FANS AT START SLOWING DOWN
+  Author:   EricsSoundschmiede
+  Original: https://freesound.org/people/EricsSoundschmiede/sounds/457433/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    server_fans_slowing_01.flac  (from 15.00 s, 3.50 s long)
+
+hddspinup
+  Author:   sirplus
+  Original: https://freesound.org/people/sirplus/sounds/432862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hard_disks_spin_up_01.flac  (from 0.00 s, 5.55 s long)
+
+DVD disc drive spinup/down
+  Author:   SamsterBirdies
+  Original: https://freesound.org/people/SamsterBirdies/sounds/594043/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dvd_drive_spin_up_01.flac  (from 3.90 s, 3.20 s long)
+
+Motor starting up slowly
+  Author:   Mxsmanic
+  Original: https://freesound.org/people/Mxsmanic/sounds/139663/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shredder_motor_start_01.flac  (from 3.00 s, 6.00 s long)
+
+Power Amp "Chungh" Sound
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556363/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    amplifier_power_on_01.flac  (from 0.00 s, 5.00 s long)
+
+TV television, on off
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/188197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crt_tv_on_01.flac  (from 0.12 s, 1.23 s long)
+    crt_tv_off_01.flac  (from 1.55 s, 1.05 s long)
+
+TV, CRT, turning on off, static, click (2012)
+  Author:   TRP
+  Original: https://freesound.org/people/TRP/sounds/616850/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crt_tv_on_02.flac  (from 0.10 s, 1.58 s long)
+
+Main breaker on-4000 amps
+  Author:   Engineer_815
+  Original: https://freesound.org/people/Engineer_815/sounds/583862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    main_breaker_4000_amp_01.flac  (from 1.49 s, 1.49 s long)
+
+switch big breaker metal click on, off
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451933/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_breaker_on_01.flac  (from 0.08 s, 1.12 s long)
+    big_breaker_off_01.flac  (from 1.58 s, 1.72 s long)

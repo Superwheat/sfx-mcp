@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-key-lock. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+LOCK AND KEY 2
+  Author:   mucky_pete7
+  Original: https://freesound.org/people/mucky_pete7/sounds/574203/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    key_bolt_turn_a_01.flac  (from 14.20 s, 0.61 s long)
+    key_bolt_turn_a_02.flac  (from 21.86 s, 0.54 s long)
+    key_bolt_turn_a_03.flac  (from 50.70 s, 0.55 s long)
+    key_bolt_turn_a_04.flac  (from 55.22 s, 0.53 s long)
+    key_bolt_turn_a_05.flac  (from 45.09 s, 0.41 s long)
+    key_in_lock_a_01.flac  (from 11.80 s, 0.35 s long)
+    key_in_lock_a_02.flac  (from 16.24 s, 0.66 s long)
+    key_in_lock_a_03.flac  (from 27.95 s, 0.55 s long)
+    key_in_lock_a_04.flac  (from 33.44 s, 0.31 s long)
+    key_in_lock_a_05.flac  (from 36.02 s, 0.28 s long)
+    key_in_lock_a_06.flac  (from 39.97 s, 0.23 s long)
+
+LOCK AND KEY 1
+  Author:   mucky_pete7
+  Original: https://freesound.org/people/mucky_pete7/sounds/574204/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    key_deadbolt_turn_b_01.flac  (from 29.14 s, 0.61 s long)
+    key_deadbolt_turn_b_02.flac  (from 31.40 s, 0.65 s long)
+    key_deadbolt_turn_b_03.flac  (from 11.25 s, 0.5 s long)
+    key_deadbolt_turn_b_04.flac  (from 26.50 s, 0.45 s long)
+    deadbolt_clunk_b_01.flac  (from 21.27 s, 0.33 s long)
+    deadbolt_clunk_b_02.flac  (from 22.64 s, 0.36 s long)
+    deadbolt_clunk_b_03.flac  (from 10.89 s, 0.3 s long)
+    key_wiggle_b_01.flac  (from 4.62 s, 0.63 s long)
+    key_wiggle_b_02.flac  (from 6.66 s, 0.49 s long)
+    key_in_lock_b_01.flac  (from 2.07 s, 0.33 s long)
+    key_in_lock_b_02.flac  (from 8.66 s, 0.34 s long)
+    key_in_lock_b_03.flac  (from 9.85 s, 0.31 s long)
+    key_in_lock_b_04.flac  (from 12.96 s, 0.48 s long)
+    key_in_lock_b_05.flac  (from 33.48 s, 0.82 s long)
+
+unlock
+  Author:   Fenodyrie
+  Original: https://freesound.org/people/Fenodyrie/sounds/565910/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_keys_unlock_c_01.flac  (from 0.64 s, 1.16 s long)
+    old_keys_lock_c_02.flac  (from 2.08 s, 0.48 s long)
+
+Mortice Door Lock being locked and unlocked
+  Author:   Woodstokk
+  Original: https://freesound.org/people/Woodstokk/sounds/538379/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mortice_bolt_d_01.flac  (from 0.21 s, 0.49 s long)

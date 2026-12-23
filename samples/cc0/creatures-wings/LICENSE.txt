@@ -1,0 +1,92 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-wings. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Large Wings Flapping - Foley
+  Author:   tothrec2
+  Original: https://freesound.org/people/tothrec2/sounds/596541/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    large_wing_beats_series.flac  (from 0.14 s, 3.71 s long)
+    large_wing_beat_01.flac  (from 0.14 s, 0.72 s long)
+    large_wing_beat_02.flac  (from 0.86 s, 0.76 s long)
+    large_wing_beat_03.flac  (from 1.62 s, 0.76 s long)
+    large_wing_beat_04.flac  (from 2.38 s, 0.79 s long)
+    large_wing_beat_05.flac  (from 3.17 s, 0.73 s long)
+
+Umbrella Flapping - Senn K6 SD 788T
+  Author:   lunchmoney
+  Original: https://freesound.org/people/lunchmoney/sounds/383112/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    umbrella_flap_01.flac  (from 5.50 s, 0.80 s long)
+    umbrella_flap_02.flac  (from 6.70 s, 0.66 s long)
+    umbrella_flap_03.flac  (from 7.90 s, 0.51 s long)
+    umbrella_flap_04.flac  (from 9.06 s, 0.74 s long)
+    umbrella_flap_05.flac  (from 10.26 s, 0.79 s long)
+    umbrella_flap_06.flac  (from 11.45 s, 0.75 s long)
+    umbrella_flap_07.flac  (from 12.70 s, 0.76 s long)
+    umbrella_flap_08.flac  (from 13.94 s, 0.81 s long)
+    umbrella_flap_09.flac  (from 15.10 s, 0.85 s long)
+    umbrella_flap_10.flac  (from 16.24 s, 0.81 s long)
+    umbrella_flap_11.flac  (from 17.34 s, 0.64 s long)
+    umbrella_flap_12.flac  (from 18.50 s, 0.63 s long)
+    umbrella_flap_13.flac  (from 19.56 s, 0.74 s long)
+    umbrella_flap_14.flac  (from 20.70 s, 0.65 s long)
+    umbrella_flap_15.flac  (from 21.76 s, 0.79 s long)
+    umbrella_flap_16.flac  (from 22.90 s, 0.80 s long)
+    umbrella_flap_17.flac  (from 24.06 s, 0.79 s long)
+    umbrella_flap_18.flac  (from 25.16 s, 0.64 s long)
+    umbrella_flap_19.flac  (from 26.22 s, 0.63 s long)
+    umbrella_two_beats_01.flac  (from 5.50 s, 1.86 s long)
+    umbrella_two_beats_02.flac  (from 9.06 s, 1.99 s long)
+    umbrella_two_beats_03.flac  (from 13.94 s, 2.01 s long)
+    umbrella_two_beats_04.flac  (from 17.34 s, 1.79 s long)
+    umbrella_two_beats_05.flac  (from 22.90 s, 1.95 s long)
+    umbrella_two_beats_06.flac  (from 25.16 s, 1.69 s long)
+
+Sheets flapping
+  Author:   Spyboticer
+  Original: https://freesound.org/people/Spyboticer/sounds/407193/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bed_sheet_flaps_01.flac  (from 3.96 s, 1.29 s long)
+    bed_sheet_flaps_02.flac  (from 5.44 s, 1.11 s long)
+    bed_sheet_flaps_03.flac  (from 6.75 s, 0.40 s long)
+
+Fluffing A Blanket
+  Author:   HeyHeyHHere
+  Original: https://freesound.org/people/HeyHeyHHere/sounds/489066/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blanket_fluffed_01.flac  (from 4.40 s, 0.70 s long)
+    blanket_fluffed_02.flac  (from 5.52 s, 0.72 s long)
+    blanket_fluffed_03.flac  (from 6.74 s, 0.68 s long)
+    blanket_fluffed_04.flac  (from 8.01 s, 0.63 s long)
+    blanket_fluffed_05.flac  (from 9.05 s, 0.63 s long)
+    blanket_fluffed_06.flac  (from 10.09 s, 0.67 s long)
+    blanket_fluffed_07.flac  (from 11.13 s, 0.69 s long)
+
+Jacket/Cloth Rustle 9
+  Author:   brandondelehoy
+  Original: https://freesound.org/people/brandondelehoy/sounds/494797/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jacket_waved.flac  (from 0.04 s, 0.64 s long)
+
+110818-001 paraguas aleteo
+  Author:   Morice
+  Original: https://freesound.org/people/Morice/sounds/153004/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    umbrella_flutter_01.flac  (from 1.55 s, 2.90 s long)
+    umbrella_flutter_02.flac  (from 4.95 s, 10.10 s long)
+    umbrella_flutter_03.flac  (from 20.88 s, 5.57 s long)

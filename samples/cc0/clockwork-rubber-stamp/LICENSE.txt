@@ -1,0 +1,49 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-rubber-stamp. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Office stamp
+  Author:   whammy
+  Original: https://freesound.org/people/whammy/sounds/514486/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    office_stamp_01.flac  (from 0.02 s, 0.75 s long)
+    office_stamp_02.flac  (from 1.09 s, 0.75 s long)
+    office_stamp_03.flac  (from 2.17 s, 0.75 s long)
+    office_stamp_04.flac  (from 3.03 s, 0.74 s long)
+    office_stamp_05.flac  (from 3.80 s, 0.68 s long)
+
+piecz 17
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/256757/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    self_inking_stamp_01.flac  (from 0.18 s, 0.55 s long)
+
+piecz 04
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/256744/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    self_inking_stamp_02.flac  (from 0.26 s, 0.8 s long)
+
+piecz 14
+  Author:   radwoc
+  Original: https://freesound.org/people/radwoc/sounds/256763/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    self_inking_stamp_03.flac  (from 0.22 s, 0.9 s long)
+
+traditional stamp
+  Author:   I.fekry
+  Original: https://freesound.org/people/I.fekry/sounds/470710/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    traditional_stamp_01.flac  (from 0.47 s, 0.62 s long)

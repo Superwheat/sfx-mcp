@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-drag. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+sound 2 - chair dragged
+  Author:   musicboy9000
+  Original: https://freesound.org/people/musicboy9000/sounds/232832/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chair_drag_01.flac  (from 0.15 s, 3.00 s long)
+
+chair drag on tile
+  Author:   narrative_svad
+  Original: https://freesound.org/people/narrative_svad/sounds/443384/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chair_on_tile_01.flac  (from 0.95 s, 1.45 s long)
+    chair_on_tile_02.flac  (from 3.20 s, 1.80 s long)
+
+Dragging Furniture
+  Author:   Mrthenoronha
+  Original: https://freesound.org/people/Mrthenoronha/sounds/377016/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    furniture_drag_01.flac  (from 1.90 s, 3.20 s long)
+    furniture_drag_02.flac  (from 10.60 s, 3.60 s long)
+
+cinderblock scrape 6 and a thud
+  Author:   patchytherat
+  Original: https://freesound.org/people/patchytherat/sounds/530989/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cinder_block_01.flac  (from 6.10 s, 2.70 s long)
+
+dekk fractanimal dragging brick concrete
+  Author:   fractanimal
+  Original: https://freesound.org/people/fractanimal/sounds/581338/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_on_ground_01.flac  (from 4.30 s, 3.50 s long)
+
+20180315 Rock grinding
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/565110/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_grinding_01.flac  (from 8.50 s, 1.85 s long)
+    rock_grinding_02.flac  (from 12.40 s, 1.65 s long)
+    rock_grinding_03.flac  (from 23.60 s, 2.00 s long)
+
+dragging.stone
+  Author:   UncleSigmund
+  Original: https://freesound.org/people/UncleSigmund/sounds/245766/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_on_tile_01.flac  (from 2.90 s, 2.10 s long)
+    stone_on_tile_02.flac  (from 8.10 s, 1.60 s long)

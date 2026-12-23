@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-bucket. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Water splash, emptying a bucket 7
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/417786/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_floor_1.flac  (from 0.17 s, 3.43 s long)
+
+Water splash, emptying a bucket 1
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/415668/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_floor_2.flac  (from 0.14 s, 4.46 s long)
+
+Water splash, emptying a bucket 8
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/417992/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_floor_3.flac  (from 0.03 s, 3.57 s long)
+
+Water splash, emptying a bucket 2
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/415670/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_floor_4.flac  (from 0.18 s, 4.22 s long)
+
+Water splash, emptying a bucket 9
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/418417/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_floor_5.flac  (from 0.00 s, 4.6 s long)

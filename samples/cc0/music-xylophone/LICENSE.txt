@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-xylophone. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Xylophone - C4 (Xylo Medium C4 ff 01 far
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374699/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    xylophone_c5_01.flac  (from 0.00 s, 2.01 s long)
+
+Xylophone - F#4 (Xylo Medium G4 ff 01 far
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374704/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    xylophone_g5_01.flac  (from 0.00 s, 2.01 s long)
+
+Xylophone - C5 (Xylo Medium C5 ff 01 far
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374700/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    xylophone_c6_01.flac  (from 0.00 s, 1.61 s long)
+
+Xylophone - F#5 (Xylo Medium G5 ff 01 far
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374705/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    xylophone_g6_01.flac  (from 0.00 s, 1.21 s long)
+
+Xylophone - C6 (Xylo Medium C6 ff 01 far
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/374701/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    xylophone_c7_01.flac  (from 0.00 s, 1.11 s long)

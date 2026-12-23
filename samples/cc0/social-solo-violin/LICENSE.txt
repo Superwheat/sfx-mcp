@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-solo-violin. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VSCO 2 Community Edition.
+  Author:   Versilian Studios
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the library's licence file
+  Fetched:  the GitHub repository (WAV)
+  Files:
+    solo_violin_g3_01.flac  (from 0.01 s of LLVln_ArcoVib_G3_p.wav, 3.20 s long)
+    solo_violin_a3_01.flac  (from 0.00 s of LLVln_ArcoVib_A3_p.wav, 3.20 s long)
+    solo_violin_c4_01.flac  (from 0.02 s of LLVln_ArcoVib_C4_p.wav, 3.20 s long)
+    solo_violin_e4_01.flac  (from 0.01 s of LLVln_ArcoVib_E4_p.wav, 3.20 s long)
+    solo_violin_g4_01.flac  (from 0.05 s of LLVln_ArcoVib_G4_p.wav, 3.20 s long)
+    solo_violin_a4_01.flac  (from 0.00 s of LLVln_ArcoVib_A4_p.wav, 3.20 s long)
+    solo_violin_c5_01.flac  (from 0.01 s of LLVln_ArcoVib_C5_p.wav, 3.20 s long)
+    solo_violin_e5_01.flac  (from 0.01 s of LLVln_ArcoVib_E5_p.wav, 3.20 s long)
+    solo_violin_g5_01.flac  (from 0.02 s of LLVln_ArcoVib_G5_p.wav, 3.20 s long)
+    solo_violin_a5_01.flac  (from 0.02 s of LLVln_ArcoVib_A5_p.wav, 3.20 s long)
+    solo_violin_pizz_g4_01.flac  (from 0.00 s of LLVln_Pizz_G4_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_a4_01.flac  (from 0.00 s of LLVln_Pizz_A4_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_c5_01.flac  (from 0.00 s of LLVln_Pizz_C5_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_e5_01.flac  (from 0.00 s of LLVln_Pizz_E5_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_g5_01.flac  (from 0.00 s of LLVln_Pizz_G5_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_a5_01.flac  (from 0.00 s of LLVln_Pizz_A5_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_e6_01.flac  (from 0.00 s of LLVln_Pizz_E6_f_RR1.wav, 1.00 s long)
+    solo_violin_pizz_a6_01.flac  (from 0.00 s of LLVln_Pizz_A6_f_RR1.wav, 0.90 s long)

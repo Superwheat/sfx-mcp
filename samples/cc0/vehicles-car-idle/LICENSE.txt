@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-idle. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Jaguar XK idle
+  Author:   victormalloy
+  Original: https://freesound.org/people/victormalloy/sounds/113202/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jaguar_xk_idle_01.flac  (from 2.84 s, 20.26 s long)
+
+Car Idle Exterior Loop 02
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/522225/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_308_idle_01.flac  (from 2.18 s, 19.35 s long)
+
+Idle Engine of a Vintage Race Car
+  Author:   timothyd4y
+  Original: https://freesound.org/people/timothyd4y/sounds/472611/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_race_car_idle_01.flac  (from 17.97 s, 10.53 s long)
+    old_race_car_idle_02.flac  (from 49.28 s, 10.43 s long)

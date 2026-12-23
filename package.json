@@ -1,0 +1,33 @@
+{
+  "name": "sfx-mcp",
+  "version": "1.2.0",
+  "description": "Sound effects for AI agents, built from real recordings.",
+  "repository": "github:superwheat/sfx-mcp",
+  "main": "scripts/mcp.mjs",
+  "bin": {
+    "sfx": "scripts/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "scripts/{cli,mcp,sfx,corpus,seeds,kit,library}.mjs",
+    "scripts/library.json",
+    "scripts/from-code.md",
+    "scripts/banks/*.{mjs,json}",
+    "scripts/compare.html",
+    "app/package.json",
+    "app/audio/wav.js",
+    "app/design/corpus.js",
+    "app/dsp/core.js"
+  ],
+  "scripts": {
+    "mcp": "node scripts/cli.mjs mcp",
+    "test": "node --test test/mcp.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ffmpeg-static": "^5.2.0",
+    "zod": "^4.6.7"
+  }
+}

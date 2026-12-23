@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-pulley. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Clothesline metallic squeak
+  Author:   AlexLane
+  Original: https://freesound.org/people/AlexLane/sounds/530036/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    clothesline_pulley_squeak_01.flac  (from 0.66 s, 1.86 s long)
+    clothesline_pulley_squeak_02.flac  (from 23.53 s, 0.62 s long)
+    clothesline_pulley_squeak_03.flac  (from 24.36 s, 0.6 s long)
+    clothesline_pulley_pulls_01.flac  (from 23.53 s, 1.45 s long)
+    clothesline_pulley_squeak_04.flac  (from 25.17 s, 0.85 s long)
+    clothesline_pulley_squeak_05.flac  (from 26.11 s, 1.65 s long)
+    clothesline_pulley_squeak_06.flac  (from 28.80 s, 1.05 s long)
+    clothesline_pulley_squeak_07.flac  (from 30.13 s, 0.32 s long)
+    clothesline_pulley_squeak_08.flac  (from 30.72 s, 1.1 s long)
+    clothesline_pulley_squeak_09.flac  (from 34.28 s, 0.72 s long)
+    clothesline_pulley_squeak_10.flac  (from 38.22 s, 0.42 s long)
+    clothesline_pulley_squeak_11.flac  (from 40.01 s, 0.85 s long)
+    clothesline_pulley_reeling_01.flac  (from 74.72 s, 8.05 s long)
+
+Pulley Sounds
+  Author:   Sassaby
+  Original: https://freesound.org/people/Sassaby/sounds/170614/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rope_pulley_slide_01.flac  (from 16.86 s, 1.06 s long)
+    rope_pulley_slide_02.flac  (from 29.80 s, 0.85 s long)
+    rope_pulley_slide_03.flac  (from 24.86 s, 0.62 s long)
+    rope_pulley_rattle_01.flac  (from 9.84 s, 0.34 s long)
+    rope_pulley_rattle_02.flac  (from 22.75 s, 0.55 s long)

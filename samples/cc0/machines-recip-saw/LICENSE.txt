@@ -1,0 +1,25 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-recip-saw. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: cu hackzall start run stop x3
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    hackzall_start_run_01.flac  (from 0.12 s, 3.88 s long)
+    hackzall_start_run_stop_02.flac  (from 8.55 s, 5.45 s long)
+    hackzall_stop_01.flac  (from 5.50 s, 3.05 s long)
+
+2021-09-01-cutting-wood-electric-cutter-001
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/620422/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    garden_saw_cuts_wood_02.flac  (from 3.38 s, 2.72 s long)
+    garden_saw_cuts_wood_03.flac  (from 8.90 s, 1.30 s long)
+    garden_saw_cuts_wood_04.flac  (from 10.22 s, 2.78 s long)

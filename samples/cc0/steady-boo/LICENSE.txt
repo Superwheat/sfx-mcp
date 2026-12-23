@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-boo. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+crowd booing
+  Author:   HowardV
+  Original: https://freesound.org/people/HowardV/sounds/264378/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crowd_booing_01.flac  (from 0.20 s, 19.80 s long)
+
+JM AMB INT Crowd Sport 01 - Booing
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien%20Matthey/sounds/557189/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sport_booing_01.flac  (from 1.90 s, 9.70 s long)
+
+booooooo
+  Author:   payattention
+  Original: https://freesound.org/people/payattention/sounds/81191/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    angry_mob_01.flac  (from 1.60 s, 17.90 s long)
+
+R07-02-Large Crowd Booing and Cheering
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/486203/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    large_crowd_01.flac  (from 14.00 s, 20.50 s long)

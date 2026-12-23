@@ -1,0 +1,54 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-stone-roll. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+200088 RossJuterbock Marble herb grinder roll MSH-6
+  Author:   RossJuterbock
+  Original: https://freesound.org/people/RossJuterbock/sounds/543470/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_rolling_round_a_01.flac  (from 0.05 s, 12.90 s long)
+    stone_rolling_round_a_02.flac  (from 7.52 s, 13.88 s long)
+
+Stone rolling on stone pestle & mortar
+  Author:   theneedle.tv
+  Original: https://freesound.org/people/theneedle.tv/sounds/316688/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_rolling_round_b_01.flac  (from 1.10 s, 19.90 s long)
+    stone_rolling_round_b_02.flac  (from 22.00 s, 20.60 s long)
+
+DéplacementRoche
+  Author:   davidou
+  Original: https://freesound.org/people/davidou/sounds/88496/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_rock_moved_01.flac  (from 0.22 s, 11.08 s long)
+
+rockfall2a
+  Author:   AlanCat
+  Original: https://freesound.org/people/AlanCat/sounds/389303/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_rocks_rolling_down_01.flac  (from 0.25 s, 13.45 s long)
+
+Falling and rolling stones
+  Author:   Tumbleweed3288
+  Original: https://freesound.org/people/Tumbleweed3288/sounds/381547/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_falls_and_rolls_01.flac  (from 0.89 s, 0.55 s long)
+    stone_falls_and_rolls_02.flac  (from 4.03 s, 1.05 s long)
+    stone_falls_and_rolls_03.flac  (from 7.69 s, 1.25 s long)
+    stone_falls_and_rolls_04.flac  (from 11.62 s, 0.75 s long)
+    stone_falls_and_rolls_05.flac  (from 15.71 s, 0.50 s long)
+    stone_falls_and_rolls_06.flac  (from 18.35 s, 1.35 s long)
+    stone_falls_and_rolls_07.flac  (from 21.59 s, 0.45 s long)
+    stone_falls_and_rolls_08.flac  (from 25.51 s, 0.50 s long)

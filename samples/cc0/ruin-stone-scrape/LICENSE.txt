@@ -1,0 +1,97 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-stone-scrape. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cinderblock scrape 6 and a thud
+  Author:   patchytherat
+  Original: https://freesound.org/people/patchytherat/sounds/530989/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cinder_block_scrape_a_01.flac  (from 3.95 s, 1.17 s long)
+    cinder_block_scrape_a_02.flac  (from 5.55 s, 3.30 s long)
+    cinder_block_scrape_a_03.flac  (from 17.45 s, 3.70 s long)
+    cinder_block_scrape_a_04.flac  (from 27.80 s, 1.28 s long)
+    cinder_block_scrape_a_05.flac  (from 29.10 s, 1.80 s long)
+    cinder_block_scrape_a_06.flac  (from 30.95 s, 0.85 s long)
+
+cinderblock scrape 5
+  Author:   patchytherat
+  Original: https://freesound.org/people/patchytherat/sounds/530990/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cinder_block_scrape_b_01.flac  (from 4.00 s, 0.68 s long)
+    cinder_block_scrape_b_02.flac  (from 4.68 s, 1.42 s long)
+    cinder_block_scrape_b_03.flac  (from 7.32 s, 0.58 s long)
+    cinder_block_scrape_b_04.flac  (from 11.65 s, 0.50 s long)
+    cinder_block_scrape_b_05.flac  (from 13.10 s, 0.40 s long)
+    cinder_block_scrape_b_06.flac  (from 14.02 s, 0.68 s long)
+    cinder_block_scrape_b_07.flac  (from 14.74 s, 2.01 s long)
+
+cinderblock scrape 1
+  Author:   patchytherat
+  Original: https://freesound.org/people/patchytherat/sounds/530986/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cinder_block_scrape_c_01.flac  (from 6.25 s, 0.60 s long)
+    cinder_block_scrape_c_02.flac  (from 7.18 s, 0.62 s long)
+    cinder_block_scrape_c_03.flac  (from 8.02 s, 1.23 s long)
+
+dekk fractanimal dragging brick concrete
+  Author:   fractanimal
+  Original: https://freesound.org/people/fractanimal/sounds/581338/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_dragged_01.flac  (from 4.18 s, 3.57 s long)
+    brick_dragged_02.flac  (from 8.75 s, 1.75 s long)
+    brick_dragged_03.flac  (from 12.00 s, 5.90 s long)
+    brick_dragged_04.flac  (from 31.00 s, 1.45 s long)
+    brick_dragged_05.flac  (from 32.70 s, 2.35 s long)
+    brick_dragged_06.flac  (from 35.50 s, 2.45 s long)
+    brick_dragged_07.flac  (from 39.15 s, 2.35 s long)
+    brick_dragged_08.flac  (from 49.95 s, 3.20 s long)
+    brick_dragged_09.flac  (from 55.45 s, 2.55 s long)
+
+Moving Granite block
+  Author:   200221-WeanBekker
+  Original: https://freesound.org/people/200221-WeanBekker/sounds/543703/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    granite_block_moved_01.flac  (from 0.38 s, 0.50 s long)
+    granite_block_moved_02.flac  (from 1.05 s, 0.63 s long)
+    granite_block_moved_03.flac  (from 1.92 s, 0.63 s long)
+    granite_block_moved_04.flac  (from 2.72 s, 0.83 s long)
+    granite_block_moved_05.flac  (from 3.55 s, 0.55 s long)
+    granite_block_moved_06.flac  (from 4.18 s, 1.24 s long)
+    granite_block_moved_07.flac  (from 5.78 s, 0.42 s long)
+    granite_block_moved_08.flac  (from 6.80 s, 0.35 s long)
+    granite_block_moved_09.flac  (from 8.12 s, 0.50 s long)
+    granite_block_moved_10.flac  (from 8.95 s, 0.65 s long)
+
+concrete2
+  Author:   Faceonmars
+  Original: https://freesound.org/people/Faceonmars/sounds/106259/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    concrete_slabs_scraped_01.flac  (from 1.12 s, 4.08 s long)
+    concrete_slabs_scraped_02.flac  (from 8.98 s, 1.00 s long)
+    concrete_slabs_scraped_03.flac  (from 10.08 s, 0.94 s long)
+    concrete_slabs_scraped_04.flac  (from 11.52 s, 1.23 s long)
+
+brick, scrapes and hits, construction
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/513001/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brick_scrape_01.flac  (from 0.10 s, 0.92 s long)
+    brick_scrape_02.flac  (from 1.42 s, 0.80 s long)
+    brick_scrape_03.flac  (from 3.95 s, 0.67 s long)
+    brick_scrape_04.flac  (from 4.80 s, 0.82 s long)

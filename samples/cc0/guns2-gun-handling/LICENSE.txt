@@ -1,0 +1,112 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-gun-handling. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Bersa Holster1.
+  Author:   Pjkasinski3
+  Original: https://freesound.org/people/Pjkasinski3/sounds/171610/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pistol_into_holster_01.flac  (from 0.03 s, 0.67 s long)
+
+Draw1.
+  Author:   Pjkasinski3
+  Original: https://freesound.org/people/Pjkasinski3/sounds/171616/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pistol_draw_from_holster_01.flac  (from 0.02 s, 0.25 s long)
+
+Remington 700 Safety.
+  Author:   Pjkasinski3
+  Original: https://freesound.org/people/Pjkasinski3/sounds/171700/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rifle_safety_click_01.flac  (from 0.17 s, 0.29 s long)
+    rifle_safety_click_02.flac  (from 1.53 s, 0.28 s long)
+    rifle_safety_click_03.flac  (from 3.15 s, 0.29 s long)
+    rifle_safety_click_04.flac  (from 4.49 s, 0.29 s long)
+
+revolver holster 01.
+  Author:   Fewes
+  Original: https://freesound.org/people/Fewes/sounds/233737/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    revolver_into_holster_01.flac  (from 0.89 s, 0.57 s long)
+    revolver_into_holster_02.flac  (from 3.25 s, 0.53 s long)
+    revolver_into_holster_03.flac  (from 5.78 s, 0.57 s long)
+    revolver_into_holster_04.flac  (from 9.06 s, 0.54 s long)
+    revolver_out_of_holster_01.flac  (from 2.09 s, 0.41 s long)
+    revolver_out_of_holster_02.flac  (from 4.43 s, 0.37 s long)
+    revolver_out_of_holster_03.flac  (from 7.29 s, 0.53 s long)
+    revolver_out_of_holster_04.flac  (from 10.30 s, 0.44 s long)
+    revolver_leather_holster_move_01.flac  (from 11.25 s, 0.70 s long)
+    revolver_leather_holster_move_02.flac  (from 13.10 s, 0.75 s long)
+    revolver_leather_holster_move_03.flac  (from 14.45 s, 0.70 s long)
+    revolver_leather_holster_move_04.flac  (from 15.80 s, 0.70 s long)
+    revolver_leather_holster_move_05.flac  (from 17.15 s, 0.65 s long)
+    revolver_leather_holster_move_06.flac  (from 18.50 s, 0.75 s long)
+    revolver_leather_holster_move_07.flac  (from 20.45 s, 0.65 s long)
+    revolver_leather_holster_move_08.flac  (from 22.10 s, 0.75 s long)
+    revolver_leather_holster_move_09.flac  (from 25.00 s, 0.60 s long)
+    revolver_leather_holster_move_10.flac  (from 27.80 s, 0.60 s long)
+    revolver_leather_holster_move_11.flac  (from 31.95 s, 0.65 s long)
+
+revolver holster 02.
+  Author:   Fewes
+  Original: https://freesound.org/people/Fewes/sounds/233741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    revolver_into_holster_05.flac  (from 3.18 s, 0.44 s long)
+    revolver_into_holster_06.flac  (from 13.40 s, 0.55 s long)
+    revolver_out_of_holster_05.flac  (from 5.30 s, 0.50 s long)
+    revolver_out_of_holster_06.flac  (from 14.90 s, 0.46 s long)
+
+Gun draw holster.
+  Author:   huddwink
+  Original: https://freesound.org/people/huddwink/sounds/239959/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pistol_draw_from_leather_holster_01.flac  (from 0.69 s, 0.72 s long)
+
+click.
+  Author:   IchBinJager
+  Original: https://freesound.org/people/IchBinJager/sounds/272067/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_safety_click_01.flac  (from 0.01 s, 0.14 s long)
+
+GUN DROP.
+  Author:   MTJohnson
+  Original: https://freesound.org/people/MTJohnson/sounds/426313/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gun_drop_hard_ground_01.flac  (from 0.89 s, 0.61 s long)
+    gun_drop_hard_ground_02.flac  (from 2.01 s, 0.59 s long)
+
+hand gun hits wooden floor and slides.
+  Author:   DrDufus
+  Original: https://freesound.org/people/DrDufus/sounds/522167/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gun_drop_wood_floor_and_slide_01.flac  (from 0.23 s, 0.90 s long)
+
+ThrowGrenadeCloth.
+  Author:   Avreliy
+  Original: https://freesound.org/people/Avreliy/sounds/611613/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cloth_throw_01.flac  (from 0.02 s, 0.39 s long)
+    cloth_throw_02.flac  (from 0.46 s, 0.38 s long)
+    cloth_throw_03.flac  (from 0.90 s, 0.37 s long)

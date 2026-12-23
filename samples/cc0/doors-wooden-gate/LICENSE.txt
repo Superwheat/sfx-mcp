@@ -1,0 +1,50 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-wooden-gate. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+wooden gate
+  Author:   reg7783
+  Original: https://freesound.org/people/reg7783/sounds/322192/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wooden_gate_latch_a_01.flac  (from 4.87 s, 0.83 s long)
+
+Gate door drawbridge wooden creaky opens closes hinge
+  Author:   WavJunction.com
+  Original: https://freesound.org/people/WavJunction.com/sounds/456763/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    farm_gate_creak_b_01.flac  (from 0.42 s, 1.14 s long)
+    farm_gate_creak_b_02.flac  (from 1.78 s, 0.61 s long)
+    farm_gate_creak_b_03.flac  (from 3.10 s, 1.77 s long)
+
+wooden gate 2
+  Author:   reg7783
+  Original: https://freesound.org/people/reg7783/sounds/322193/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wooden_gate_latch_a_02.flac  (from 6.64 s, 0.78 s long)
+    wooden_gate_latch_a_03.flac  (from 1.05 s, 0.43 s long)
+
+Backyard gate open
+  Author:   swordofkings128
+  Original: https://freesound.org/people/swordofkings128/sounds/404068/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    backyard_gate_open_c_01.flac  (from 0.08 s, 1.1 s long)
+
+gate OpenClose
+  Author:   quality83
+  Original: https://freesound.org/people/quality83/sounds/546160/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    garden_gate_latch_d_01.flac  (from 0.92 s, 0.69 s long)
+    garden_gate_latch_d_02.flac  (from 4.20 s, 0.71 s long)
+    garden_gate_latch_d_03.flac  (from 0.12 s, 0.53 s long)

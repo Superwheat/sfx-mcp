@@ -1,0 +1,97 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-wood-splitting. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Wood Break Planks Single 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_a_01.flac  (from 0.01 s, 0.77 s long)
+
+Wood Break Planks Single 3
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569460/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_a_02.flac  (from 0.01 s, 0.95 s long)
+
+Wood Break Planks Single 5
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569462/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plank_break_a_03.flac  (from 0.01 s, 0.46 s long)
+
+Wood Break Planks Multiple 3
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569688/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    planks_break_a_04.flac  (from 0.24 s, 1.51 s long)
+
+Wood Break Planks Multiple 7
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569692/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    planks_break_a_05.flac  (from 0.54 s, 1.61 s long)
+
+Wood panel board cracking snapping long
+  Author:   LampEight
+  Original: https://freesound.org/people/LampEight/sounds/400645/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_panel_split_b_01.flac  (from 2.38 s, 0.69 s long)
+    wood_panel_split_b_02.flac  (from 5.99 s, 0.76 s long)
+    wood_panel_split_b_03.flac  (from 7.08 s, 0.67 s long)
+    wood_panel_split_b_04.flac  (from 35.29 s, 0.51 s long)
+    wood_panel_split_b_05.flac  (from 58.01 s, 0.74 s long)
+    wood_panel_split_b_06.flac  (from 71.89 s, 1.01 s long)
+    wood_panel_split_b_07.flac  (from 70.05 s, 0.67 s long)
+    wood_panel_split_b_08.flac  (from 8.96 s, 1.1 s long)
+    wood_panel_split_b_09.flac  (from 10.18 s, 1.48 s long)
+    wood_panel_split_b_10.flac  (from 14.90 s, 0.98 s long)
+    wood_panel_split_b_11.flac  (from 17.02 s, 0.55 s long)
+    wood_panel_split_b_12.flac  (from 17.70 s, 1.68 s long)
+    wood_panel_split_b_13.flac  (from 19.66 s, 0.51 s long)
+    wood_panel_split_b_14.flac  (from 20.50 s, 1.42 s long)
+    wood_panel_split_b_15.flac  (from 22.20 s, 0.68 s long)
+    wood_panel_split_b_16.flac  (from 23.20 s, 2.55 s long)
+    wood_panel_split_b_17.flac  (from 35.20 s, 0.5 s long)
+    wood_panel_split_b_18.flac  (from 37.27 s, 1.88 s long)
+    wood_panel_split_b_19.flac  (from 39.40 s, 2.15 s long)
+    wood_panel_split_b_20.flac  (from 41.94 s, 1.34 s long)
+    wood_panel_split_b_21.flac  (from 43.36 s, 1.42 s long)
+    wood_panel_split_b_22.flac  (from 45.29 s, 0.33 s long)
+    wood_panel_split_b_23.flac  (from 47.43 s, 0.99 s long)
+    wood_panel_split_b_24.flac  (from 49.15 s, 0.65 s long)
+    wood_panel_split_b_25.flac  (from 50.15 s, 2.18 s long)
+    wood_panel_split_b_26.flac  (from 55.70 s, 1.13 s long)
+    wood_panel_split_b_27.flac  (from 57.90 s, 2.2 s long)
+    wood_panel_split_b_28.flac  (from 66.98 s, 0.34 s long)
+    wood_panel_split_b_29.flac  (from 67.90 s, 0.6 s long)
+    wood_panel_split_b_30.flac  (from 71.80 s, 0.9 s long)
+    wood_panel_split_b_31.flac  (from 74.15 s, 0.29 s long)
+
+Wood panel small snap crack prise
+  Author:   LampEight
+  Original: https://freesound.org/people/LampEight/sounds/400653/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wood_panel_crack_c_01.flac  (from 0.32 s, 0.38 s long)
+    wood_panel_crack_c_02.flac  (from 5.68 s, 1.32 s long)
+    wood_panel_crack_c_03.flac  (from 8.39 s, 1.33 s long)
+    wood_panel_crack_c_04.flac  (from 10.56 s, 0.39 s long)
+    wood_panel_crack_c_05.flac  (from 1.30 s, 0.7 s long)
+    wood_panel_crack_c_06.flac  (from 7.46 s, 0.24 s long)
+    wood_panel_crack_c_07.flac  (from 0.14 s, 0.17 s long)

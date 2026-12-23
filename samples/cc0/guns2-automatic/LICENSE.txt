@@ -1,0 +1,59 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-automatic. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+50 Caliber MG.
+  Author:   qubodup
+  Original: https://freesound.org/people/qubodup/sounds/183656/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fifty_cal_burst_01.flac  (from 31.50 s, 1.73 s long)
+    fifty_cal_burst_02.flac  (from 33.73 s, 1.30 s long)
+
+mp40 Near and far.
+  Author:   rakurka
+  Original: https://freesound.org/people/rakurka/sounds/187534/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mp40_near_burst_01.flac  (from 0.22 s, 0.81 s long)
+    mp40_near_start_01.flac  (from 0.00 s, 0.56 s long)
+    mp40_far_burst_01.flac  (from 1.29 s, 0.74 s long)
+
+MP5 Submachine gun in doorway.
+  Author:   Frankie01234
+  Original: https://freesound.org/people/Frankie01234/sounds/201667/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mp5_burst_six_rounds_01.flac  (from 0.69 s, 1.92 s long)
+    mp5_burst_five_rounds_01.flac  (from 0.76 s, 1.84 s long)
+    mp5_start_01.flac  (from 0.00 s, 1.15 s long)
+
+PS 90.
+  Author:   AugustSandberg
+  Original: https://freesound.org/people/AugustSandberg/sounds/231246/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ps90_two_rounds_01.flac  (from 0.33 s, 0.67 s long)
+
+Gatling Gun Close.
+  Author:   mikewest
+  Original: https://freesound.org/people/mikewest/sounds/239596/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gatling_long_burst_01.flac  (from 0.03 s, 5.93 s long)
+    gatling_burst_end_01.flac  (from 5.05 s, 2.45 s long)
+
+ak 47 - burst.
+  Author:   ninebilly
+  Original: https://freesound.org/people/ninebilly/sounds/520935/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ak47_burst_01.flac  (from 0.15 s, 1.82 s long)

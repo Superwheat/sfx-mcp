@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-bush. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bush Branches Rustling 1 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569469/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bush_branches_01.flac  (from 0.56 s, 2.35 s long)
+
+Bush Branches Rustling 1 6
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569474/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bush_branches_02.flac  (from 0.14 s, 1.48 s long)
+
+Bush Branches Rustling 1 11
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569479/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bush_branches_03.flac  (from 0.49 s, 1.46 s long)
+
+Bush Rustle
+  Author:   RoyalRose
+  Original: https://freesound.org/people/RoyalRose/sounds/560261/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bush_shake_01.flac  (from 0.80 s, 0.65 s long)
+    bush_shake_02.flac  (from 2.19 s, 0.86 s long)
+    bush_shake_03.flac  (from 3.54 s, 0.62 s long)
+
+Rustling foliage
+  Author:   DDT197
+  Original: https://freesound.org/people/DDT197/sounds/445788/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    foliage_shake_01.flac  (from 5.86 s, 2.74 s long)
+    foliage_shake_02.flac  (from 1.60 s, 1.0 s long)

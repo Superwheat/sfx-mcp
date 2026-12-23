@@ -1,0 +1,43 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-pressure-plate. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Stone,Block,Drag,Wood,Grind
+  Author:   Mediaman57
+  Original: https://freesound.org/people/Mediaman57/sounds/347149/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    granite_block_grind_a_01.flac  (from 0.04 s, 0.96 s long)
+
+Pressure Plate Stone
+  Author:   IPaddeh
+  Original: https://freesound.org/people/IPaddeh/sounds/422870/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_plate_scrape_b_01.flac  (from 0.04 s, 0.81 s long)
+
+20180315 Rock grinding
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/565110/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_grind_c_01.flac  (from 2.25 s, 0.8 s long)
+    rock_grind_c_02.flac  (from 5.96 s, 1.99 s long)
+    rock_grind_c_03.flac  (from 11.92 s, 3.18 s long)
+    rock_grind_c_04.flac  (from 30.90 s, 1.55 s long)
+    rock_grind_c_05.flac  (from 32.57 s, 1.63 s long)
+    rock_grind_c_06.flac  (from 34.66 s, 2.39 s long)
+    rock_grind_c_07.flac  (from 38.00 s, 1.5 s long)
+    rock_grind_c_08.flac  (from 44.37 s, 1.68 s long)
+    rock_grind_c_09.flac  (from 46.99 s, 1.66 s long)
+    rock_grind_c_10.flac  (from 51.69 s, 1.36 s long)
+    stone_knock_c_01.flac  (from 3.73 s, 0.67 s long)
+    stone_knock_c_02.flac  (from 5.15 s, 0.6 s long)
+    stone_knock_c_03.flac  (from 53.82 s, 0.88 s long)
+    stone_knock_c_04.flac  (from 56.10 s, 0.6 s long)
+    stone_knock_c_05.flac  (from 57.57 s, 0.73 s long)

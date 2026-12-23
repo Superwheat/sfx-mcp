@@ -1,0 +1,72 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-creak. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ship groans in harbour
+  Author:   jakobhandersen
+  Original: https://freesound.org/people/jakobhandersen/sounds/73257/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ship_hull_groan_01.flac  (from 6.42 s, 2.03 s long)
+    ship_hull_groan_02.flac  (from 9.03 s, 1.52 s long)
+    ship_hull_groan_03.flac  (from 14.27 s, 2.58 s long)
+    ship_hull_groan_04.flac  (from 16.93 s, 2.22 s long)
+    ship_hull_groan_05.flac  (from 1.72 s, 1.00 s long)
+
+Metal Squeak Door
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/546994/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_door_squeak_01.flac  (from 0.95 s, 1.40 s long)
+    metal_door_squeak_02.flac  (from 4.30 s, 1.15 s long)
+    metal_door_squeak_03.flac  (from 8.05 s, 2.10 s long)
+    metal_door_squeak_04.flac  (from 12.30 s, 1.75 s long)
+    metal_door_squeak_05.flac  (from 15.35 s, 2.40 s long)
+    metal_door_squeak_06.flac  (from 21.10 s, 2.65 s long)
+    metal_door_squeak_07.flac  (from 25.30 s, 1.20 s long)
+
+Metal Farm Gate in Wales; Bent Metal
+  Author:   earwicker23
+  Original: https://freesound.org/people/earwicker23/sounds/193712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    farm_gate_whine_01.flac  (from 3.00 s, 3.50 s long)
+    farm_gate_whine_02.flac  (from 8.30 s, 3.20 s long)
+    farm_gate_whine_03.flac  (from 13.40 s, 3.55 s long)
+    farm_gate_whine_04.flac  (from 20.00 s, 1.60 s long)
+    farm_gate_whine_05.flac  (from 22.50 s, 1.50 s long)
+    farm_gate_whine_06.flac  (from 24.80 s, 2.10 s long)
+    farm_gate_whine_07.flac  (from 27.70 s, 2.60 s long)
+    farm_gate_whine_08.flac  (from 33.90 s, 2.00 s long)
+
+cemeterygate15
+  Author:   celadon_noise
+  Original: https://freesound.org/people/celadon_noise/sounds/399450/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_groan_a_01.flac  (from 0.00 s, 2.68 s long)
+
+cemeterygate14
+  Author:   celadon_noise
+  Original: https://freesound.org/people/celadon_noise/sounds/399451/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_groan_b_01.flac  (from 0.00 s, 2.40 s long)
+
+cemeterygate9
+  Author:   celadon_noise
+  Original: https://freesound.org/people/celadon_noise/sounds/399459/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_gate_groan_c_01.flac  (from 0.05 s, 3.15 s long)
+    iron_gate_groan_c_02.flac  (from 4.60 s, 2.70 s long)
+    iron_gate_groan_c_03.flac  (from 7.70 s, 2.65 s long)

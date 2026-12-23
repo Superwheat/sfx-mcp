@@ -1,0 +1,149 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: sports-firework. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sammy's Best - Single Shot 3
+  Author:   sloppyjoe24
+  Original: https://freesound.org/people/sloppyjoe24/sounds/325664/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    launch_a1.flac  (from 0.06 s, 1.2 s long)
+    burst_a1.flac  (from 1.60 s, 5 s long)
+
+Bottle Rocket 3
+  Author:   Duesenbert
+  Original: https://freesound.org/people/Duesenbert/sounds/404434/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whoosh_b1.flac  (from 5.60 s, 0.75 s long)
+    pop_b1.flac  (from 8.23 s, 2.1 s long)
+
+Fireworks BIG SHOT 1
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/209303/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_c1.flac  (from 0.00 s, 3.45 s long)
+
+BottleRocket04
+  Author:   kingsrow
+  Original: https://freesound.org/people/kingsrow/sounds/349785/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whoosh_d1.flac  (from 0.05 s, 1.18 s long)
+    pop_d1.flac  (from 1.23 s, 0.7 s long)
+
+whistlingrocket 3
+  Author:   j1987
+  Original: https://freesound.org/people/j1987/sounds/140725/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whistle_launch_e1.flac  (from 0.07 s, 1.1 s long)
+    bang_e1.flac  (from 1.50 s, 0.62 s long)
+
+Firework Single Rocket #1
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/347163/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    launch_f1.flac  (from 0.00 s, 1.75 s long)
+
+Firework Single Rocket #2
+  Author:   Kinoton
+  Original: https://freesound.org/people/Kinoton/sounds/455547/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    launch_f2.flac  (from 0.00 s, 2.2 s long)
+
+BottleRocket08
+  Author:   kingsrow
+  Original: https://freesound.org/people/kingsrow/sounds/349789/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whoosh_g1.flac  (from 0.30 s, 0.65 s long)
+
+Bottle Rocket 1
+  Author:   Duesenbert
+  Original: https://freesound.org/people/Duesenbert/sounds/404436/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whoosh_h1.flac  (from 5.85 s, 0.5 s long)
+    pop_h1.flac  (from 8.81 s, 1.4 s long)
+
+Fireworks BIG SHOT 3
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/209309/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_i1.flac  (from 0.07 s, 3.3 s long)
+
+Sharp Explosion 1 (of 5)
+  Author:   Rudmer_Rotteveel
+  Original: https://freesound.org/people/Rudmer_Rotteveel/sounds/336006/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_j1.flac  (from 0.00 s, 0.7 s long)
+
+Sharp Explosion 5 (of 5)
+  Author:   Rudmer_Rotteveel
+  Original: https://freesound.org/people/Rudmer_Rotteveel/sounds/336010/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_k1.flac  (from 0.00 s, 1.4 s long)
+
+Sammy's Best - Single Shot 6
+  Author:   sloppyjoe24
+  Original: https://freesound.org/people/sloppyjoe24/sounds/325667/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    launch_l1.flac  (from 0.09 s, 1.35 s long)
+    burst_l1.flac  (from 1.48 s, 4 s long)
+
+Firework Explosion 3
+  Author:   deleted_user_3544904
+  Original: https://freesound.org/people/deleted_user_3544904/sounds/212683/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_m1.flac  (from 0.00 s, 2.5 s long)
+
+NYE Single Boom
+  Author:   LOVEBURD
+  Original: https://freesound.org/people/LOVEBURD/sounds/376660/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_n1.flac  (from 0.15 s, 1.28 s long)
+
+single firework
+  Author:   johnnyguitar01
+  Original: https://freesound.org/people/johnnyguitar01/sounds/422079/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_o1.flac  (from 0.00 s, 2.8 s long)
+
+fireworks firecrackers close nice fizzle and pops various right side onmic
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/404999/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    burst_p1.flac  (from 2.35 s, 2.6 s long)
+    burst_p2.flac  (from 11.86 s, 2.6 s long)
+    burst_p3.flac  (from 23.13 s, 2.6 s long)

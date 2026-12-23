@@ -1,0 +1,109 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: shotgun-shots. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Gunshot 2
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164646/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_12ga_village_shot_01.flac  (from 0.07 s, 0.45 s long)
+
+Gunshot 1
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164667/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_12ga_village_shot_02.flac  (from 0.08 s, 0.45 s long)
+
+Shotgun kaliber 20 compressed the spike by 12 dB wav
+  Author:   straget
+  Original: https://freesound.org/people/straget/sounds/410551/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_20ga_forest_shot_01.flac  (from 0.70 s, 2.35 s long)
+
+Shotgun Firing (1)
+  Author:   FilmmakersManual
+  Original: https://freesound.org/people/FilmmakersManual/sounds/522282/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_range_shot_01.flac  (from 0.00 s, 2.2 s long)
+
+Two close range shots2
+  Author:   moosegravy
+  Original: https://freesound.org/people/moosegravy/sounds/435403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_field_shot_01.flac  (from 1.24 s, 1.46 s long)
+
+UTS-15 Shotgun with pump action 4takes
+  Author:   klangfabrik
+  Original: https://freesound.org/people/klangfabrik/sounds/233044/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_uts15_shot_01.flac  (from 4.04 s, 0.54 s long)
+
+Saiga 12k Gunshot(12ga)
+  Author:   Kobrakon47
+  Original: https://freesound.org/people/Kobrakon47/sounds/569309/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_saiga12_shot_01.flac  (from 0.11 s, 1.72 s long)
+
+Shotgun Beretta 686 Silver Pigeon 1 Shot 03
+  Author:   MATRIXXX_
+  Original: https://freesound.org/people/MATRIXXX_/sounds/382219/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_beretta686_shot_01.flac  (from 0.00 s, 0.99 s long)
+
+Shotgun Beretta 686 Silver Pigeon 1 Shot 04
+  Author:   MATRIXXX_
+  Original: https://freesound.org/people/MATRIXXX_/sounds/383171/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_beretta686_shot_02.flac  (from 0.06 s, 0.9 s long)
+
+Shotgun Beretta 686 Silver Pigeon 1 Shot 01
+  Author:   MATRIXXX_
+  Original: https://freesound.org/people/MATRIXXX_/sounds/381526/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_beretta686_shot_03.flac  (from 0.04 s, 0.89 s long)
+
+Shotgun Beretta 686 Silver Pigeon 1 Shot 02
+  Author:   MATRIXXX_
+  Original: https://freesound.org/people/MATRIXXX_/sounds/381997/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_beretta686_shot_04.flac  (from 0.04 s, 0.7 s long)
+
+Shotgun Beretta 687 Eell Diamond Pigeon Shot 01
+  Author:   MATRIXXX_
+  Original: https://freesound.org/people/MATRIXXX_/sounds/387336/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_beretta687_shot_01.flac  (from 0.05 s, 1.03 s long)
+
+Mossberg 500A - 1  shot and echo
+  Author:   AnthonyChan0
+  Original: https://freesound.org/people/AnthonyChan0/sounds/159706/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shotgun_mossberg500_shot_01.flac  (from 0.20 s, 0.92 s long)

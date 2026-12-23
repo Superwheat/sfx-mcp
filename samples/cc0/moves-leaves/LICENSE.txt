@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: moves-leaves. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+leaves
+  Author:   Topschool
+  Original: https://freesound.org/people/Topschool/sounds/443208/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leaves_kicked_03.flac  (from 7.38 s, 0.41 s long)
+    leaves_kicked_04.flac  (from 9.18 s, 0.36 s long)
+
+raking leaves
+  Author:   15FPanskaNovakovaEliska
+  Original: https://freesound.org/people/15FPanskaNovakovaEliska/sounds/461859/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leaf_rake_04.flac  (from 16.94 s, 0.47 s long)
+
+A rakeleaves
+  Author:   p1ckles28
+  Original: https://freesound.org/people/p1ckles28/sounds/506415/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leaf_rake_02.flac  (from 29.99 s, 0.67 s long)

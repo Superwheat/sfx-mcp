@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-oven. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Old Electric Stove, Oven Door Open and Close without Oven Shelf inside, Distant
+  Author:   AslakHostaker
+  Original: https://freesound.org/people/AslakHostaker/sounds/457237/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_oven_door_open_01.flac  (from 1.84 s, 1.78 s long)
+    old_oven_door_open_02.flac  (from 5.92 s, 2.18 s long)
+    old_oven_door_open_03.flac  (from 10.34 s, 1.96 s long)
+    old_oven_door_open_04.flac  (from 15.36 s, 1.04 s long)
+    old_oven_door_close_01.flac  (from 0.64 s, 0.98 s long)
+    old_oven_door_close_02.flac  (from 4.72 s, 0.63 s long)
+    old_oven_door_close_03.flac  (from 8.93 s, 0.77 s long)
+    old_oven_door_close_04.flac  (from 14.00 s, 1.2 s long)
+    old_oven_door_close_05.flac  (from 17.26 s, 0.99 s long)
+
+Oven Door Open
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/372541/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    kitchen_oven_door_01.flac  (from 0.09 s, 0.91 s long)
+
+Commercial Oven Door Mechanism and Open Close
+  Author:   lolamadeus
+  Original: https://freesound.org/people/lolamadeus/sounds/217176/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    commercial_oven_door_slam_01.flac  (from 1.60 s, 0.85 s long)
+    commercial_oven_door_slam_02.flac  (from 6.34 s, 0.86 s long)
+    commercial_oven_door_slam_03.flac  (from 10.51 s, 0.89 s long)
+    commercial_oven_door_slam_04.flac  (from 14.49 s, 0.71 s long)
+    commercial_oven_door_slam_05.flac  (from 18.68 s, 0.82 s long)
+
+Oven door1
+  Author:   babuhr
+  Original: https://freesound.org/people/babuhr/sounds/513339/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    oven_door_clank_01.flac  (from 4.10 s, 1.3 s long)
+    oven_door_clank_02.flac  (from 9.97 s, 0.73 s long)
+    oven_door_clank_03.flac  (from 12.80 s, 1.0 s long)
+    oven_door_clank_04.flac  (from 19.95 s, 1.45 s long)
+
+Old Electric Stove, Oven Door Open and Close, Slight Distance
+  Author:   AslakHostaker
+  Original: https://freesound.org/people/AslakHostaker/sounds/457240/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_oven_door_close_06.flac  (from 9.12 s, 1.28 s long)
+    old_oven_door_close_07.flac  (from 11.40 s, 0.8 s long)

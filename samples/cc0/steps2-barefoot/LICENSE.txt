@@ -1,0 +1,74 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-barefoot. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+ceramic 01a barefeet walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272086/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    barefoot_ceramic_01.flac  (from 0.56 s, 0.25 s long)
+    barefoot_ceramic_02.flac  (from 1.16 s, 0.25 s long)
+    barefoot_ceramic_03.flac  (from 3.49 s, 0.34 s long)
+    barefoot_ceramic_04.flac  (from 16.68 s, 0.34 s long)
+    barefoot_ceramic_05.flac  (from 17.70 s, 0.34 s long)
+    barefoot_ceramic_06.flac  (from 20.52 s, 0.34 s long)
+    barefoot_ceramic_07.flac  (from 24.16 s, 0.34 s long)
+    barefoot_ceramic_08.flac  (from 24.70 s, 0.34 s long)
+
+bare feet ceramic tiles
+  Author:   qdo
+  Original: https://freesound.org/people/qdo/sounds/530579/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    barefoot_floor_tiles_01.flac  (from 12.61 s, 0.71 s long)
+    barefoot_floor_tiles_02.flac  (from 17.61 s, 0.45 s long)
+    barefoot_floor_tiles_03.flac  (from 18.33 s, 0.60 s long)
+    barefoot_floor_tiles_04.flac  (from 21.45 s, 0.71 s long)
+    barefoot_floor_tiles_05.flac  (from 34.33 s, 0.29 s long)
+    barefoot_floor_tiles_06.flac  (from 34.80 s, 0.40 s long)
+    barefoot_floor_tiles_07.flac  (from 38.90 s, 0.34 s long)
+    barefoot_floor_tiles_08.flac  (from 39.36 s, 0.71 s long)
+
+lino 01a barefeet walk
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/272501/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    barefoot_linoleum_01.flac  (from 11.44 s, 0.25 s long)
+    barefoot_linoleum_02.flac  (from 16.62 s, 0.25 s long)
+    barefoot_linoleum_03.flac  (from 25.16 s, 0.25 s long)
+    barefoot_linoleum_04.flac  (from 22.36 s, 0.27 s long)
+    barefoot_linoleum_05.flac  (from 15.10 s, 0.23 s long)
+    barefoot_linoleum_06.flac  (from 28.75 s, 0.23 s long)
+
+Barefoot walking on tiles
+  Author:   fractanimal
+  Original: https://freesound.org/people/fractanimal/sounds/614628/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    barefoot_tile_01.flac  (from 0.83 s, 0.43 s long)
+    barefoot_tile_02.flac  (from 5.15 s, 0.43 s long)
+    barefoot_tile_03.flac  (from 7.22 s, 0.38 s long)
+    barefoot_tile_04.flac  (from 10.76 s, 0.35 s long)
+    barefoot_tile_05.flac  (from 11.80 s, 0.30 s long)
+    barefoot_tile_06.flac  (from 15.07 s, 0.33 s long)
+    barefoot_tile_07.flac  (from 15.64 s, 0.43 s long)
+    barefoot_tile_08.flac  (from 16.79 s, 0.43 s long)
+    barefoot_tile_09.flac  (from 17.38 s, 0.25 s long)
+    barefoot_tile_10.flac  (from 18.04 s, 0.33 s long)
+    barefoot_tile_11.flac  (from 19.33 s, 0.25 s long)
+    barefoot_tile_12.flac  (from 20.46 s, 0.43 s long)
+    barefoot_tile_13.flac  (from 10.08 s, 0.43 s long)
+    barefoot_tile_14.flac  (from 13.13 s, 0.34 s long)
+    barefoot_tile_15.flac  (from 18.68 s, 0.32 s long)
+    barefoot_tile_16.flac  (from 22.17 s, 0.39 s long)
+    barefoot_tile_17.flac  (from 22.68 s, 0.41 s long)
+    barefoot_tile_18.flac  (from 24.65 s, 0.43 s long)
+    barefoot_tile_19.flac  (from 26.97 s, 0.30 s long)

@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-pipe. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Steel, hollow pipe on concrete, Indoor, 8 impacts
+  Author:   Bibow
+  Original: https://freesound.org/people/Bibow/sounds/426849/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_pipe_drop_01.flac  (from 3.68 s, 1.25 s long)
+    steel_pipe_drop_02.flac  (from 10.95 s, 1.55 s long)
+    steel_pipe_drop_03.flac  (from 18.11 s, 1.30 s long)
+    steel_pipe_drop_04.flac  (from 23.53 s, 1.35 s long)
+    steel_pipe_drop_05.flac  (from 29.96 s, 1.15 s long)
+    steel_pipe_drop_06.flac  (from 35.37 s, 1.25 s long)
+    steel_pipe_drop_07.flac  (from 44.02 s, 1.15 s long)
+    steel_pipe_drop_08.flac  (from 50.94 s, 1.45 s long)
+
+Röhren fallen
+  Author:   BarkersPinhead
+  Original: https://freesound.org/people/BarkersPinhead/sounds/210065/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pipes_fall_01.flac  (from 5.77 s, 1.45 s long)
+
+Metal pole, dropping, set down, metal ring
+  Author:   SpliceSound
+  Original: https://freesound.org/people/SpliceSound/sounds/188206/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_pole_on_wood_01.flac  (from 1.90 s, 1.50 s long)
+    metal_pole_on_wood_02.flac  (from 13.05 s, 0.85 s long)
+    metal_pole_on_wood_03.flac  (from 15.43 s, 0.95 s long)
+    metal_pole_on_wood_04.flac  (from 28.14 s, 0.55 s long)
+    metal_pole_on_wood_05.flac  (from 29.04 s, 1.00 s long)
+    metal_pole_on_wood_06.flac  (from 33.10 s, 0.65 s long)

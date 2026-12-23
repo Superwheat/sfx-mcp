@@ -1,0 +1,49 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-alarm-siren. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Submarine submersion alarm mono wave
+  Author:   Guialgarve
+  Original: https://freesound.org/people/Guialgarve/sounds/480898/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    submarine_klaxon_01.flac  (from 0.00 s, 3.85 s long)
+    submarine_klaxon_02.flac  (from 3.96 s, 4.04 s long)
+    submarine_klaxon_03.flac  (from 8.42 s, 4.28 s long)
+    submarine_klaxon_04.flac  (from 12.80 s, 4.20 s long)
+
+dive
+  Author:   mkjunker
+  Original: https://freesound.org/people/mkjunker/sounds/156672/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dive_alarm_blast_01.flac  (from 0.10 s, 2.20 s long)
+    dive_alarm_blast_02.flac  (from 2.30 s, 2.20 s long)
+
+Klaxon off axis short
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/514982/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    factory_hooter_short_01.flac  (from 0.00 s, 1.98 s long)
+
+Sirena Explosió Mina
+  Author:   u92983
+  Original: https://freesound.org/people/u92983/sounds/273750/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mine_blast_siren_01.flac  (from 0.00 s, 12.35 s long)
+
+Gamewell Diaphone fire station horn
+  Author:   HootOwl
+  Original: https://freesound.org/people/HootOwl/sounds/464894/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fire_station_horn_01.flac  (from 0.85 s, 8.95 s long)

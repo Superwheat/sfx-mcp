@@ -1,0 +1,60 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-pillow-fluff. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Pillow fluff up
+  Author:   Warrick_Lendon
+  Original: https://freesound.org/people/Warrick_Lendon/sounds/542643/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pillow_pat_01.flac  (from 1.92 s, 0.36 s long)
+    pillow_pat_02.flac  (from 2.46 s, 0.44 s long)
+    pillow_pat_03.flac  (from 2.92 s, 0.48 s long)
+    pillow_pat_04.flac  (from 5.73 s, 0.32 s long)
+    pillow_pat_05.flac  (from 6.04 s, 0.56 s long)
+
+Fluffing Pillow
+  Author:   jamieorpen
+  Original: https://freesound.org/people/jamieorpen/sounds/447991/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pillow_squeeze_01.flac  (from 2.40 s, 0.55 s long)
+    pillow_squeeze_02.flac  (from 3.81 s, 0.39 s long)
+    pillow_squeeze_03.flac  (from 4.23 s, 0.47 s long)
+
+The Designer's Choice: mcu pillow fluff
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    pillow_punch_01.flac  (from 5.03 s, 0.25 s long)
+    pillow_punch_02.flac  (from 5.30 s, 0.24 s long)
+    pillow_punch_03.flac  (from 5.57 s, 0.22 s long)
+    pillow_punch_04.flac  (from 5.82 s, 0.3 s long)
+
+Feather Pillow Ruffle (16-44.1)
+  Author:   cmorris035
+  Original: https://freesound.org/people/cmorris035/sounds/207275/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    feather_pillow_01.flac  (from 13.80 s, 0.8 s long)
+    feather_pillow_02.flac  (from 15.38 s, 0.77 s long)
+    feather_pillow_03.flac  (from 17.00 s, 0.75 s long)
+    feather_pillow_04.flac  (from 18.65 s, 0.65 s long)
+
+big pillow shaking
+  Author:   hinzebeat
+  Original: https://freesound.org/people/hinzebeat/sounds/275579/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pillow_shake_01.flac  (from 0.76 s, 0.54 s long)
+    pillow_shake_02.flac  (from 1.76 s, 0.54 s long)
+    pillow_shake_04.flac  (from 5.22 s, 0.4 s long)
+    pillow_shake_05.flac  (from 6.89 s, 0.41 s long)

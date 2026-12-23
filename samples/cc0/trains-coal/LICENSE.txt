@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-coal. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+boiler room, open furnace door, shovelling coal from floor into furnace, close door, talking (Polish) - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460783/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coal_scoop_01.flac  (from 29.17 s, 1.78 s long)
+    coal_scoop_02.flac  (from 36.12 s, 1.83 s long)
+    coal_scoop_03.flac  (from 25.66 s, 1.74 s long)
+    coal_scoop_04.flac  (from 9.53 s, 1.67 s long)
+    coal_scoop_05.flac  (from 32.68 s, 1.72 s long)
+    coal_scoop_06.flac  (from 19.12 s, 1.78 s long)
+    coal_scoop_07.flac  (from 12.58 s, 1.82 s long)
+    coal_scoop_08.flac  (from 22.38 s, 0.97 s long)
+    shovel_throw_clang_01.flac  (from 28.38 s, 0.80 s long)
+    shovel_throw_clang_02.flac  (from 35.31 s, 0.79 s long)
+    shovel_throw_clang_03.flac  (from 24.93 s, 0.57 s long)
+    shovel_throw_clang_04.flac  (from 21.60 s, 0.76 s long)
+    shovel_throw_clang_05.flac  (from 31.87 s, 0.79 s long)
+    shovel_throw_clang_06.flac  (from 39.84 s, 1.06 s long)
+    shovel_set_down_01.flac  (from 42.76 s, 0.94 s long)
+    coal_tipped_01.flac  (from 5.42 s, 1.68 s long)
+
+SpadeCoal
+  Author:   Hotlavaman
+  Original: https://freesound.org/people/Hotlavaman/sounds/108676/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coal_heap_shovel_01.flac  (from 0.82 s, 2.18 s long)
+    coal_heap_shovel_02.flac  (from 3.90 s, 0.85 s long)
+    coal_heap_shovel_03.flac  (from 4.80 s, 0.65 s long)
+    coal_heap_shovel_04.flac  (from 5.45 s, 0.80 s long)
+    coal_heap_shovel_05.flac  (from 6.27 s, 0.93 s long)
+    coal_heap_slides_01.flac  (from 17.85 s, 3.95 s long)
+    coal_heap_slides_02.flac  (from 10.10 s, 1.50 s long)
+
+charcoal1
+  Author:   AurielPerson
+  Original: https://freesound.org/people/AurielPerson/sounds/362976/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    charcoal_into_basket_01.flac  (from 4.55 s, 3.15 s long)
+    charcoal_into_basket_02.flac  (from 0.20 s, 2.40 s long)

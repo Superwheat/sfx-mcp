@@ -1,0 +1,75 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-spring. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Spring sounds
+  Author:   bart
+  Original: https://opengameart.org/content/spring-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    door_spring_twang_01.flac  (from 0.10 s, 1.88 s long)
+
+Spring sounds
+  Author:   bart
+  Original: https://opengameart.org/content/spring-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    door_spring_twang_02.flac  (from 0.14 s, 2.11 s long)
+
+Spring sounds
+  Author:   bart
+  Original: https://opengameart.org/content/spring-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    door_spring_twang_03.flac  (from 0.12 s, 1.83 s long)
+
+Spring sounds
+  Author:   bart
+  Original: https://opengameart.org/content/spring-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    door_spring_twang_04.flac  (from 0.08 s, 1.57 s long)
+
+Spring sounds
+  Author:   bart
+  Original: https://opengameart.org/content/spring-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    door_spring_twang_05.flac  (from 0.07 s, 2.18 s long)
+
+ruler twanging
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/383135/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    ruler_twang_01.flac  (from 34.35 s, 0.70 s long)
+    ruler_twang_02.flac  (from 39.11 s, 1.24 s long)
+    ruler_twang_03.flac  (from 54.26 s, 0.59 s long)
+
+Ruler on table 1(plastic)
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475419/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    plastic_ruler_twang_01.flac  (from 0.34 s, 1.51 s long)
+    plastic_ruler_twang_02.flac  (from 2.45 s, 0.75 s long)
+    plastic_ruler_twang_03.flac  (from 36.88 s, 0.87 s long)
+
+Plate or ruler vibrating on table
+  Author:   Soundfrickler
+  Original: https://freesound.org/people/Soundfrickler/sounds/523904/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    plate_flick_01.flac  (from 17.26 s, 1.69 s long)
+    plate_flick_02.flac  (from 21.16 s, 2.15 s long)
+    plate_flick_03.flac  (from 2.83 s, 1.97 s long)

@@ -1,0 +1,111 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: eating. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Crispy
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/185416/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crusty_bread_bite_03.flac  (from 50.92 s, 0.95 s long)
+    crusty_bread_bite_04.flac  (from 74.02 s, 0.79 s long)
+    crusty_bread_bite_05.flac  (from 97.83 s, 1.40 s long)
+    crusty_bread_bite_06.flac  (from 118.03 s, 1.46 s long)
+    soft_bread_chew_01.flac  (from 105.83 s, 0.22 s long)
+    soft_bread_chew_02.flac  (from 102.24 s, 0.26 s long)
+    soft_bread_chew_03.flac  (from 33.89 s, 0.52 s long)
+    soft_bread_press_01.flac  (from 152.88 s, 0.63 s long)
+    soft_bread_press_02.flac  (from 100.40 s, 0.69 s long)
+    crusty_bread_chewing_01.flac  (from 8.02 s, 1.18 s long)
+    crusty_bread_chewing_02.flac  (from 77.17 s, 1.33 s long)
+    crusty_bread_chewing_03.flac  (from 79.04 s, 1.23 s long)
+    crusty_bread_chewing_04.flac  (from 81.29 s, 1.13 s long)
+    crusty_bread_chewing_05.flac  (from 126.36 s, 1.59 s long)
+    crusty_bread_chewing_06.flac  (from 155.32 s, 1.43 s long)
+    soft_bread_chewing_01.flac  (from 102.02 s, 1.30 s long)
+    soft_bread_chewing_02.flac  (from 103.27 s, 1.21 s long)
+    soft_bread_chewing_03.flac  (from 105.12 s, 1.48 s long)
+    soft_bread_chewing_04.flac  (from 107.71 s, 1.14 s long)
+    soft_bread_chewing_05.flac  (from 109.37 s, 1.48 s long)
+    soft_bread_chewing_06.flac  (from 59.26 s, 1.19 s long)
+    soft_bread_chewing_07.flac  (from 60.40 s, 1.35 s long)
+    soft_bread_chewing_08.flac  (from 62.09 s, 1.56 s long)
+    soft_bread_chewing_09.flac  (from 33.66 s, 1.19 s long)
+    soft_bread_chewing_10.flac  (from 36.41 s, 1.14 s long)
+
+eating bread on breakfest foley
+  Author:   mdsn
+  Original: https://freesound.org/people/mdsn/sounds/175279/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bread_bite_tear_01.flac  (from 10.44 s, 0.39 s long)
+    bread_bite_tear_02.flac  (from 2.00 s, 0.16 s long)
+
+Squelch 7
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164465/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    banana_squish_01.flac  (from 0.69 s, 0.63 s long)
+
+apple - bite & chew
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/398757/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apple_bite_01.flac  (from 0.01 s, 0.56 s long)
+    apple_chewing_01.flac  (from 1.80 s, 1.02 s long)
+    apple_chewing_02.flac  (from 2.85 s, 1.01 s long)
+    apple_chewing_03.flac  (from 2.27 s, 1.13 s long)
+
+apple - bite 02
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/398755/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apple_bite_close_01.flac  (from 0.09 s, 0.63 s long)
+
+Apple Bite Signature
+  Author:   RoofDog
+  Original: https://freesound.org/people/RoofDog/sounds/79241/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    apple_bite_full_01.flac  (from 0.39 s, 0.76 s long)
+
+Eating Carrots
+  Author:   unfa
+  Original: https://freesound.org/people/unfa/sounds/534378/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    carrot_bite_01.flac  (from 29.09 s, 0.66 s long)
+    carrot_bite_02.flac  (from 34.39 s, 0.41 s long)
+    carrot_bite_03.flac  (from 41.49 s, 0.96 s long)
+    carrot_bite_04.flac  (from 39.29 s, 0.46 s long)
+
+Eating a baguette
+  Author:   inbeeld
+  Original: https://freesound.org/people/inbeeld/sounds/320673/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baguette_crust_bite_01.flac  (from 0.23 s, 1.52 s long)
+
+Chewing on carrot
+  Author:   ABouch
+  Original: https://freesound.org/people/ABouch/sounds/174942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    carrot_chewing_01.flac  (from 6.43 s, 1.32 s long)
+    carrot_chewing_02.flac  (from 3.90 s, 1.40 s long)
+    carrot_chewing_03.flac  (from 7.17 s, 1.32 s long)
+    carrot_chewing_04.flac  (from 4.80 s, 1.15 s long)

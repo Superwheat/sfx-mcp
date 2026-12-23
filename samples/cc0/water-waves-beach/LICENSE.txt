@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-waves-beach. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+20161230 Kijjaz - Pattaya Beach Waves - Near with Foams 04
+  Author:   kijjaz
+  Original: https://freesound.org/people/kijjaz/sounds/372562/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    foam_beach_1.flac  (from 37.00 s, 20.1 s long)
+
+Waves Real Shingle
+  Author:   loljames
+  Original: https://freesound.org/people/loljames/sounds/251952/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shingle_1.flac  (from 2.50 s, 20.1 s long)
+
+Busy gentle waves
+  Author:   jackmichaelking
+  Original: https://freesound.org/people/jackmichaelking/sounds/610326/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gentle_beach_1.flac  (from 23.00 s, 20.1 s long)
+
+Sea Waves 04
+  Author:   brumbar
+  Original: https://freesound.org/people/brumbar/sounds/146198/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    surf_1.flac  (from 129.50 s, 15.1 s long)
+    surf_2.flac  (from 4.50 s, 15.1 s long)
+
+Waves on Pebble Beach
+  Author:   derjuli
+  Original: https://freesound.org/people/derjuli/sounds/501132/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pebble_beach_1.flac  (from 22.00 s, 15.1 s long)
+    pebble_beach_2.flac  (from 50.50 s, 15.1 s long)

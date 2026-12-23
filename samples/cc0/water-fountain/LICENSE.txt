@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-fountain. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Thailand water fountain cu splashy good drop detail
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/177758/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    splashy_fountain_1.flac  (from 1.00 s, 14.6 s long)
+
+Garden Fountain
+  Author:   kkingotu
+  Original: https://freesound.org/people/kkingotu/sounds/434815/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    garden_fountain_1.flac  (from 45.00 s, 14.6 s long)
+
+fountain ambience 2 courtyard abbey gardens stereo
+  Author:   nickmaysoundmusic
+  Original: https://freesound.org/people/nickmaysoundmusic/sounds/460559/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    abbey_fountain_1.flac  (from 28.50 s, 14.6 s long)
+
+Fountain 1
+  Author:   skyko
+  Original: https://freesound.org/people/skyko/sounds/169250/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_fountain_1.flac  (from 5.50 s, 14.6 s long)

@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-nail-gun. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Nail Gun
+  Author:   tec_studio
+  Original: https://freesound.org/people/tec_studio/sounds/362329/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nail_gun_shot_01.flac  (from 0.00 s, 0.37 s long)
+
+air nailer single shot 1
+  Author:   reg7783
+  Original: https://freesound.org/people/reg7783/sounds/131304/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    air_nailer_double_shot_01.flac  (from 0.21 s, 0.82 s long)
+
+Shooting brads with a nail gun
+  Author:   leo153
+  Original: https://freesound.org/people/leo153/sounds/535621/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brad_nailer_shot_01.flac  (from 0.88 s, 1.1 s long)
+    brad_nailer_shot_02.flac  (from 2.88 s, 1.1 s long)
+    brad_nailer_shot_03.flac  (from 4.18 s, 1.1 s long)
+    brad_nailer_shot_04.flac  (from 5.76 s, 1.1 s long)
+    brad_nailer_shot_05.flac  (from 7.17 s, 1.1 s long)
+    brad_nailer_shot_06.flac  (from 11.62 s, 1.1 s long)
+    brad_nailer_shot_07.flac  (from 14.55 s, 1.1 s long)
+    brad_nailer_shot_08.flac  (from 17.44 s, 1.1 s long)
+    brad_nailer_shot_09.flac  (from 19.38 s, 1.1 s long)
+
+Staple gun
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/516612/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    staple_gun_plywood_01.flac  (from 0.10 s, 0.7 s long)
+    staple_gun_plywood_02.flac  (from 1.75 s, 0.7 s long)
+    staple_gun_plywood_03.flac  (from 3.39 s, 0.7 s long)
+    staple_gun_plywood_04.flac  (from 5.15 s, 0.67 s long)

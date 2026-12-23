@@ -1,0 +1,47 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-vending-machine. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+vending machine action
+  Author:   Kyodon
+  Original: https://freesound.org/people/Kyodon/sounds/153422/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    vending_coin_drop_01.flac  (from 0.92 s, 0.75 s long)
+    vending_coin_drop_02.flac  (from 1.80 s, 0.75 s long)
+    vending_button_press_01.flac  (from 6.78 s, 0.6 s long)
+    vending_coin_return_01.flac  (from 10.18 s, 1 s long)
+    vending_button_press_02.flac  (from 13.38 s, 0.4 s long)
+    vending_can_drop_01.flac  (from 16.10 s, 1.2 s long)
+    vending_flap_01.flac  (from 17.60 s, 1.2 s long)
+    vending_flap_02.flac  (from 18.95 s, 0.9 s long)
+
+Vending machine
+  Author:   Simply_Marta
+  Original: https://freesound.org/people/Simply_Marta/sounds/191457/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snack_machine_coin_01.flac  (from 3.50 s, 1.12 s long)
+    snack_machine_mechanism_01.flac  (from 4.66 s, 1.5 s long)
+    snack_machine_clunk_01.flac  (from 6.20 s, 0.5 s long)
+    snack_machine_mechanism_02.flac  (from 9.49 s, 0.8 s long)
+    snack_machine_mechanism_03.flac  (from 10.57 s, 0.95 s long)
+    snack_machine_clunk_02.flac  (from 12.31 s, 0.32 s long)
+    snack_machine_clunk_03.flac  (from 17.98 s, 0.24 s long)
+    snack_machine_mechanism_04.flac  (from 18.68 s, 0.7 s long)
+    snack_machine_drop_01.flac  (from 20.20 s, 0.55 s long)
+    snack_machine_drop_02.flac  (from 21.58 s, 0.7 s long)
+
+vendingmachine
+  Author:   Emma7073
+  Original: https://freesound.org/people/Emma7073/sounds/250195/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coke_machine_coin_and_button_01.flac  (from 1.00 s, 1.1 s long)
+    coke_machine_can_drop_01.flac  (from 3.72 s, 2.7 s long)
+    coke_machine_can_rolling_01.flac  (from 5.08 s, 1.25 s long)

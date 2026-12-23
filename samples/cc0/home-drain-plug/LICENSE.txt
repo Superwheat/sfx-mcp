@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-drain-plug. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+pulling out plugs from bath
+  Author:   Zabuhailo
+  Original: https://freesound.org/people/Zabuhailo/sounds/143619/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bath_plug_01.flac  (from 0.09 s, 2.31 s long)
+
+Tap Faucet Sink Drain Plug
+  Author:   jedg
+  Original: https://freesound.org/people/jedg/sounds/505966/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sink_drain_01.flac  (from 14.68 s, 3.66 s long)
+
+The Designer's Choice: drain plug pull push
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    plug_pull_01.flac  (from 26.25 s, 0.65 s long)
+    plug_pull_02.flac  (from 30.75 s, 0.55 s long)
+    plug_pull_03.flac  (from 42.80 s, 0.5 s long)
+    plug_pull_04.flac  (from 45.25 s, 0.55 s long)
+
+The Designer's Choice: cu drain gurgle
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    drain_gurgle_01.flac  (from 3.45 s, 3.96 s long)
+
+untitled sink plug
+  Author:   Zigzag20705
+  Original: https://freesound.org/people/Zigzag20705/sounds/134990/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sink_plug_01.flac  (from 2.99 s, 0.31 s long)
+    sink_plug_02.flac  (from 8.23 s, 0.29 s long)
+    sink_plug_03.flac  (from 13.27 s, 0.35 s long)
+    sink_plug_04.flac  (from 17.53 s, 0.37 s long)

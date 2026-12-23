@@ -1,0 +1,101 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-mace. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+mace head 1
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624975/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_01.flac  (from 0.00 s, 0.25 s long)
+
+mace head 3
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624967/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_02.flac  (from 0.00 s, 0.25 s long)
+
+mace head 7
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624984/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_03.flac  (from 0.00 s, 0.25 s long)
+
+warhammer head 1
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625019/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    warhammer_head_strike_01.flac  (from 0.00 s, 0.12 s long)
+
+warhammer head 2
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625021/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    warhammer_head_strike_02.flac  (from 0.00 s, 0.12 s long)
+
+mace head 2
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624974/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_04.flac  (from 0.00 s, 0.25 s long)
+
+mace head 5
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624982/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_05.flac  (from 0.00 s, 0.12 s long)
+
+mace head 10
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624976/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_head_strike_06.flac  (from 0.00 s, 0.25 s long)
+
+mace haft 2
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624977/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_haft_strike_01.flac  (from 0.00 s, 0.06 s long)
+
+mace haft 7
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/624969/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mace_haft_strike_02.flac  (from 0.00 s, 0.12 s long)
+
+warhammer head 3
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625026/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    warhammer_head_strike_03.flac  (from 0.00 s, 0.12 s long)
+
+warhammer head 6
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625020/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    warhammer_head_strike_04.flac  (from 0.00 s, 0.12 s long)

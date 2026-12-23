@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-castanets. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Castanet Roll (120bpm)
+  Author:   joshysqaushy
+  Original: https://freesound.org/people/joshysqaushy/sounds/337136/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_roll_01.flac  (from 0.00 s, 1.30 s long)
+
+anahermann 2011 02
+  Author:   iut_Paris8
+  Original: https://freesound.org/people/iut_Paris8/sounds/110607/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_figure_01.flac  (from 0.95 s, 0.80 s long)
+    castanet_figure_02.flac  (from 3.28 s, 0.65 s long)
+    castanet_figure_03.flac  (from 5.83 s, 0.77 s long)
+
+Castanet 2
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/263883/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_figure_04.flac  (from 0.91 s, 1.09 s long)
+    castanet_figure_05.flac  (from 12.12 s, 1.02 s long)
+
+Castanet
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/263882/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_clack_01.flac  (from 8.35 s, 0.25 s long)
+    castanet_clack_02.flac  (from 9.84 s, 0.26 s long)
+    castanet_clack_03.flac  (from 11.47 s, 0.28 s long)
+    castanet_clack_04.flac  (from 14.02 s, 0.28 s long)
+    castanet_clack_05.flac  (from 16.77 s, 0.23 s long)
+    castanet_clack_06.flac  (from 20.34 s, 0.26 s long)
+
+CASTANETS - 2
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/517650/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_long_roll_01.flac  (from 0.32 s, 2.28 s long)
+
+CASTANETS - 1
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/517651/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    castanet_bright_clack_01.flac  (from 1.54 s, 0.31 s long)
+    castanet_bright_clack_02.flac  (from 2.13 s, 0.32 s long)
+    castanet_bright_clack_03.flac  (from 2.69 s, 0.31 s long)

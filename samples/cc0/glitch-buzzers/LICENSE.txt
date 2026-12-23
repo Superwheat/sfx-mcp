@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-buzzers. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: stereo mixed to mono, long files shortened, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Glitch Noises
+  Author:   Vladislav Zharkov
+  Original: https://vladislavzh.itch.io/glitch-noises
+  Licence:  CC0 1.0, stated in the Read Me.pdf of the pack
+  Fetched:  the free download on that page
+  Files:
+    digital_buzzer_001.flac  (ALRMBuzr_Buzzer 001_VZ_GN.wav, from 0.00 s, 0.34 s long)
+    digital_buzzer_002.flac  (ALRMBuzr_Buzzer 002_VZ_GN.wav, from 0.00 s, 0.34 s long)
+    digital_buzzer_003.flac  (ALRMBuzr_Buzzer 003_VZ_GN.wav, from 0.00 s, 0.4 s long)
+    digital_buzzer_004.flac  (ALRMBuzr_Buzzer 004_VZ_GN.wav, from 0.00 s, 0.39 s long)
+    digital_buzzer_005.flac  (ALRMBuzr_Buzzer 005_VZ_GN.wav, from 0.00 s, 0.17 s long)
+    digital_buzzer_006.flac  (ALRMBuzr_Buzzer 006_VZ_GN.wav, from 0.00 s, 0.4 s long)
+    digital_buzzer_007.flac  (ALRMBuzr_Buzzer 007_VZ_GN.wav, from 0.00 s, 0.39 s long)
+    digital_buzzer_008.flac  (ALRMBuzr_Buzzer 008_VZ_GN.wav, from 0.00 s, 0.35 s long)
+    digital_buzzer_009.flac  (ALRMBuzr_Buzzer 009_VZ_GN.wav, from 0.00 s, 0.31 s long)
+    digital_buzzer_010.flac  (ALRMBuzr_Buzzer 010_VZ_GN.wav, from 0.00 s, 0.22 s long)
+    digital_buzzer_011.flac  (ALRMBuzr_Buzzer 011_VZ_GN.wav, from 0.00 s, 0.26 s long)
+    digital_buzzer_012.flac  (ALRMBuzr_Buzzer 012_VZ_GN.wav, from 0.00 s, 0.27 s long)
+    digital_buzzer_013.flac  (ALRMBuzr_Buzzer 013_VZ_GN.wav, from 0.00 s, 0.35 s long)
+    digital_buzzer_014.flac  (ALRMBuzr_Buzzer 014_VZ_GN.wav, from 0.00 s, 0.35 s long)
+    digital_buzzer_015.flac  (ALRMBuzr_Buzzer 015_VZ_GN.wav, from 0.00 s, 0.5 s long)
+    digital_buzzer_016.flac  (ALRMBuzr_Buzzer 016_VZ_GN.wav, from 0.00 s, 0.46 s long)
+    digital_buzzer_017.flac  (ALRMBuzr_Buzzer 017_VZ_GN.wav, from 0.00 s, 0.28 s long)
+    digital_buzzer_018.flac  (ALRMBuzr_Buzzer 018_VZ_GN.wav, from 0.00 s, 0.34 s long)
+    digital_buzzer_019.flac  (ALRMBuzr_Buzzer 019_VZ_GN.wav, from 0.00 s, 0.34 s long)
+    digital_buzzer_020.flac  (ALRMBuzr_Buzzer 020_VZ_GN.wav, from 0.00 s, 0.34 s long)
+    digital_buzzer_021.flac  (ALRMBuzr_Buzzer 021_VZ_GN.wav, from 0.00 s, 0.32 s long)
+    digital_buzzer_022.flac  (ALRMBuzr_Buzzer 022_VZ_GN.wav, from 0.00 s, 0.33 s long)
+    digital_buzzer_023.flac  (ALRMBuzr_Buzzer 023_VZ_GN.wav, from 0.00 s, 0.5 s long)
+    digital_buzzer_024.flac  (ALRMBuzr_Buzzer 024_VZ_GN.wav, from 0.00 s, 0.73 s long)
+    digital_buzzer_025.flac  (ALRMBuzr_Buzzer 025_VZ_GN.wav, from 0.00 s, 0.41 s long)

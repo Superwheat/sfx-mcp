@@ -1,0 +1,76 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-police-siren. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+MISC Police Siren Wailer Static 001
+  Author:   conleec
+  Original: https://freesound.org/people/conleec/sounds/159753/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    us_police_wail_01.flac  (from 0.62 s, 16.08 s long)
+
+Sirens
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/325280/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    london_police_wail_01.flac  (from 0.00 s, 16.77 s long)
+    london_police_yelp_01.flac  (from 18.30 s, 16.90 s long)
+
+Whelen Yelp
+  Author:   Jefflix
+  Original: https://freesound.org/people/Jefflix/sounds/157866/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whelen_yelp_01.flac  (from 2.00 s, 17.20 s long)
+
+police motorcycle sirene clean
+  Author:   ikbenraar
+  Original: https://freesound.org/people/ikbenraar/sounds/135720/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    motorcycle_wail_01.flac  (from 0.40 s, 8.00 s long)
+
+Siren
+  Author:   Nahlin83
+  Original: https://freesound.org/people/Nahlin83/sounds/220424/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swedish_two_tone_01.flac  (from 0.45 s, 6.75 s long)
+
+MISC Police Siren Various Stationary 001
+  Author:   conleec
+  Original: https://freesound.org/people/conleec/sounds/159754/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    us_siren_blip_01.flac  (from 0.20 s, 0.60 s long)
+    us_siren_blip_02.flac  (from 0.78 s, 0.54 s long)
+    us_siren_blip_03.flac  (from 5.56 s, 0.86 s long)
+    us_siren_yelp_blip_01.flac  (from 9.94 s, 0.76 s long)
+
+AMB Siren Police Misc Stationary 001
+  Author:   conleec
+  Original: https://freesound.org/people/conleec/sounds/159743/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    us_air_horn_double_01.flac  (from 10.10 s, 0.85 s long)
+    us_air_horn_double_02.flac  (from 13.04 s, 0.96 s long)
+
+SIREN BLIPS
+  Author:   chripei
+  Original: https://freesound.org/people/chripei/sounds/393665/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    nyc_siren_blip_01.flac  (from 0.68 s, 0.92 s long)
+    nyc_siren_blip_02.flac  (from 2.00 s, 0.85 s long)
+    nyc_siren_blip_03.flac  (from 3.92 s, 0.98 s long)

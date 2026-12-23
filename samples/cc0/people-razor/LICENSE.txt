@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-razor. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Shaving with a Razorblade
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/476847/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    razor_blade_01.flac  (from 0.85 s, 0.83 s long)
+    razor_blade_02.flac  (from 5.00 s, 0.75 s long)
+    razor_blade_03.flac  (from 5.95 s, 1.43 s long)
+    razor_blade_04.flac  (from 7.50 s, 1.85 s long)
+    razor_blade_05.flac  (from 9.50 s, 1.05 s long)
+    razor_blade_07.flac  (from 23.80 s, 1.10 s long)
+
+Straight Razor Shaving Sounds
+  Author:   PDaefaul
+  Original: https://freesound.org/people/PDaefaul/sounds/631968/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    straight_razor_01.flac  (from 10.38 s, 1.97 s long)
+    straight_razor_02.flac  (from 16.05 s, 1.50 s long)
+    straight_razor_04.flac  (from 37.05 s, 1.30 s long)
+    straight_razor_05.flac  (from 38.90 s, 1.55 s long)

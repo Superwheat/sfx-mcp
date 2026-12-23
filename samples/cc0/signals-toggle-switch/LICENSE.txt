@@ -1,0 +1,78 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: signals-toggle-switch. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Switch - 13
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484076/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    panel_switch_01.flac  (from 0.14 s, 0.40 s long)
+
+Switch - 2
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484081/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    panel_switch_02.flac  (from 0.23 s, 0.36 s long)
+
+Dark Switch - 2
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484064/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rocker_switch_on_01.flac  (from 0.11 s, 0.33 s long)
+    rocker_switch_off_01.flac  (from 0.45 s, 0.38 s long)
+
+Table Lamp Flip Switch On 1 6
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/504171/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lamp_switch_01.flac  (from 0.07 s, 0.38 s long)
+
+Switch mechanical bright
+  Author:   xkeril
+  Original: https://freesound.org/people/xkeril/sounds/613920/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_toggle_01.flac  (from 0.20 s, 0.45 s long)
+    metal_toggle_02.flac  (from 1.40 s, 0.55 s long)
+    metal_toggle_03.flac  (from 2.78 s, 0.52 s long)
+    metal_toggle_04.flac  (from 3.81 s, 0.49 s long)
+    metal_toggle_05.flac  (from 6.42 s, 0.48 s long)
+    metal_toggle_06.flac  (from 7.19 s, 0.41 s long)
+    metal_toggle_07.flac  (from 8.16 s, 0.44 s long)
+    metal_toggle_08.flac  (from 9.29 s, 0.51 s long)
+
+Toggle Switch
+  Author:   Infernus2
+  Original: https://freesound.org/people/Infernus2/sounds/423957/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pedal_toggle_01.flac  (from 0.08 s, 0.12 s long)
+    pedal_toggle_02.flac  (from 0.20 s, 0.15 s long)
+
+Industrial Switch With Spring
+  Author:   cookies+policy
+  Original: https://freesound.org/people/cookies+policy/sounds/556635/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    industrial_spring_switch_01.flac  (from 0.00 s, 2.90 s long)
+
+Dial Switch - 1
+  Author:   SpaceJoe
+  Original: https://freesound.org/people/SpaceJoe/sounds/484069/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dial_switch_clicks_01.flac  (from 0.23 s, 1.17 s long)

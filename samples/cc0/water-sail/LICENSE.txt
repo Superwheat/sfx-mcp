@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-sail. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+SailDeploy
+  Author:   codefhd
+  Original: https://freesound.org/people/codefhd/sounds/465605/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sail_deploy_1.flac  (from 1.00 s, 1.1 s long)
+    sail_deploy_2.flac  (from 2.10 s, 1.0 s long)
+    sail_deploy_3.flac  (from 3.10 s, 1.6 s long)
+
+13FMokroluskyT plachta
+  Author:   13FPanska_Mokrolusky_Tomas
+  Original: https://freesound.org/people/13FPanska_Mokrolusky_Tomas/sounds/377492/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sail_flap_1.flac  (from 0.95 s, 0.65 s long)
+    sail_flap_2.flac  (from 1.88 s, 0.82 s long)
+    sail_flap_3.flac  (from 2.88 s, 0.62 s long)
+    sail_flap_4.flac  (from 3.75 s, 0.75 s long)
+    sail_flap_5.flac  (from 4.72 s, 0.68 s long)
+    sail_flap_6.flac  (from 5.60 s, 0.65 s long)
+    sail_flap_7.flac  (from 6.53 s, 0.62 s long)
+    sail_flap_8.flac  (from 7.45 s, 0.7 s long)
+
+flag
+  Author:   GeorgeHopkins
+  Original: https://freesound.org/people/GeorgeHopkins/sounds/448975/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flag_gust_1.flac  (from 0.00 s, 2.7 s long)

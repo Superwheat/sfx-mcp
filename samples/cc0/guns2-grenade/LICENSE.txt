@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-grenade. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Tire gauge pin ringing and clicks.
+  Author:   AnthonyChan0
+  Original: https://freesound.org/people/AnthonyChan0/sounds/209645/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pin_pull_01.flac  (from 2.32 s, 1.54 s long)
+    pin_pull_02.flac  (from 7.17 s, 1.45 s long)
+    pin_pull_03.flac  (from 11.89 s, 1.32 s long)
+    pin_pull_04.flac  (from 21.07 s, 1.03 s long)
+    pin_pull_05.flac  (from 24.95 s, 1.32 s long)
+    pin_pull_06.flac  (from 29.23 s, 1.39 s long)
+    pin_pull_07.flac  (from 32.45 s, 0.88 s long)
+    pin_pull_08.flac  (from 36.05 s, 0.91 s long)
+    pin_ping_01.flac  (from 1.42 s, 0.53 s long)
+    pin_ping_02.flac  (from 6.24 s, 0.66 s long)
+    pin_ping_03.flac  (from 10.89 s, 0.51 s long)
+    pin_ping_04.flac  (from 15.34 s, 0.61 s long)
+    pin_ping_05.flac  (from 20.02 s, 0.73 s long)
+    pin_ping_06.flac  (from 23.93 s, 0.67 s long)
+    pin_ping_07.flac  (from 28.22 s, 0.68 s long)
+    pin_snap_01.flac  (from 0.47 s, 0.25 s long)
+    pin_snap_02.flac  (from 4.76 s, 0.25 s long)
+    pin_snap_03.flac  (from 9.12 s, 0.26 s long)
+    pin_snap_04.flac  (from 10.02 s, 0.28 s long)
+    pin_snap_05.flac  (from 13.50 s, 0.30 s long)
+    pin_snap_06.flac  (from 17.47 s, 0.29 s long)
+    pin_snap_07.flac  (from 26.80 s, 0.30 s long)
+    pin_snap_08.flac  (from 33.59 s, 0.26 s long)
+
+small metal object fall .
+  Author:   nicktermer
+  Original: https://freesound.org/people/nicktermer/sounds/259553/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lever_flies_off_and_lands_01.flac  (from 0.15 s, 1.07 s long)
+    lever_lands_on_floor_01.flac  (from 0.41 s, 0.81 s long)
+
+Smoke Bomb.
+  Author:   vckhaze
+  Original: https://freesound.org/people/vckhaze/sounds/332602/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smoke_bomb_pop_01.flac  (from 0.08 s, 0.67 s long)
+
+metallic object falling stone floor .
+  Author:   Mysosotis
+  Original: https://freesound.org/people/Mysosotis/sounds/518776/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_flask_falls_on_stone_01.flac  (from 3.04 s, 1.61 s long)
+    metal_flask_falls_on_stone_02.flac  (from 5.28 s, 1.62 s long)
+    metal_flask_falls_on_stone_03.flac  (from 8.61 s, 1.69 s long)
+    metal_flask_falls_on_stone_04.flac  (from 11.27 s, 1.63 s long)

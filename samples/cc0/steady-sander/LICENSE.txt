@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-sander. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Sander
+  Author:   katfolker
+  Original: https://freesound.org/people/katfolker/sounds/426884/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sander_01.flac  (from 30.00 s, 20.00 s long)
+
+SANDER – 1
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/511740/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    belt_sander_01.flac  (from 26.80 s, 21.00 s long)
+
+Orbital Sander
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/516579/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    orbital_sander_01.flac  (from 2.60 s, 9.70 s long)

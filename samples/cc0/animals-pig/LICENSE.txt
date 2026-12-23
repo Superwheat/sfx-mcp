@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-pig. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Big pig loud oink
+  Author:   gibarroule
+  Original: https://freesound.org/people/gibarroule/sounds/365135/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    barn_grunt_01.flac  (from 0.42 s, 0.83 s long)
+    barn_grunt_02.flac  (from 1.74 s, 0.81 s long)
+    barn_grunt_03.flac  (from 3.26 s, 0.69 s long)
+    barn_grunt_04.flac  (from 5.55 s, 0.60 s long)
+    barn_grunt_05.flac  (from 9.36 s, 0.89 s long)
+    barn_grunt_06.flac  (from 12.41 s, 0.74 s long)
+    barn_grunt_07.flac  (from 16.79 s, 0.56 s long)
+    barn_grunt_08.flac  (from 19.47 s, 0.78 s long)
+    barn_grunt_09.flac  (from 22.17 s, 0.68 s long)
+    barn_grunt_10.flac  (from 25.00 s, 1.20 s long)
+    barn_grunt_11.flac  (from 30.06 s, 0.74 s long)
+    barn_grunt_12.flac  (from 32.02 s, 0.68 s long)
+
+Pig - Grunt 5 (deep) - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233173/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    deep_grunt_01.flac  (from 0.74 s, 1.16 s long)
+
+Pig - Grunt 1 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233169/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pig_squeal_grunt_01.flac  (from 0.05 s, 0.80 s long)
+
+Pig - Scream 4 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233149/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    scream_01.flac  (from 0.08 s, 1.27 s long)
+
+Pig - Scream 1 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233155/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    scream_02.flac  (from 0.45 s, 2.15 s long)
+
+Pig - Scream 5 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233151/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    scream_03.flac  (from 0.06 s, 1.74 s long)

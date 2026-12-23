@@ -1,0 +1,135 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-music-box. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+MUSIC BOX D 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70181/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_d1_01.flac  (from 0.00 s, 4.2 s long)
+
+MUSIC BOX E 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70184/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_e1_01.flac  (from 0.00 s, 3.9 s long)
+
+MUSIC BOX F# 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70173/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_fsharp1_01.flac  (from 0.00 s, 3.8 s long)
+
+MUSIC BOX G 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70174/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_g1_01.flac  (from 0.00 s, 3.4 s long)
+
+MUSIC BOX A 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70175/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_a1_01.flac  (from 0.00 s, 2.85 s long)
+
+MUSIC BOX B 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70177/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_b1_01.flac  (from 0.00 s, 2.15 s long)
+
+MUSIC BOX C# 1
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70179/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_csharp2_01.flac  (from 0.00 s, 2.35 s long)
+
+MUSIC BOX D 2
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70182/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_d2_01.flac  (from 0.00 s, 3.6 s long)
+
+MUSIC BOX E 2
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70185/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_e2_01.flac  (from 0.00 s, 4.1 s long)
+
+MUSIC BOX F# 2
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70187/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_fsharp2_01.flac  (from 0.00 s, 4.4 s long)
+
+MUSIC BOX G 2
+  Author:   folkman
+  Original: https://freesound.org/people/folkman/sounds/70188/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    music_box_note_g2_01.flac  (from 0.00 s, 4.3 s long)
+
+MusicBox Swan Lake (Tchaikovsky)
+  Author:   ST303
+  Original: https://freesound.org/people/ST303/sounds/171046/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    swan_lake_music_box_phrase_01.flac  (from 1.46 s, 5.8 s long)
+    swan_lake_music_box_phrase_02.flac  (from 27.98 s, 5.6 s long)
+    swan_lake_music_box_phrase_03.flac  (from 7.10 s, 5.8 s long)
+
+re 2
+  Author:   eliasheuninck
+  Original: https://freesound.org/people/eliasheuninck/sounds/9279/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    toy_music_box_note_d5_01.flac  (from 0.00 s, 1.6 s long)
+
+sol 4
+  Author:   eliasheuninck
+  Original: https://freesound.org/people/eliasheuninck/sounds/9284/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    toy_music_box_note_g5_01.flac  (from 0.00 s, 1.6 s long)
+
+ci 2
+  Author:   eliasheuninck
+  Original: https://freesound.org/people/eliasheuninck/sounds/9265/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    toy_music_box_note_b5_01.flac  (from 0.00 s, 1.6 s long)
+
+sol 1
+  Author:   eliasheuninck
+  Original: https://freesound.org/people/eliasheuninck/sounds/9282/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    toy_music_box_note_g6_01.flac  (from 0.00 s, 1.25 s long)

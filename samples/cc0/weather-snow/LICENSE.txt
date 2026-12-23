@@ -1,0 +1,111 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: weather-snow. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Avalanche Hit
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/457528/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_mass_rush_01.flac  (from 0.08 s, 2.05 s long)
+
+snow block of snow igloo brick put down crunch or hit or pat (works at low level)
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450848/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_block_land_01.flac  (from 0.00 s, 0.56 s long)
+
+JM IMPACT 01b - Snow on cement
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien Matthey/sounds/167081/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_splat_cement_01.flac  (from 0.01 s, 1.15 s long)
+
+Snowball Smash 1
+  Author:   Bricklover
+  Original: https://freesound.org/people/Bricklover/sounds/560961/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_smash_01.flac  (from 0.08 s, 0.34 s long)
+
+sfx snowball hit-03
+  Author:   bajko
+  Original: https://freesound.org/people/bajko/sounds/378058/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_smash_02.flac  (from 0.02 s, 0.8 s long)
+
+Shoveling snow
+  Author:   XiiiSamples
+  Original: https://freesound.org/people/XiiiSamples/sounds/382270/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_shovel_scoop_01.flac  (from 20.07 s, 0.72 s long)
+    snow_shovel_scoop_02.flac  (from 23.28 s, 0.7 s long)
+    snow_shovel_scoop_03.flac  (from 53.68 s, 0.66 s long)
+
+Foley Object Snowboard Slide Loop Mono 04
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/612662/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_slide_01.flac  (from 1.60 s, 2.4 s long)
+    snow_slide_02.flac  (from 7.40 s, 3 s long)
+
+Snowball Throw
+  Author:   RoyalRose
+  Original: https://freesound.org/people/RoyalRose/sounds/560308/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_hit_fence_01.flac  (from 4.45 s, 0.45 s long)
+    snowball_hit_fence_02.flac  (from 8.40 s, 0.45 s long)
+    snowball_hit_fence_03.flac  (from 11.72 s, 0.45 s long)
+    snowball_hit_fence_04.flac  (from 14.61 s, 0.45 s long)
+    snowball_hit_fence_05.flac  (from 17.50 s, 0.45 s long)
+
+kastar snöklumpar 1
+  Author:   Ryding
+  Original: https://freesound.org/people/Ryding/sounds/94368/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snow_clod_land_01.flac  (from 2.19 s, 0.6 s long)
+    snow_clod_land_02.flac  (from 1.47 s, 0.6 s long)
+    snow_clod_land_03.flac  (from 2.87 s, 0.55 s long)
+
+glacierCalving
+  Author:   CCCanary
+  Original: https://freesound.org/people/CCCanary/sounds/271008/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glacier_break_roar_01.flac  (from 11.30 s, 5.9 s long)
+    glacier_crack_01.flac  (from 73.74 s, 1.4 s long)
+
+G43-04-AvalancheRockslide
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/438683/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    avalanche_slide_01.flac  (from 9.40 s, 5.9 s long)
+
+Ice Fields Moving Rumbling
+  Author:   AlBundyX
+  Original: https://freesound.org/people/AlBundyX/sounds/549014/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ice_field_boom_01.flac  (from 3.65 s, 1.6 s long)

@@ -1,0 +1,136 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-laugh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+AS060822 Amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/558583/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_a_laugh_01.flac  (from 6.33 s, 0.75 s long)
+    man_a_laugh_02.flac  (from 3.21 s, 2.06 s long)
+    man_a_laugh_03.flac  (from 12.32 s, 0.86 s long)
+    man_a_laugh_04.flac  (from 13.59 s, 2.49 s long)
+    man_a_laugh_05.flac  (from 8.05 s, 2.97 s long)
+
+AS076768 Amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/558540/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_c_laugh_01.flac  (from 6.29 s, 1.65 s long)
+    man_c_laugh_02.flac  (from 0.55 s, 1.82 s long)
+
+AS012949 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/568665/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_f_laugh_01.flac  (from 6.96 s, 0.87 s long)
+    man_f_laugh_02.flac  (from 3.18 s, 1.25 s long)
+    man_f_laugh_03.flac  (from 11.94 s, 2.61 s long)
+    man_f_laugh_04.flac  (from 0.36 s, 0.82 s long)
+
+AS015537 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/559712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_b_laugh_01.flac  (from 0.34 s, 1.34 s long)
+    woman_b_laugh_02.flac  (from 2.01 s, 1.57 s long)
+    woman_b_laugh_03.flac  (from 4.52 s, 2.13 s long)
+    woman_b_laugh_04.flac  (from 8.17 s, 3.66 s long)
+
+AS055237 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622548/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_c_laugh_01.flac  (from 2.45 s, 1.18 s long)
+
+AS086508 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/568716/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_e_laugh_01.flac  (from 4.61 s, 1.22 s long)
+    woman_e_laugh_02.flac  (from 1.94 s, 0.99 s long)
+    woman_e_laugh_03.flac  (from 0.40 s, 0.48 s long)
+    woman_e_laugh_04.flac  (from 16.51 s, 0.91 s long)
+    woman_e_laugh_05.flac  (from 9.95 s, 0.83 s long)
+
+AS092866 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/572031/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_f_laugh_01.flac  (from 0.49 s, 1.93 s long)
+    woman_f_laugh_02.flac  (from 14.57 s, 1.94 s long)
+    woman_f_laugh_03.flac  (from 6.61 s, 1.61 s long)
+    woman_f_laugh_04.flac  (from 12.71 s, 1.72 s long)
+
+AS062125 amusement
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622343/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_b_laugh_01.flac  (from 5.49 s, 2.19 s long)
+    man_b_laugh_02.flac  (from 0.61 s, 0.72 s long)
+    man_b_laugh_03.flac  (from 3.19 s, 0.64 s long)
+
+Female Genuine Laughter
+  Author:   MadamVicious
+  Original: https://freesound.org/people/MadamVicious/sounds/238638/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_p_laugh_01.flac  (from 0.21 s, 1.75 s long)
+    woman_p_laugh_02.flac  (from 6.60 s, 0.58 s long)
+    woman_p_laugh_03.flac  (from 12.42 s, 0.57 s long)
+
+Laugh old man 4
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/166133/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_g1_evil_laugh_01.flac  (from 0.27 s, 2.80 s long)
+
+Evil laugh Claire Johnstone
+  Author:   trijohnstone
+  Original: https://freesound.org/people/trijohnstone/sounds/558229/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_s_evil_laugh_01.flac  (from 0.04 s, 4.03 s long)
+
+witchy laugh 1
+  Author:   ivanmilic
+  Original: https://freesound.org/people/ivanmilic/sounds/557527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_t_evil_laugh_01.flac  (from 0.35 s, 3.23 s long)
+    woman_t_evil_laugh_02.flac  (from 1.08 s, 2.51 s long)
+
+Woman Insane Laughter
+  Author:   MadamVicious
+  Original: https://freesound.org/people/MadamVicious/sounds/218177/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_p_evil_laugh_01.flac  (from 13.09 s, 1.34 s long)
+    woman_p_evil_laugh_02.flac  (from 8.39 s, 0.85 s long)
+    woman_p_evil_laugh_03.flac  (from 11.44 s, 1.21 s long)
+    woman_p_evil_laugh_04.flac  (from 4.91 s, 0.97 s long)
+    woman_p_evil_laugh_05.flac  (from 6.56 s, 1.22 s long)

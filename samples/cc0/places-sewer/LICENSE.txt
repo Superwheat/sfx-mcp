@@ -1,0 +1,31 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-sewer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+environment - storm drain winter thaw.
+  Author:   chonkdonk
+  Original: https://freesound.org/people/chonkdonk/sounds/623308/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    storm_drain_thaw_01.flac  (from 59.50 s, 11.1 s long)
+    storm_drain_thaw_02.flac  (from 31.00 s, 11.1 s long)
+
+sewer drain pipe trickle water run drip stream2.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452304/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    drain_trickle_01.flac  (from 13.00 s, 11.1 s long)
+    drain_trickle_02.flac  (from 37.00 s, 11.1 s long)
+
+storm drain.
+  Author:   Laughingfish78
+  Original: https://freesound.org/people/Laughingfish78/sounds/537281/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    storm_drain_deep_01.flac  (from 7.00 s, 11.1 s long)

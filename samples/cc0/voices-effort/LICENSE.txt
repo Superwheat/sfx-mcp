@@ -1,0 +1,68 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-effort. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+AS062125 short physical exortion
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622377/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_b_strain_01.flac  (from 2.17 s, 0.55 s long)
+    man_b_strain_02.flac  (from 4.46 s, 0.24 s long)
+    man_b_strain_03.flac  (from 5.34 s, 0.66 s long)
+    man_b_strain_04.flac  (from 13.44 s, 0.43 s long)
+    man_b_strain_05.flac  (from 14.37 s, 0.40 s long)
+    man_b_strain_06.flac  (from 15.63 s, 0.42 s long)
+
+AS076583 Short Exertion
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/558656/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_g_strain_01.flac  (from 0.53 s, 0.45 s long)
+
+AS000834 physical exortion
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/559661/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_a_strain_01.flac  (from 5.86 s, 0.31 s long)
+    woman_a_strain_02.flac  (from 7.46 s, 0.24 s long)
+    woman_a_strain_03.flac  (from 9.29 s, 0.33 s long)
+    woman_a_strain_04.flac  (from 23.50 s, 0.44 s long)
+    woman_a_strain_05.flac  (from 28.24 s, 0.46 s long)
+
+AS055237 short physical exortion
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622583/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_c_strain_01.flac  (from 4.74 s, 0.27 s long)
+    woman_c_strain_02.flac  (from 5.68 s, 0.74 s long)
+    woman_c_strain_03.flac  (from 6.70 s, 0.54 s long)
+    woman_c_strain_04.flac  (from 8.80 s, 0.27 s long)
+    woman_c_strain_05.flac  (from 3.43 s, 0.38 s long)
+
+AS086508 short physical exortion
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/568741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_e_strain_01.flac  (from 2.25 s, 0.44 s long)
+    woman_e_strain_02.flac  (from 7.12 s, 0.40 s long)
+
+Female Battle Cries v1 wav
+  Author:   Volonda
+  Original: https://freesound.org/people/Volonda/sounds/439515/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_r_strain_01.flac  (from 28.80 s, 0.38 s long)
+    woman_r_strain_02.flac  (from 71.90 s, 0.47 s long)

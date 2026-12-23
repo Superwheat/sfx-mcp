@@ -1,0 +1,52 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-planting. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Planting (Seeds)
+  Author:   wyronroberth
+  Original: https://freesound.org/people/wyronroberth/sounds/516249/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    handful_of_seeds_01.flac  (from 0.03 s, 1.2 s long)
+
+Digging a Hole and Shovelling Soil/Dirt 2
+  Author:   Ali_6868
+  Original: https://freesound.org/people/Ali_6868/sounds/384362/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spade_into_soil_01.flac  (from 1.59 s, 0.4 s long)
+    soil_thrown_in_hole_01.flac  (from 3.55 s, 0.95 s long)
+    spade_into_soil_02.flac  (from 5.18 s, 0.4 s long)
+    soil_thrown_in_hole_02.flac  (from 7.50 s, 1 s long)
+    spade_into_soil_03.flac  (from 9.45 s, 0.45 s long)
+    spade_into_soil_04.flac  (from 13.40 s, 0.45 s long)
+    soil_thrown_in_hole_04.flac  (from 16.50 s, 0.85 s long)
+    spade_into_soil_05.flac  (from 17.75 s, 0.45 s long)
+    soil_thrown_in_hole_05.flac  (from 19.75 s, 1 s long)
+    spade_into_soil_06.flac  (from 21.20 s, 0.45 s long)
+    soil_thrown_in_hole_06.flac  (from 23.70 s, 0.85 s long)
+
+Seed in Envelope Shake
+  Author:   REACTORFACTORY
+  Original: https://freesound.org/people/REACTORFACTORY/sounds/531829/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shake_seed_packet_01.flac  (from 0.00 s, 1.5 s long)
+    shake_seed_packet_02.flac  (from 3.18 s, 0.5 s long)
+    shake_seed_packet_03.flac  (from 3.88 s, 0.5 s long)
+    shake_seed_packet_04.flac  (from 4.48 s, 0.45 s long)
+    pour_seeds_from_packet_01.flac  (from 5.70 s, 1.25 s long)
+
+Spade digging
+  Author:   Spyboticer
+  Original: https://freesound.org/people/Spyboticer/sounds/407186/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_spade_dig_02.flac  (from 2.58 s, 0.6 s long)
+    small_spade_dig_06.flac  (from 7.56 s, 0.6 s long)

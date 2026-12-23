@@ -1,0 +1,53 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-rev. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Jaguar XK revs
+  Author:   victormalloy
+  Original: https://freesound.org/people/victormalloy/sounds/113204/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    jaguar_xk_rev_02.flac  (from 21.60 s, 5.9 s long)
+    jaguar_xk_rev_03.flac  (from 39.90 s, 3.2 s long)
+    jaguar_xk_rev_04.flac  (from 43.10 s, 3.8 s long)
+    jaguar_xk_rev_05.flac  (from 46.90 s, 5.0 s long)
+
+Car Acceleration Idle
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/522221/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_308_rev_01.flac  (from 0.60 s, 5.8 s long)
+    peugeot_308_rev_02.flac  (from 14.10 s, 5.4 s long)
+    peugeot_308_rev_04.flac  (from 40.80 s, 5.4 s long)
+
+Big Block V8 Rev
+  Author:   Henaway
+  Original: https://freesound.org/people/Henaway/sounds/127980/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_block_v8_rev_01.flac  (from 0.00 s, 3.72 s long)
+
+Peugeot 206  - Starting Ext
+  Author:   shoryzow
+  Original: https://freesound.org/people/shoryzow/sounds/576994/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_206_rev_01.flac  (from 0.90 s, 4.9 s long)
+
+Lotus Elise start rev idle
+  Author:   victormalloy
+  Original: https://freesound.org/people/victormalloy/sounds/113205/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lotus_elise_rev_01.flac  (from 5.95 s, 1.8 s long)
+    lotus_elise_rev_02.flac  (from 7.60 s, 1.8 s long)
+    lotus_elise_rev_03.flac  (from 11.00 s, 2.7 s long)
+    lotus_elise_rev_04.flac  (from 13.60 s, 2.7 s long)

@@ -1,0 +1,73 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-pass. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Goodwood Trackday flybys
+  Author:   richwise
+  Original: https://freesound.org/people/richwise/sounds/444879/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    race_car_pass_01.flac  (from 4.60 s, 2.95 s long)
+    race_car_pass_02.flac  (from 7.90 s, 2.6 s long)
+    race_car_pass_03.flac  (from 10.45 s, 3.95 s long)
+    race_car_pass_04.flac  (from 14.40 s, 3.15 s long)
+    race_car_pass_05.flac  (from 17.60 s, 4.1 s long)
+
+CAR PASS, Volkswagen Golf,  Medium speed, left to right, on gritty country road
+  Author:   Uganda
+  Original: https://freesound.org/people/Uganda/sounds/39120/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    golf_pass_gritty_road_01.flac  (from 6.60 s, 6.0 s long)
+
+Car by Med Smart Car DonFX
+  Author:   Donmann
+  Original: https://freesound.org/people/Donmann/sounds/233465/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    smart_car_pass_01.flac  (from 1.20 s, 6.0 s long)
+
+passing car
+  Author:   NachtmahrTV
+  Original: https://freesound.org/people/NachtmahrTV/sounds/553259/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_road_01.flac  (from 1.00 s, 5.9 s long)
+
+Passing Car (Wet road)
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/462862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_wet_road_01.flac  (from 0.20 s, 5.5 s long)
+
+passing car
+  Author:   nuncaconoci
+  Original: https://freesound.org/people/nuncaconoci/sounds/474815/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_pass_tar_road_01.flac  (from 5.00 s, 5.9 s long)
+
+Car Passby Exterior Mono
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/522222/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_308_pass_01.flac  (from 4.00 s, 5.9 s long)
+
+single racing car passing by @ Nuerburg Ring
+  Author:   csmitty
+  Original: https://freesound.org/people/csmitty/sounds/265992/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    race_car_pass_nuerburgring_01.flac  (from 6.80 s, 6.0 s long)

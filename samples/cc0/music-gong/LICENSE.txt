@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-gong. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Gong (gong hit fff
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375532/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    orchestra_gong_hard_01.flac  (from 0.12 s, 5.96 s long)
+
+Gong (gong hit ff hard
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375531/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    orchestra_gong_mallet_01.flac  (from 0.08 s, 5.96 s long)
+
+Percussion - A#2 (gongHit fff
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/373431/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    orchestra_gong_big_01.flac  (from 0.01 s, 5.96 s long)
+
+gong hit middle close
+  Author:   thma
+  Original: https://freesound.org/people/thma/sounds/245877/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    studio_gong_soft_01.flac  (from 0.00 s, 5.96 s long)
+
+Gong (gong smack 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375553/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gong_stick_smack_01.flac  (from 0.01 s, 4.01 s long)
+
+20 sun gong
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/608862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sun_gong_01.flac  (from 6.38 s, 5.62 s long)
+    sun_gong_02.flac  (from 12.53 s, 4.86 s long)
+    sun_gong_03.flac  (from 17.98 s, 4.62 s long)
+    sun_gong_04.flac  (from 23.41 s, 4.98 s long)
+    sun_gong_05.flac  (from 28.48 s, 5.91 s long)
+    sun_gong_06.flac  (from 65.22 s, 3.47 s long)
+
+Tam tam rough
+  Author:   camel7695
+  Original: https://freesound.org/people/camel7695/sounds/423476/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rough_tam_tam_01.flac  (from 0.30 s, 5.94 s long)

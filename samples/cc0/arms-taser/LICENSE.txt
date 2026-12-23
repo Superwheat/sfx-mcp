@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-taser. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Taser/High Voltage discharge.
+  Author:   The_Chemical_Workshop
+  Original: https://freesound.org/people/The_Chemical_Workshop/sounds/403252/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    high_voltage_arc_01.flac  (from 0.79 s, 0.63 s long)
+    high_voltage_arc_02.flac  (from 1.69 s, 0.51 s long)
+    high_voltage_arc_03.flac  (from 2.27 s, 0.58 s long)
+
+Civilian Stun Gun 1/10s zap.
+  Author:   AnthonyChan0
+  Original: https://freesound.org/people/AnthonyChan0/sounds/264779/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stun_gun_pop_01.flac  (from 0.12 s, 0.17 s long)
+
+Civilian Stun Gun 1/2 second zap.
+  Author:   AnthonyChan0
+  Original: https://freesound.org/people/AnthonyChan0/sounds/265247/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stun_gun_zap_01.flac  (from 0.23 s, 0.83 s long)
+    stun_gun_zap_02.flac  (from 1.31 s, 0.64 s long)
+    stun_gun_zap_03.flac  (from 2.23 s, 0.67 s long)
+
+taser.
+  Author:   birdswkaren
+  Original: https://freesound.org/people/birdswkaren/sounds/540012/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    taser_long_01.flac  (from 0.07 s, 1.46 s long)

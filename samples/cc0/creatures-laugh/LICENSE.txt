@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-laugh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Discrete, hearty laugh
+  Author:   danielsilveira321
+  Original: https://freesound.org/people/danielsilveira321/sounds/191898/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hearty_man_laugh_01.flac  (from 4.37 s, 0.95 s long)
+    hearty_man_laugh_02.flac  (from 5.83 s, 0.87 s long)
+
+Ridicule (laughter men)
+  Author:   the_yura
+  Original: https://freesound.org/people/the_yura/sounds/278858/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mocking_man_01.flac  (from 0.14 s, 0.96 s long)
+    mocking_man_02.flac  (from 2.21 s, 0.93 s long)
+    mocking_man_03.flac  (from 3.21 s, 1.11 s long)
+    mocking_man_04.flac  (from 5.20 s, 1.32 s long)
+
+laughter-male- 018-025 001-004 046-069
+  Author:   Gerent
+  Original: https://freesound.org/people/Gerent/sounds/558247/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    short_man_01.flac  (from 0.32 s, 1.80 s long)
+
+laughter laugh laughing smile long male
+  Author:   het_HCKM_DS_huis
+  Original: https://freesound.org/people/het_HCKM_DS_huis/sounds/620222/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_man_01.flac  (from 4.72 s, 2.20 s long)
+    long_man_02.flac  (from 17.24 s, 1.48 s long)
+    long_man_03.flac  (from 21.18 s, 1.38 s long)
+    long_man_04.flac  (from 27.68 s, 2.02 s long)
+    long_man_05.flac  (from 9.62 s, 0.88 s long)

@@ -1,0 +1,107 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-lighter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+High Quality Zippo Sound.
+  Author:   osianchalk
+  Original: https://freesound.org/people/osianchalk/sounds/264867/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    studio_zippo_open_01.flac  (from 0.29 s, 0.33 s long)
+    studio_zippo_strike_01.flac  (from 0.86 s, 0.34 s long)
+    studio_zippo_close_01.flac  (from 2.46 s, 0.29 s long)
+
+Zippo Lighter 1 - Closing.
+  Author:   zmobie
+  Original: https://freesound.org/people/zmobie/sounds/319797/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    zippo_lid_close_01.flac  (from 0.00 s, 0.22 s long)
+
+Opening, lighting and closing a Zippo.
+  Author:   MyseriA
+  Original: https://freesound.org/people/MyseriA/sounds/214314/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brass_zippo_01.flac  (from 5.39 s, 0.31 s long)
+    brass_zippo_02.flac  (from 6.17 s, 0.45 s long)
+    brass_zippo_03.flac  (from 7.92 s, 0.33 s long)
+    brass_zippo_04.flac  (from 12.70 s, 0.40 s long)
+    brass_zippo_05.flac  (from 13.78 s, 0.27 s long)
+    brass_zippo_06.flac  (from 15.66 s, 0.29 s long)
+    brass_zippo_07.flac  (from 16.74 s, 0.26 s long)
+    brass_zippo_08.flac  (from 23.68 s, 0.42 s long)
+    brass_zippo_09.flac  (from 25.61 s, 0.29 s long)
+
+Zippo open - light - close.
+  Author:   stevemoser
+  Original: https://freesound.org/people/stevemoser/sounds/501023/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    zippo_open_01.flac  (from 1.16 s, 0.34 s long)
+    zippo_strike_01.flac  (from 2.29 s, 0.56 s long)
+    zippo_close_01.flac  (from 6.48 s, 0.42 s long)
+
+Zippo Lighter 1 - Lighting.
+  Author:   zmobie
+  Original: https://freesound.org/people/zmobie/sounds/319798/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_zippo_strike_01.flac  (from 0.00 s, 0.20 s long)
+
+Zippo Lighter 1 - Opening.
+  Author:   zmobie
+  Original: https://freesound.org/people/zmobie/sounds/319799/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_zippo_open_01.flac  (from 0.00 s, 0.15 s long)
+
+Opening, igniting and closing a Zippo lighter.
+  Author:   omnomducks
+  Original: https://freesound.org/people/omnomducks/sounds/338729/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pocket_zippo_01.flac  (from 0.78 s, 0.32 s long)
+    pocket_zippo_02.flac  (from 2.99 s, 0.26 s long)
+    pocket_zippo_03.flac  (from 4.66 s, 0.34 s long)
+    pocket_zippo_04.flac  (from 6.57 s, 0.28 s long)
+    pocket_zippo_05.flac  (from 8.47 s, 0.23 s long)
+
+Lighter.
+  Author:   theonlyduder
+  Original: https://freesound.org/people/theonlyduder/sounds/383780/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cheap_lighter_01.flac  (from 2.20 s, 0.25 s long)
+    cheap_lighter_02.flac  (from 5.47 s, 0.23 s long)
+    cheap_lighter_03.flac  (from 8.55 s, 0.23 s long)
+    cheap_lighter_04.flac  (from 11.05 s, 0.43 s long)
+    cheap_lighter_05.flac  (from 12.54 s, 0.18 s long)
+    cheap_lighter_06.flac  (from 14.10 s, 0.39 s long)
+    cheap_lighter_07.flac  (from 15.36 s, 0.44 s long)
+    cheap_lighter_08.flac  (from 17.33 s, 0.19 s long)
+
+SFX Lighter SingleClicks.
+  Author:   Euphrosyyn
+  Original: https://freesound.org/people/Euphrosyyn/sounds/370712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    plastic_lighter_01.flac  (from 0.36 s, 0.32 s long)
+    plastic_lighter_02.flac  (from 5.73 s, 0.32 s long)
+    plastic_lighter_03.flac  (from 10.99 s, 0.28 s long)
+    plastic_lighter_04.flac  (from 15.85 s, 0.47 s long)
+    plastic_lighter_05.flac  (from 19.42 s, 0.36 s long)
+    plastic_lighter_06.flac  (from 19.96 s, 0.29 s long)
+    plastic_lighter_07.flac  (from 21.15 s, 0.50 s long)
+    plastic_lighter_08.flac  (from 24.32 s, 0.33 s long)

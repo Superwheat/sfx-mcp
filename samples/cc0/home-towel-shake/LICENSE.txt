@@ -1,0 +1,35 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-towel-shake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Shaking towel
+  Author:   Shneak
+  Original: https://freesound.org/people/Shneak/sounds/543527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    towel_shake_01.flac  (from 2.72 s, 0.63 s long)
+    towel_shake_02.flac  (from 3.70 s, 0.65 s long)
+    towel_shake_03.flac  (from 4.66 s, 0.59 s long)
+
+Towel Flapping OWI
+  Author:   DavidFrbr
+  Original: https://freesound.org/people/DavidFrbr/sounds/327521/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    towel_flap_01.flac  (from 3.90 s, 0.52 s long)
+    towel_flap_02.flac  (from 9.30 s, 0.5 s long)
+
+Dry Off with Bath Towel Sound Effects
+  Author:   leonelmail
+  Original: https://freesound.org/people/leonelmail/sounds/504625/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    towel_whip_01.flac  (from 15.58 s, 0.34 s long)
+    towel_whip_02.flac  (from 15.98 s, 0.34 s long)
+    towel_whip_03.flac  (from 16.49 s, 0.35 s long)
+    towel_whip_04.flac  (from 17.47 s, 0.35 s long)

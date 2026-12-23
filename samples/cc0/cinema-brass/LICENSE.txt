@@ -1,0 +1,99 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-brass. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+VSCO 2 Community Edition: Brass/F Horn/sus
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    horn_a3_loud_01.flac  (from 0.00 s, 3.11 s long, MOHorn_sus_A2_v3_1.wav)
+    horn_as2_loud_01.flac  (from 0.00 s, 2.36 s long, MOHorn_sus_A#1_v3_1.wav)
+    horn_c2_loud_01.flac  (from 0.00 s, 3.11 s long, MOHorn_sus_C1_v3_1.wav)
+    horn_c4_loud_01.flac  (from 0.00 s, 3.11 s long, MOHorn_sus_C3_v4_1.wav)
+    horn_d3_loud_01.flac  (from 0.00 s, 2.46 s long, MOHorn_sus_D2_v4_1.wav)
+    horn_f3_loud_01.flac  (from 0.00 s, 3.87 s long, MOHorn_sus_F2_v3_1.wav)
+
+VSCO 2 Community Edition: Brass/F Horn/stac
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    horn_a3_stab_01.flac  (from 0.00 s, 1.18 s long, MOHorn_stac_A2_v3_rr1.wav)
+    horn_a3_stab_02.flac  (from 0.00 s, 0.96 s long, MOHorn_stac_A2_v3_rr2.wav)
+    horn_d3_stab_01.flac  (from 0.00 s, 0.96 s long, MOHorn_stac_D2_v3_rr2.wav)
+    horn_d5_stab_01.flac  (from 0.00 s, 0.78 s long, MOHorn_stac_D4_v2_rr1.wav)
+    horn_f3_stab_01.flac  (from 0.00 s, 0.96 s long, MOHorn_stac_F2_v3_rr1.wav)
+
+VSCO 2 Community Edition: Brass/Tenor Trombone/stac
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    trombone_as1_blast_01.flac  (from 0.00 s, 1.05 s long, tenortbn_stac_A#0_v4_rr1.wav)
+    trombone_as1_blast_02.flac  (from 0.00 s, 1.10 s long, tenortbn_stac_A#0_v4_rr2.wav)
+    trombone_as2_blast_01.flac  (from 0.00 s, 1.30 s long, tenortbn_stac_A#1_v4_rr1.wav)
+    trombone_as2_blast_02.flac  (from 0.00 s, 1.40 s long, tenortbn_stac_A#1_v4_rr2.wav)
+    trombone_d4_blast_01.flac  (from 0.00 s, 1.06 s long, tenortbn_stac_D3_v4_rr1.wav)
+    trombone_d4_blast_02.flac  (from 0.00 s, 1.25 s long, tenortbn_stac_D3_v4_rr2.wav)
+    trombone_f2_blast_01.flac  (from 0.00 s, 1.06 s long, tenortbn_stac_F1_v4_rr1.wav)
+    trombone_f2_blast_02.flac  (from 0.00 s, 1.18 s long, tenortbn_stac_F1_v4_rr2.wav)
+    trombone_f3_blast_01.flac  (from 0.00 s, 1.40 s long, tenortbn_stac_F2_v4_rr1.wav)
+    trombone_f3_blast_02.flac  (from 0.00 s, 1.40 s long, tenortbn_stac_F2_v4_rr2.wav)
+    trombone_f4_blast_01.flac  (from 0.00 s, 1.20 s long, tenortbn_stac_F3_v4_rr1.wav)
+    trombone_f4_blast_02.flac  (from 0.00 s, 1.20 s long, tenortbn_stac_F3_v4_rr2.wav)
+
+VSCO 2 Community Edition: Brass/Tenor Trombone/sus
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    trombone_as2_long_01.flac  (from 0.00 s, 2.36 s long, tenortbn_sus_A#1_v3_1.wav)
+    trombone_cs2_long_01.flac  (from 0.00 s, 1.60 s long, tenortbn_sus_C#1_v2_1.wav)
+    trombone_ds2_long_01.flac  (from 0.00 s, 2.36 s long, tenortbn_sus_D#1_v3_1.wav)
+    trombone_ds4_long_01.flac  (from 0.00 s, 2.42 s long, tenortbn_sus_D#3_v3_1.wav)
+    trombone_f2_long_01.flac  (from 0.00 s, 2.40 s long, tenortbn_sus_F1_v3_1.wav)
+
+VSCO 2 Community Edition: Brass/Tenor Trombone/vib
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    trombone_c4_swell_01.flac  (from 0.00 s, 3.10 s long, tenortbn_vib_C3_v1_1.wav)
+    trombone_ds3_swell_01.flac  (from 0.00 s, 2.87 s long, tenortbn_vib_D#2_v1_1.wav)
+    trombone_ds4_swell_01.flac  (from 0.00 s, 3.02 s long, tenortbn_vib_D#3_v1_1.wav)
+    trombone_f2_swell_01.flac  (from 0.00 s, 2.27 s long, tenortbn_vib_F1_v1_1.wav)
+    trombone_f3_swell_01.flac  (from 0.00 s, 3.33 s long, tenortbn_vib_F2_v1_1.wav)
+    trombone_gs2_swell_01.flac  (from 0.00 s, 3.51 s long, tenortbn_vib_G#1_v1_1.wav)
+    trombone_gs3_swell_01.flac  (from 0.00 s, 2.52 s long, tenortbn_vib_G#2_v1_1.wav)
+
+VSCO 2 Community Edition: Brass/Trumpet/sus
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    trumpet_as4_loud_01.flac  (from 0.00 s, 3.11 s long, Sum_SHTrumpet_sus_A#3_v3_rr1.wav)
+    trumpet_c4_loud_01.flac  (from 0.00 s, 2.57 s long, Sum_SHTrumpet_sus_C3_v3_rr1.wav)
+    trumpet_d5_loud_01.flac  (from 0.00 s, 3.11 s long, Sum_SHTrumpet_sus_D4_v3_rr1.wav)
+    trumpet_ds4_loud_01.flac  (from 0.00 s, 2.21 s long, Sum_SHTrumpet_sus_D#3_v3_rr1.wav)
+    trumpet_f3_loud_01.flac  (from 0.00 s, 3.11 s long, Sum_SHTrumpet_sus_F2_v3_rr1.wav)
+    trumpet_f5_loud_01.flac  (from 0.00 s, 3.11 s long, Sum_SHTrumpet_sus_F4_v3_rr1.wav)
+
+VSCO 2 Community Edition: Brass/Tuba/sus
+  Author:   Versilian Studios (Sam Gossner)
+  Original: https://github.com/sgossner/VSCO-2-CE
+  Licence:  CC0 1.0, per the LICENSE file of that repository
+  Fetched:  the same repository
+  Files:
+    tuba_as1_loud_01.flac  (from 0.00 s, 3.11 s long, Tuba3_sus_A#0_v3_rr1_Mid.wav)
+    tuba_as2_loud_01.flac  (from 0.00 s, 3.11 s long, Tuba3_sus_A#1_v3_rr1_Mid.wav)
+    tuba_ds2_loud_01.flac  (from 0.00 s, 2.42 s long, Tuba3_sus_D#1_v3_rr1_Mid.wav)
+    tuba_f2_loud_01.flac  (from 0.00 s, 2.40 s long, Tuba3_sus_F1_v3_rr1_Mid.wav)

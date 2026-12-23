@@ -1,0 +1,49 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: ruin-shed. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+rick-shed-demo3
+  Author:   alienistcog
+  Original: https://freesound.org/people/alienistcog/sounds/125733/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shed_wall_down_01.flac  (from 18.71 s, 2.30 s long)
+    shed_wall_down_02.flac  (from 103.55 s, 2.40 s long)
+    shed_wall_down_03.flac  (from 57.25 s, 0.60 s long)
+    shed_wall_down_04.flac  (from 40.32 s, 1.20 s long)
+    shed_wall_down_05.flac  (from 44.97 s, 1.10 s long)
+    shed_wall_down_06.flac  (from 79.21 s, 1.20 s long)
+    shed_wall_down_07.flac  (from 24.08 s, 0.90 s long)
+
+Wood panel board debris clatter dump
+  Author:   LampEight
+  Original: https://freesound.org/people/LampEight/sounds/400644/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    board_dump_01.flac  (from 0.13 s, 0.75 s long)
+    board_dump_02.flac  (from 0.97 s, 0.90 s long)
+    board_dump_03.flac  (from 2.24 s, 0.85 s long)
+    board_dump_04.flac  (from 3.42 s, 1.10 s long)
+    board_dump_05.flac  (from 4.93 s, 0.85 s long)
+    board_dump_06.flac  (from 7.76 s, 1.10 s long)
+    board_dump_07.flac  (from 8.95 s, 0.80 s long)
+    board_dump_08.flac  (from 13.99 s, 0.72 s long)
+    board_dump_09.flac  (from 17.52 s, 1.15 s long)
+    board_dump_10.flac  (from 18.74 s, 1.20 s long)
+
+Wood panel board debris clatter impact hard
+  Author:   LampEight
+  Original: https://freesound.org/people/LampEight/sounds/400642/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    board_slam_01.flac  (from 0.04 s, 1.00 s long)
+    board_slam_02.flac  (from 1.47 s, 1.30 s long)
+    board_slam_03.flac  (from 3.00 s, 0.70 s long)
+    board_slam_04.flac  (from 4.31 s, 1.10 s long)
+    board_slam_05.flac  (from 6.32 s, 1.10 s long)
+    board_slam_06.flac  (from 7.80 s, 0.58 s long)

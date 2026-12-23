@@ -1,0 +1,132 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-paper-cutter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Micro Pack - Paper Cutter: Cut Paper 1.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_01.flac  (from 0.04 s, 0.86 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_02.flac  (from 0.00 s, 0.90 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 3.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_03.flac  (from 0.00 s, 1.50 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 5.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_04.flac  (from 0.08 s, 1.22 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 6.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_05.flac  (from 0.03 s, 1.07 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 7.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_06.flac  (from 0.04 s, 1.11 s long)
+
+Micro Pack - Paper Cutter: Cut Paper 8.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    paper_trimmer_slice_07.flac  (from 0.07 s, 0.93 s long)
+
+Micro Pack - Paper Cutter: Lid Snap.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    trimmer_lid_snap_01.flac  (from 0.00 s, 0.28 s long)
+
+Micro Pack - Paper Cutter: Open Close.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    trimmer_lid_close_01.flac  (from 0.41 s, 0.33 s long)
+
+Micro Pack - Paper Cutter: Open Close 2.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    trimmer_lid_close_02.flac  (from 0.50 s, 0.42 s long)
+
+Micro Pack - Paper Cutter: Open Close 3.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    trimmer_lid_close_03.flac  (from 0.76 s, 0.44 s long)
+
+Micro Pack - Paper Cutter: Open Close 4.wav
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0, his readme: "These sounds are public domain (Creative Commons 0)"
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    trimmer_lid_close_04.flac  (from 0.98 s, 0.42 s long)
+
+Paper cutter-stereo
+  Author:   ashko
+  Original: https://freesound.org/people/ashko/sounds/351530/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    guillotine_slice_01.flac  (from 0.29 s, 0.70 s long)
+    guillotine_slice_02.flac  (from 2.39 s, 1.41 s long)
+
+Guillotine
+  Author:   lartti
+  Original: https://freesound.org/people/lartti/sounds/511931/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    guillotine_handle_01.flac  (from 0.08 s, 0.40 s long)
+    guillotine_slice_soft_01.flac  (from 0.83 s, 0.62 s long)
+    guillotine_slice_soft_02.flac  (from 1.60 s, 0.75 s long)
+
+Paper guillotine
+  Author:   paulocorona
+  Original: https://freesound.org/people/paulocorona/sounds/334995/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    guillotine_chop_01.flac  (from 4.24 s, 0.86 s long)
+    guillotine_chop_02.flac  (from 6.58 s, 0.54 s long)
+    guillotine_chop_03.flac  (from 7.98 s, 0.92 s long)
+    guillotine_chop_04.flac  (from 13.90 s, 0.80 s long)
+    guillotine_chop_05.flac  (from 15.72 s, 0.68 s long)

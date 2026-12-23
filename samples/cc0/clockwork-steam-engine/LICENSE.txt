@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-steam-engine. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+work of a large steam engine
+  Author:   blukotek
+  Original: https://freesound.org/people/blukotek/sounds/424942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    large_steam_engine_running_01.flac  (from 10.20 s, 10 s long)
+
+Running ship steam engine
+  Author:   derplayer
+  Original: https://freesound.org/people/derplayer/sounds/587171/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ship_steam_engine_running_01.flac  (from 0.03 s, 9.37 s long)
+
+steam engine loop
+  Author:   stib
+  Original: https://freesound.org/people/stib/sounds/487748/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_steam_engine_running_01.flac  (from 0.00 s, 8.5 s long)

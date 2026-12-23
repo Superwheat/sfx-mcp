@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-broom. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Broom 02
+  Author:   lyndseymel
+  Original: https://freesound.org/people/lyndseymel/sounds/241350/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    soft_broom_stroke_01.flac  (from 9.38 s, 0.67 s long)
+    soft_broom_stroke_02.flac  (from 10.13 s, 0.72 s long)
+    soft_broom_stroke_03.flac  (from 11.16 s, 0.79 s long)
+    soft_broom_stroke_04.flac  (from 8.55 s, 0.75 s long)
+    soft_broom_two_strokes_01.flac  (from 9.38 s, 1.54 s long)
+    soft_broom_two_strokes_02.flac  (from 10.13 s, 1.87 s long)
+
+Straw Broom Sweeping Gentle
+  Author:   esperri
+  Original: https://freesound.org/people/esperri/sounds/118975/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    straw_broom_strokes_01.flac  (from 0.10 s, 2.5 s long)
+    straw_broom_strokes_02.flac  (from 2.72 s, 1.73 s long)
+
+sweeping
+  Author:   cyoung510
+  Original: https://freesound.org/people/cyoung510/sounds/522330/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    push_broom_strokes_01.flac  (from 0.94 s, 1.76 s long)
+    push_broom_strokes_02.flac  (from 4.36 s, 2.09 s long)
+    push_broom_strokes_03.flac  (from 6.78 s, 1.92 s long)
+
+Pushbroom; sweeping 1-2
+  Author:   domrodrig
+  Original: https://freesound.org/people/domrodrig/sounds/119095/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_broom_stroke_01.flac  (from 4.14 s, 1.46 s long)
+    long_broom_stroke_02.flac  (from 1.72 s, 1.68 s long)

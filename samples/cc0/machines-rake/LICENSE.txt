@@ -1,0 +1,56 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-rake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+A rakeleaves
+  Author:   p1ckles28
+  Original: https://freesound.org/people/p1ckles28/sounds/506415/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    raking_leaves_stroke_01.flac  (from 24.19 s, 1.26 s long)
+    raking_leaves_stroke_02.flac  (from 25.75 s, 0.95 s long)
+    raking_leaves_stroke_03.flac  (from 27.05 s, 1.00 s long)
+    raking_leaves_stroke_04.flac  (from 28.38 s, 1.12 s long)
+    raking_leaves_stroke_05.flac  (from 29.98 s, 0.77 s long)
+    raking_leaves_stroke_06.flac  (from 31.20 s, 1.18 s long)
+    raking_leaves_stroke_07.flac  (from 32.50 s, 1.10 s long)
+    raking_leaves_stroke_10.flac  (from 36.03 s, 0.77 s long)
+    raking_leaves_stroke_12.flac  (from 39.44 s, 0.71 s long)
+
+02-1 Raking leafs
+  Author:   16GPanskaKomarkova_Marina
+  Original: https://freesound.org/people/16GPanskaKomarkova_Marina/sounds/496722/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    leaf_rake_stroke_01.flac  (from 3.90 s, 0.52 s long)
+    leaf_rake_stroke_02.flac  (from 4.44 s, 0.51 s long)
+    leaf_rake_stroke_03.flac  (from 4.98 s, 0.50 s long)
+    leaf_rake_stroke_05.flac  (from 6.90 s, 0.55 s long)
+    leaf_rake_stroke_06.flac  (from 8.08 s, 0.57 s long)
+    leaf_rake_stroke_09.flac  (from 10.84 s, 0.81 s long)
+    leaf_rake_stroke_10.flac  (from 11.77 s, 0.65 s long)
+    leaf_rake_stroke_11.flac  (from 13.26 s, 0.69 s long)
+    leaf_rake_stroke_13.flac  (from 15.55 s, 0.75 s long)
+    leaf_rake_stroke_15.flac  (from 17.75 s, 0.90 s long)
+    leaf_rake_stroke_16.flac  (from 25.94 s, 0.76 s long)
+    leaf_rake_stroke_17.flac  (from 28.25 s, 0.95 s long)
+
+raking leaves
+  Author:   15FPanskaNovakovaEliska
+  Original: https://freesound.org/people/15FPanskaNovakovaEliska/sounds/461859/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dry_leaves_raked_01.flac  (from 1.55 s, 1.40 s long)
+    dry_leaves_raked_02.flac  (from 2.95 s, 1.25 s long)
+    dry_leaves_raked_03.flac  (from 5.58 s, 1.37 s long)
+    dry_leaves_raked_04.flac  (from 8.62 s, 1.18 s long)
+    dry_leaves_raked_05.flac  (from 11.12 s, 1.33 s long)
+    dry_leaves_raked_06.flac  (from 12.50 s, 1.25 s long)
+    dry_leaves_raked_07.flac  (from 13.85 s, 1.25 s long)
+    dry_leaves_raked_08.flac  (from 16.90 s, 1.25 s long)
+    dry_leaves_raked_09.flac  (from 18.18 s, 1.42 s long)

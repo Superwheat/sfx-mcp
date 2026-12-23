@@ -1,0 +1,69 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: music-accordion. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, stereo mixed to mono, short fades at the cut points, some long held notes shortened inside their steady part, 10 ms digital dropouts in a few originals filled from the same ring next to them, one faint click in a piano ring and the crackle above 2.5 kHz in the tail of one deep bell taken out. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Accordion Major C
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560822/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_c_major_short_01.flac  (from 0.03 s, 0.24 s long)
+
+Accordion Major G
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560845/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_g_major_short_01.flac  (from 0.03 s, 0.29 s long)
+
+Accortion Major F
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560795/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_f_major_short_01.flac  (from 0.03 s, 0.29 s long)
+
+Accordion Minor A
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560821/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_a_minor_short_01.flac  (from 0.03 s, 0.24 s long)
+
+Accordion Bass Long C
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560792/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_bass_c_01.flac  (from 0.02 s, 3.07 s long)
+
+Accordion Keyboard Octave C4
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560818/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_c4_01.flac  (from 0.43 s, 0.63 s long)
+
+Accordion Keyboard Octave E4
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560860/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_e4_01.flac  (from 0.10 s, 0.63 s long)
+
+Accordion Keyboard Octave G4
+  Author:   Miles_Thompson
+  Original: https://freesound.org/people/Miles_Thompson/sounds/560831/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    accordion_g4_01.flac  (from 0.09 s, 0.67 s long)

@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-waterfall. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Kolvitsa Waterfall (Cherny Padun)
+  Author:   Walking.With.Microphones
+  Original: https://freesound.org/people/Walking.With.Microphones/sounds/556041/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_fall_1.flac  (from 83.50 s, 14.6 s long)
+
+Cascade
+  Author:   nome_diva
+  Original: https://freesound.org/people/nome_diva/sounds/585125/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    alpine_cascade_1.flac  (from 97.00 s, 14.6 s long)
+
+Ambiance Waterfall Loop 01
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/511078/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pool_fall_1.flac  (from 2.00 s, 14.6 s long)
+
+small waterfall bornholm hq
+  Author:   Petrosilia
+  Original: https://freesound.org/people/Petrosilia/sounds/592800/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    narrow_fall_1.flac  (from 19.50 s, 14.6 s long)

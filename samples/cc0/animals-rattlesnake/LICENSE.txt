@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: animals-rattlesnake. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, a constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+G12-26-Rattlesnake Rattle
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/437958/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rattle_01.flac  (from 8.78 s, 5.82 s long)
+    rattle_02.flac  (from 19.00 s, 5.80 s long)
+    rattle_03.flac  (from 33.00 s, 5.80 s long)
+
+G12-25-Rattlesnake Hiss
+  Author:   craigsmith
+  Original: https://freesound.org/people/craigsmith/sounds/437957/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hiss_strike_01.flac  (from 11.16 s, 2.29 s long)
+    hiss_strike_02.flac  (from 15.84 s, 0.78 s long)
+    hiss_strike_03.flac  (from 17.62 s, 0.98 s long)
+    hiss_strike_04.flac  (from 19.28 s, 1.02 s long)
+    hiss_strike_05.flac  (from 34.80 s, 0.95 s long)
+
+edited 3- rattlesnake
+  Author:   logee72
+  Original: https://freesound.org/people/logee72/sounds/559759/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dry_rattle_01.flac  (from 4.52 s, 1.95 s long)
+    dry_rattle_02.flac  (from 0.00 s, 2.00 s long)
+    dry_rattle_03.flac  (from 6.55 s, 0.71 s long)

@@ -1,0 +1,55 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: stone-strikes. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ricochet 1
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/394182/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    washer_ricochet_off_rock_01.flac  (from 0.04 s, 0.26 s long)
+
+Ricochet 2
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/394183/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    washer_ricochet_off_rock_02.flac  (from 0.15 s, 0.29 s long)
+
+Ricochet 3
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/394184/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    washer_ricochet_off_rock_03.flac  (from 0.00 s, 0.40 s long)
+
+Ricochet 4
+  Author:   saturdaysoundguy
+  Original: https://freesound.org/people/saturdaysoundguy/sounds/394187/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    washer_ricochet_off_rock_04.flac  (from 0.18 s, 0.42 s long)
+
+Foley Impact Stones Strong Debris Stereo DS
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/554148/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_impact_debris_01.flac  (from 0.00 s, 2.98 s long)
+    stone_impact_debris_02.flac  (from 4.00 s, 2.98 s long)
+    stone_impact_debris_03.flac  (from 7.99 s, 2.96 s long)
+
+Stone Impact Rubble Debris 4
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/569500/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stone_impact_rubble_01.flac  (from 0.00 s, 0.98 s long)

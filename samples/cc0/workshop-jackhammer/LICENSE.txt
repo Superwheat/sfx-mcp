@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-jackhammer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sound FX - Jackhammer
+  Author:   fauxpress
+  Original: https://freesound.org/people/fauxpress/sounds/42097/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    light_breaker_run_01.flac  (from 1.25 s, 6.6 s long)
+
+Jackhammer
+  Author:   mindgraveyard
+  Original: https://freesound.org/people/mindgraveyard/sounds/511509/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    road_breaker_run_01.flac  (from 22.70 s, 12.7 s long)
+
+Jackhammer
+  Author:   tosha73
+  Original: https://freesound.org/people/tosha73/sounds/495309/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    close_jackhammer_run_01.flac  (from 24.23 s, 5.85 s long)
+
+jackhammer nearby
+  Author:   cognito perceptu
+  Original: https://freesound.org/people/cognito%20perceptu/sounds/98223/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    asphalt_jackhammer_run_01.flac  (from 10.45 s, 5.3 s long)
+    asphalt_jackhammer_burst_01.flac  (from 27.05 s, 2.6 s long)

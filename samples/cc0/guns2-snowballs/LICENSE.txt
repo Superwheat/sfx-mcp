@@ -1,0 +1,75 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-snowballs. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+JM IMPACT 01a - Snow on cement.
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien Matthey/sounds/167076/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_on_cement_01.flac  (from 0.00 s, 1.42 s long)
+
+JM IMPACT 01c - Snow on cement.
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien Matthey/sounds/167080/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_on_cement_02.flac  (from 0.00 s, 0.84 s long)
+
+JM IMPACT 01b - Snow on cement.
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien Matthey/sounds/167081/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_on_concrete_01.flac  (from 0.02 s, 1.10 s long)
+
+sfx snowball hit-01.
+  Author:   bajko
+  Original: https://freesound.org/people/bajko/sounds/378057/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_hit_01.flac  (from 0.06 s, 1.05 s long)
+
+sfx snowball hit-03.
+  Author:   bajko
+  Original: https://freesound.org/people/bajko/sounds/378058/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_hit_02.flac  (from 0.02 s, 0.81 s long)
+
+sfx snowball hit-02.
+  Author:   bajko
+  Original: https://freesound.org/people/bajko/sounds/378059/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_hit_03.flac  (from 0.04 s, 0.77 s long)
+
+harpoon stabbing through snow and ice various.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450846/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    harpoon_into_snow_01.flac  (from 3.69 s, 0.67 s long)
+    harpoon_into_snow_02.flac  (from 4.38 s, 0.34 s long)
+    harpoon_into_snow_03.flac  (from 5.24 s, 0.29 s long)
+    harpoon_into_snow_04.flac  (from 6.11 s, 0.29 s long)
+    harpoon_into_snow_05.flac  (from 7.87 s, 0.50 s long)
+    harpoon_into_snow_short_01.flac  (from 0.10 s, 0.16 s long)
+    harpoon_into_snow_short_02.flac  (from 1.27 s, 0.16 s long)
+
+Snowball Smash 2.
+  Author:   Bricklover
+  Original: https://freesound.org/people/Bricklover/sounds/560962/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    snowball_smash_01.flac  (from 0.21 s, 0.25 s long)

@@ -1,0 +1,25 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: water-bubbles. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC; takes over 8 s are dithered to 16 bits of detail (quiet ones 18) to save space.
+
+Air bubbles underwater, recorded from surface, gurgle, released from a hollow pot
+  Author:   breiti
+  Original: https://freesound.org/people/breiti/sounds/585259/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    air_burst_1.flac  (from 6.88 s, 2.02 s long)
+    air_burst_2.flac  (from 35.65 s, 1.75 s long)
+    air_burst_3.flac  (from 82.50 s, 1.6 s long)
+    air_burst_4.flac  (from 120.05 s, 0.9 s long)
+    air_burst_5.flac  (from 44.30 s, 2.3 s long)
+    air_gurgle_1.flac  (from 1.42 s, 2.58 s long)
+    air_gurgle_2.flac  (from 84.70 s, 3.2 s long)
+    air_gurgle_3.flac  (from 53.10 s, 2.9 s long)
+    air_gurgle_4.flac  (from 71.80 s, 3.8 s long)
+    air_rise_1.flac  (from 9.75 s, 1.85 s long)
+    air_rise_2.flac  (from 16.70 s, 1.8 s long)
+    air_rise_3.flac  (from 47.30 s, 2.0 s long)
+    air_rise_4.flac  (from 57.50 s, 1.9 s long)

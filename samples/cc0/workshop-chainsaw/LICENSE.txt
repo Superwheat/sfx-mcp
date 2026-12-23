@@ -1,0 +1,94 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-chainsaw. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Chainsaw - Pull to Start and Run
+  Author:   Stefan021
+  Original: https://freesound.org/people/Stefan021/sounds/431742/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_pull_start_01.flac  (from 0.00 s, 2.44 s long)
+
+Chainsaw - Idle with Revs
+  Author:   Stefan021
+  Original: https://freesound.org/people/Stefan021/sounds/431738/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_warm_start_01.flac  (from 0.45 s, 2.16 s long)
+    chainsaw_idle_01.flac  (from 1.50 s, 7.3 s long)
+    chainsaw_idle_02.flac  (from 17.60 s, 9.5 s long)
+    chainsaw_short_rev_01.flac  (from 42.70 s, 2.3 s long)
+    chainsaw_short_rev_02.flac  (from 44.70 s, 2.5 s long)
+    chainsaw_short_rev_03.flac  (from 47.10 s, 2.5 s long)
+    chainsaw_rev_settle_01.flac  (from 14.85 s, 2.55 s long)
+
+Chainsaw Cut
+  Author:   Stefan021
+  Original: https://freesound.org/people/Stefan021/sounds/431739/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_start_into_cut_01.flac  (from 0.00 s, 2.62 s long)
+    chainsaw_cut_log_run_01.flac  (from 3.75 s, 7.24 s long)
+    chainsaw_cut_log_end_01.flac  (from 21.10 s, 2.87 s long)
+
+ChainsawSounds EngineStartEnd 4824
+  Author:   pppBala
+  Original: https://freesound.org/people/pppBala/sounds/512875/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    forest_chainsaw_pull_start_01.flac  (from 12.81 s, 4.99 s long)
+    forest_chainsaw_idle_01.flac  (from 20.25 s, 12.75 s long)
+    chainsaw_failed_pull_01.flac  (from 40.30 s, 0.8 s long)
+    chainsaw_failed_pull_02.flac  (from 41.20 s, 0.85 s long)
+    chainsaw_failed_pull_03.flac  (from 42.23 s, 0.82 s long)
+    chainsaw_failed_pull_04.flac  (from 43.13 s, 0.83 s long)
+    chainsaw_failed_pull_05.flac  (from 46.80 s, 0.9 s long)
+
+Chainsaw - Start Cut and Idle
+  Author:   Stefan021
+  Original: https://freesound.org/people/Stefan021/sounds/431741/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_yard_start_cut_01.flac  (from 0.15 s, 4.76 s long)
+    chainsaw_yard_cut_run_01.flac  (from 6.75 s, 5.66 s long)
+    chainsaw_yard_cut_end_01.flac  (from 26.15 s, 3.18 s long)
+
+Chainsaw
+  Author:   AugustSandberg
+  Original: https://freesound.org/people/AugustSandberg/sounds/508846/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_two_stroke_start_01.flac  (from 1.15 s, 2.6 s long)
+
+Exterior Chainsaw Idle
+  Author:   DJillcom
+  Original: https://freesound.org/people/DJillcom/sounds/157610/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_exterior_idle_01.flac  (from 0.00 s, 7.25 s long)
+
+chainsaw saw through wood incrementally close short many revs good detail
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451957/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_bite_wood_02.flac  (from 14.20 s, 6 s long)
+
+chainsaw start
+  Author:   Jedo
+  Original: https://freesound.org/people/Jedo/sounds/396463/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    chainsaw_cold_start_01.flac  (from 4.60 s, 4.8 s long)
+    chainsaw_cold_idle_01.flac  (from 8.60 s, 7.2 s long)

@@ -1,0 +1,39 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-chip-bag. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cu chip bag rip open (file 0768)
+  Author:   The Designer's Choice, Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/details/designers-choice-complete (lossless FLAC)
+  Files:
+    bag_rip_01.flac  (from 0.90 s, 1.08 s long)
+    bag_whole_01.flac  (from 0.00 s, 1.98 s long)
+
+Opening a bag of crisps and eating them
+  Author:   Caitlin_100
+  Original: https://freesound.org/people/Caitlin_100/sounds/365554/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    crisps_bag_01.flac  (from 0.17 s, 2.58 s long)
+    crisps_bag_02.flac  (from 3.42 s, 2.03 s long)
+
+Crinkle Plastic 3 (BB_Retail Therapy Sample Pack)
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    stiff_plastic_01.flac  (from 0.00 s, 1.90 s long)
+
+Crinkle Plastic 4 (BB_Retail Therapy Sample Pack)
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0
+  Fetched:  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Files:
+    stiff_plastic_02.flac  (from 0.06 s, 1.44 s long)

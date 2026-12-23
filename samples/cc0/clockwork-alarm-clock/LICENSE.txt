@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-alarm-clock. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+alarmClock-bell-ringing-clear-windingDown-000212 0029S3 D 095-099 031-042
+  Author:   Gerent
+  Original: https://freesound.org/people/Gerent/sounds/558727/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    twin_bell_alarm_ring_01.flac  (from 0.77 s, 4 s long)
+    twin_bell_alarm_ring_end_01.flac  (from 9.50 s, 5.5 s long)
+
+alarm clock
+  Author:   xyzr_kx
+  Original: https://freesound.org/people/xyzr_kx/sounds/14262/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brass_alarm_ring_01.flac  (from 0.10 s, 5.2 s long)
+
+2018 07 alarm clock
+  Author:   arseniiv
+  Original: https://freesound.org/people/arseniiv/sounds/459701/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loud_alarm_ring_01.flac  (from 0.63 s, 4 s long)
+    loud_alarm_ring_end_01.flac  (from 18.00 s, 3.6 s long)
+
+Alarm clock ring
+  Author:   naturenotesuk
+  Original: https://freesound.org/people/naturenotesuk/sounds/432063/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_alarm_ring_01.flac  (from 0.77 s, 4 s long)
+    old_alarm_ring_end_01.flac  (from 18.60 s, 3.4 s long)

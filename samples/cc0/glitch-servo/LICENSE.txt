@@ -1,0 +1,28 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-servo. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, stereo mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+Robotics
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/209017/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lens_servo_01.flac  (from 0.60 s, 0.52 s long)
+    lens_servo_02.flac  (from 1.95 s, 0.47 s long)
+    lens_servo_03.flac  (from 3.30 s, 0.52 s long)
+    lens_servo_04.flac  (from 4.74 s, 0.42 s long)
+    lens_servo_05.flac  (from 6.00 s, 0.42 s long)
+    lens_servo_06.flac  (from 7.18 s, 0.5 s long)
+    lens_servo_07.flac  (from 7.84 s, 0.4 s long)
+    lens_servo_08.flac  (from 8.40 s, 0.34 s long)
+    lens_servo_09.flac  (from 8.78 s, 0.36 s long)
+    lens_servo_10.flac  (from 9.24 s, 0.44 s long)
+    lens_servo_11.flac  (from 9.88 s, 0.24 s long)
+    lens_servo_12.flac  (from 10.70 s, 0.48 s long)
+    lens_servo_13.flac  (from 11.32 s, 0.28 s long)
+    lens_servo_14.flac  (from 11.66 s, 0.24 s long)
+    lens_servo_15.flac  (from 12.55 s, 0.4 s long)
+    lens_servo_16.flac  (from 13.04 s, 0.3 s long)

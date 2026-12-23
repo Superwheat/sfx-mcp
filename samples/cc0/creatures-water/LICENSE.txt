@@ -1,0 +1,60 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: creatures-water. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Splashes1v
+  Author:   AlanCat
+  Original: https://freesound.org/people/AlanCat/sounds/376198/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_splash_01.flac  (from 4.53 s, 2.07 s long)
+    rock_splash_02.flac  (from 7.88 s, 1.62 s long)
+    rock_splash_03.flac  (from 10.85 s, 1.55 s long)
+    rock_splash_04.flac  (from 14.62 s, 1.48 s long)
+    rock_splash_05.flac  (from 17.93 s, 1.52 s long)
+    rock_splash_06.flac  (from 20.30 s, 1.60 s long)
+    rock_splash_07.flac  (from 31.45 s, 1.35 s long)
+    rock_splash_08.flac  (from 35.10 s, 1.90 s long)
+    rock_splash_09.flac  (from 39.06 s, 1.24 s long)
+    rock_splash_10.flac  (from 42.28 s, 1.32 s long)
+    rock_splash_11.flac  (from 44.55 s, 1.15 s long)
+    rock_splash_12.flac  (from 46.23 s, 1.37 s long)
+
+Rock Splash
+  Author:   Fission9
+  Original: https://freesound.org/people/Fission9/sounds/583348/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_rock_splash.flac  (from 0.25 s, 2.45 s long)
+
+Water Splosh
+  Author:   benj500
+  Original: https://freesound.org/people/benj500/sounds/545823/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    river_splosh.flac  (from 0.14 s, 1.91 s long)
+
+Water Splash in Lake 05
+  Author:   vero.marengere
+  Original: https://freesound.org/people/vero.marengere/sounds/524524/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lake_splash_01.flac  (from 0.34 s, 0.96 s long)
+    lake_splash_02.flac  (from 3.35 s, 1.05 s long)
+    lake_splash_03.flac  (from 5.70 s, 1.00 s long)
+    lake_splash_04.flac  (from 7.76 s, 0.99 s long)
+    lake_splash_05.flac  (from 10.29 s, 1.01 s long)
+
+Water splash, emptying a bucket 6
+  Author:   wormer2
+  Original: https://freesound.org/people/wormer2/sounds/417752/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bucket_emptied.flac  (from 0.21 s, 2.54 s long)

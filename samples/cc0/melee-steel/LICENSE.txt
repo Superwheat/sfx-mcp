@@ -1,0 +1,88 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: melee-steel. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, DC offset removed, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Iron Hits
+  Author:   Mrthenoronha
+  Original: https://freesound.org/people/Mrthenoronha/sounds/371353/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    iron_pipe_hit_01.flac  (from 0.00 s, 0.57 s long)
+    iron_pipe_hit_02.flac  (from 0.58 s, 0.62 s long)
+    iron_pipe_hit_03.flac  (from 1.21 s, 0.6 s long)
+    iron_pipe_hit_04.flac  (from 1.81 s, 0.57 s long)
+    iron_pipe_hit_05.flac  (from 2.38 s, 0.49 s long)
+    iron_pipe_hit_06.flac  (from 2.88 s, 0.52 s long)
+
+anvil1
+  Author:   andrescompovigo
+  Original: https://freesound.org/people/andrescompovigo/sounds/219627/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_on_solid_iron_01.flac  (from 0.37 s, 1.8 s long)
+    hammer_on_solid_iron_02.flac  (from 2.80 s, 1.8 s long)
+    hammer_on_solid_iron_03.flac  (from 5.16 s, 1.8 s long)
+
+big wrench 12
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/627941/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_wrench_hit_01.flac  (from 0.00 s, 0.12 s long)
+
+hammer vs hammer 1
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625009/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_on_hammer_01.flac  (from 0.00 s, 0.25 s long)
+
+hammer vs hammer 3
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625006/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_on_hammer_02.flac  (from 0.00 s, 0.25 s long)
+
+hammer vs hammer 4
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/625013/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_on_hammer_03.flac  (from 0.00 s, 0.25 s long)
+
+big wrench 14
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/627947/ (account since removed)
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_wrench_hit_02.flac  (from 0.00 s, 0.25 s long)
+
+metal hammer clink
+  Author:   Pagey1969
+  Original: https://freesound.org/people/Pagey1969/sounds/566041/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_on_steel_bar_01.flac  (from 2.43 s, 0.57 s long)
+    hammer_on_steel_bar_02.flac  (from 3.35 s, 0.55 s long)
+    hammer_on_steel_bar_03.flac  (from 9.09 s, 0.61 s long)
+    hammer_on_steel_bar_04.flac  (from 11.13 s, 0.67 s long)
+    hammer_on_steel_bar_05.flac  (from 12.16 s, 0.64 s long)
+
+Metal Hit Clang
+  Author:   dslrguide
+  Original: https://freesound.org/people/dslrguide/sounds/321481/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    axe_hits_rusty_steel_01.flac  (from 0.03 s, 0.47 s long)

@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-flag. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+flag flap 1.
+  Author:   RichieMcMullen
+  Original: https://freesound.org/people/RichieMcMullen/sounds/386794/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flag_flaps_01.flac  (from 0.00 s, 3.80 s long)
+
+Tent Fabric Blow in Heavy Wind.
+  Author:   bmacphail
+  Original: https://freesound.org/people/bmacphail/sounds/569539/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wind_flap_01.flac  (from 17.20 s, 9.80 s long)
+    wind_flap_02.flac  (from 3.20 s, 10.00 s long)
+    wind_flap_03.flac  (from 48.00 s, 10.00 s long)
+
+A flag flapping in the wind in the small town of Twentynine Palms (Mojave Desert, California).
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/171405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flag_on_mast_01.flac  (from 17.40 s, 10.00 s long)
+    flag_on_mast_02.flac  (from 65.30 s, 10.00 s long)
+
+Waving Flag.
+  Author:   Chelly01
+  Original: https://freesound.org/people/Chelly01/sounds/541088/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fast_flutter_01.flac  (from 28.30 s, 5.75 s long)
+
+flag flap 4.
+  Author:   RichieMcMullen
+  Original: https://freesound.org/people/RichieMcMullen/sounds/386795/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flag_in_gusts_01.flac  (from 0.00 s, 8.65 s long)

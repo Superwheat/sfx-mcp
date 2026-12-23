@@ -1,0 +1,63 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-cowbell. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cowbell 03
+  Author:   Manjushri
+  Original: https://freesound.org/people/Manjushri/sounds/210101/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    cowbell_01.flac  (from 47.49 s, 0.81 s long)
+    cowbell_02.flac  (from 7.39 s, 0.51 s long)
+    cowbell_03.flac  (from 23.49 s, 0.46 s long)
+
+Cowbell OS 5
+  Author:   timgormly
+  Original: https://freesound.org/people/timgormly/sounds/159765/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dry_cowbell_01.flac  (from 0.00 s, 0.30 s long)
+
+Cowbell
+  Author:   HUMANOISEMAKER
+  Original: https://freesound.org/people/HUMANOISEMAKER/sounds/148931/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    tuned_cowbell_01.flac  (from 0.00 s, 0.37 s long)
+
+Cowbell - Single 02
+  Author:   RP1312
+  Original: https://freesound.org/people/RP1312/sounds/350710/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    ringing_cowbell_01.flac  (from 0.11 s, 1.59 s long)
+
+Cowbell (cowbell ff 1
+  Author:   Samulis
+  Original: https://freesound.org/people/Samulis/sounds/375612/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    orchestra_cowbell_01.flac  (from 0.00 s, 0.90 s long)
+
+Cowbell
+  Author:   Neotone
+  Original: https://freesound.org/people/Neotone/sounds/75338/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    loud_cowbell_01.flac  (from 0.00 s, 0.35 s long)
+
+LP Cowbell
+  Author:   Mozaic
+  Original: https://freesound.org/people/Mozaic/sounds/319149/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    low_cowbell_01.flac  (from 0.47 s, 0.48 s long)

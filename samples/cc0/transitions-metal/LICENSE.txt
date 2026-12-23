@@ -1,0 +1,72 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: transitions-metal. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, mixed to mono, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sword Sheath
+  Author:   lucabia
+  Original: https://freesound.org/people/lucabia/sounds/276873/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sword_sheath_01.flac  (from 0.64 s, 0.85 s long)
+    sword_sheath_02.flac  (from 2.20 s, 0.8 s long)
+    sword_sheath_03.flac  (from 3.07 s, 0.85 s long)
+
+Union Sword Sheath 1
+  Author:   mooseranger
+  Original: https://freesound.org/people/mooseranger/sounds/170712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sabre_sheath_01.flac  (from 3.85 s, 1.1 s long)
+
+Sharpening Knife 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/522161/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_sharpen_01.flac  (from 9.22 s, 0.5 s long)
+    knife_sharpen_02.flac  (from 17.46 s, 0.45 s long)
+
+Knife Sharpen - Steel
+  Author:   MWsfx
+  Original: https://freesound.org/people/MWsfx/sounds/574157/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_on_steel_01.flac  (from 1.40 s, 0.7 s long)
+    knife_on_steel_02.flac  (from 2.46 s, 0.7 s long)
+    knife_on_steel_03.flac  (from 3.63 s, 0.7 s long)
+    knife_on_steel_04.flac  (from 5.77 s, 0.8 s long)
+
+venetian blinds pull down quick various metal rattle
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/450040/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    venetian_blind_drop_01.flac  (from 0.00 s, 0.7 s long)
+    venetian_blind_drop_02.flac  (from 0.97 s, 0.78 s long)
+    venetian_blind_drop_03.flac  (from 1.87 s, 0.7 s long)
+    venetian_blind_drop_04.flac  (from 2.64 s, 0.52 s long)
+
+Foley TapeMeasure SlideSnap
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/523278/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tape_measure_retract_01.flac  (from 0.49 s, 0.65 s long)
+    tape_measure_retract_02.flac  (from 16.30 s, 0.5 s long)
+    tape_measure_retract_03.flac  (from 19.14 s, 0.5 s long)
+
+Tape Measure Retracting
+  Author:   kmyers1316
+  Original: https://freesound.org/people/kmyers1316/sounds/344596/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tape_measure_retract_04.flac  (from 1.66 s, 0.76 s long)

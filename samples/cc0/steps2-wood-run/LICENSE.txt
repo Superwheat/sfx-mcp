@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steps2-wood-run. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+wood 17c boots run
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/273399/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    boot_run_wood_01.flac  (from 2.58 s, 0.23 s long)
+    boot_run_wood_02.flac  (from 3.30 s, 0.23 s long)
+    boot_run_wood_03.flac  (from 4.77 s, 0.34 s long)
+    boot_run_wood_04.flac  (from 5.13 s, 0.34 s long)
+    boot_run_wood_05.flac  (from 6.23 s, 0.25 s long)
+    boot_run_wood_06.flac  (from 6.96 s, 0.24 s long)
+    boot_run_wood_07.flac  (from 7.71 s, 0.25 s long)
+    boot_run_wood_08.flac  (from 8.46 s, 0.26 s long)
+    boot_run_wood_09.flac  (from 9.61 s, 0.21 s long)
+    boot_run_wood_10.flac  (from 13.07 s, 0.26 s long)
+    boot_run_wood_11.flac  (from 13.85 s, 0.24 s long)
+    boot_run_wood_12.flac  (from 14.62 s, 0.29 s long)
+    boot_run_wood_13.flac  (from 2.21 s, 0.24 s long)
+
+wood 15c darkshoes run
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/273403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leather_shoe_run_wood_01.flac  (from 1.27 s, 0.21 s long)
+    leather_shoe_run_wood_02.flac  (from 4.29 s, 0.23 s long)
+    leather_shoe_run_wood_03.flac  (from 6.92 s, 0.26 s long)
+    leather_shoe_run_wood_04.flac  (from 14.51 s, 0.24 s long)
+    leather_shoe_run_wood_05.flac  (from 14.93 s, 0.21 s long)
+    leather_shoe_run_wood_06.flac  (from 14.08 s, 0.24 s long)
+    leather_shoe_run_wood_07.flac  (from 9.43 s, 0.24 s long)
+    leather_shoe_run_wood_08.flac  (from 17.57 s, 0.35 s long)
+    leather_shoe_run_wood_09.flac  (from 6.05 s, 0.24 s long)
+    leather_shoe_run_wood_10.flac  (from 10.29 s, 0.24 s long)
+
+wood 13c sportshoes run
+  Author:   sturmankin
+  Original: https://freesound.org/people/sturmankin/sounds/273401/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sport_shoe_run_wood_01.flac  (from 1.67 s, 0.21 s long)
+    sport_shoe_run_wood_02.flac  (from 2.72 s, 0.20 s long)
+    sport_shoe_run_wood_03.flac  (from 3.79 s, 0.34 s long)
+    sport_shoe_run_wood_04.flac  (from 5.64 s, 0.34 s long)
+    sport_shoe_run_wood_05.flac  (from 8.67 s, 0.22 s long)
+    sport_shoe_run_wood_06.flac  (from 10.18 s, 0.24 s long)
+    sport_shoe_run_wood_07.flac  (from 10.55 s, 0.24 s long)
+    sport_shoe_run_wood_08.flac  (from 10.94 s, 0.24 s long)
+    sport_shoe_run_wood_09.flac  (from 12.09 s, 0.27 s long)
+    sport_shoe_run_wood_10.flac  (from 13.23 s, 0.25 s long)
+    sport_shoe_run_wood_11.flac  (from 13.61 s, 0.26 s long)
+    sport_shoe_run_wood_12.flac  (from 18.05 s, 0.34 s long)

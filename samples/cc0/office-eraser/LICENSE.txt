@@ -1,0 +1,26 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-eraser. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Eraser
+  Author:   VithorMoraes
+  Original: https://freesound.org/people/VithorMoraes/sounds/391347/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eraser_strokes_slow_01.flac  (from 1.19 s, 1.71 s long)
+    eraser_strokes_slow_02.flac  (from 8.34 s, 3.16 s long)
+    eraser_strokes_01.flac  (from 3.50 s, 2.10 s long)
+    eraser_strokes_02.flac  (from 5.70 s, 2.50 s long)
+    eraser_strokes_fast_01.flac  (from 14.85 s, 2.55 s long)
+    eraser_strokes_fast_02.flac  (from 17.30 s, 2.70 s long)
+
+STE-001 eraser
+  Author:   sseletskyy
+  Original: https://freesound.org/people/sseletskyy/sounds/180436/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eraser_pencil_line_01.flac  (from 7.50 s, 1.80 s long)

@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-concrete-mixer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Concrete Mixer
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/464647/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    mixer_drum_turns_01.flac  (from 13.56 s, 9.28 s long)
+
+Cement Mixer, Tip and Clean
+  Author:   SampleDiaries
+  Original: https://freesound.org/people/SampleDiaries/sounds/449122/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    cement_mixer_turning_01.flac  (from 4.66 s, 9.20 s long)
+
+cement mixer small empty turning with horrible grinding metal friction on and offmic1 from side
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/407294/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    small_mixer_grinds_01.flac  (from 9.91 s, 9.85 s long)

@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-toilet-seat. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+The Designer's Choice: cu toilet seat lid lift open close
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    seat_down_01.flac  (from 0.02 s, 0.78 s long)
+    seat_down_02.flac  (from 2.26 s, 0.72 s long)
+    seat_down_03.flac  (from 4.18 s, 0.8 s long)
+    seat_down_04.flac  (from 5.92 s, 0.74 s long)
+    seat_down_05.flac  (from 7.96 s, 0.66 s long)
+    seat_down_06.flac  (from 9.95 s, 0.71 s long)
+    seat_down_07.flac  (from 13.95 s, 0.65 s long)
+
+Toilet Seat
+  Author:   mincedbeats
+  Original: https://freesound.org/people/mincedbeats/sounds/593991/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lid_and_seat_down_01.flac  (from 0.05 s, 0.8 s long)
+    lid_down_01.flac  (from 1.78 s, 0.77 s long)
+
+Plastic Toilet Cover & Seat Raise
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/322396/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    seat_raised_01.flac  (from 0.02 s, 0.58 s long)
+
+newport-toilet-seat
+  Author:   alienistcog
+  Original: https://freesound.org/people/alienistcog/sounds/124989/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hotel_seat_slam_01.flac  (from 0.04 s, 0.71 s long)
+    hotel_seat_slam_02.flac  (from 2.38 s, 0.62 s long)
+    hotel_seat_slam_03.flac  (from 5.12 s, 0.68 s long)

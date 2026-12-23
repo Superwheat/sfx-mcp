@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-can-opener. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Victoria Boche-Mus152-Foley-Can opener
+  Author:   bochevictoria007
+  Original: https://freesound.org/people/bochevictoria007/sounds/539290/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    can_opener_crank_01.flac  (from 0.18 s, 3.28 s long)
+
+Can Opener
+  Author:   weyhingj
+  Original: https://freesound.org/people/weyhingj/sounds/144059/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    can_opener_bite_01.flac  (from 5.44 s, 0.36 s long)
+
+The Designer's Choice: cu can opener manuel opening can
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    can_opener_manual_01.flac  (from 1.90 s, 2.17 s long)
+    can_opener_pop_01.flac  (from 5.22 s, 0.4 s long)
+
+006 - Opening a can with a canopener
+  Author:   Soundeffects4You
+  Original: https://freesound.org/people/Soundeffects4You/sounds/217712/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    can_opener_pierce_01.flac  (from 5.91 s, 0.69 s long)
+    can_opener_twist_01.flac  (from 8.38 s, 0.62 s long)
+    can_opener_twist_02.flac  (from 9.40 s, 0.58 s long)
+    can_opener_twist_03.flac  (from 10.45 s, 0.6 s long)
+    can_opener_twist_04.flac  (from 11.57 s, 0.48 s long)

@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-newspaper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+newspaper open
+  Author:   rambler52
+  Original: https://freesound.org/people/rambler52/sounds/332105/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    newspaper_open_01.flac  (from 0.11 s, 1.49 s long)
+
+newspaper close
+  Author:   rambler52
+  Original: https://freesound.org/people/rambler52/sounds/332108/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    newspaper_close_01.flac  (from 0.10 s, 1.59 s long)
+
+Unfolding a newspaper
+  Author:   carroll27
+  Original: https://freesound.org/people/carroll27/sounds/151913/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    newspaper_unfold_01.flac  (from 0.20 s, 1.95 s long)

@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/metal-impact-sounds
+Author: Brian MacIntosh
+License: Creative Commons Zero (CC0 1.0) — public domain dedication
+Downloaded: 2026-09-25 from https://opengameart.org/sites/default/files/bing1.wav , https://opengameart.org/sites/default/files/bong1.wav , https://opengameart.org/sites/default/files/clink1_0.wav , https://opengameart.org/sites/default/files/clink2.wav , https://opengameart.org/sites/default/files/clink3.wav , https://opengameart.org/sites/default/files/thud2.wav , https://opengameart.org/sites/default/files/thud3.wav

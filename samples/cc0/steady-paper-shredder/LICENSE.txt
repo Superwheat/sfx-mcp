@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-paper-shredder. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Paper Shredder
+  Author:   aunrea
+  Original: https://freesound.org/people/aunrea/sounds/495666/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shredder_a_01.flac  (from 0.65 s, 5.60 s long)
+
+Paper shredder
+  Author:   giddster
+  Original: https://freesound.org/people/giddster/sounds/360488/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shredder_feeding_01.flac  (from 8.80 s, 6.20 s long)
+
+shredding a check
+  Author:   itinerantmonk108
+  Original: https://freesound.org/people/itinerantmonk108/sounds/557562/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shredder_check_01.flac  (from 0.80 s, 5.05 s long)

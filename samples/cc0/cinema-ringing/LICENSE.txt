@@ -1,0 +1,30 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: cinema-ringing. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: the steady tone of the feedback cut out, level evened out, held on one pitch so that it loops every 4.5 s without a seam. laptop_whistle_ring_02 is also three semitones lower.
+
+Microphone feedback dry
+  Author:   s9menine
+  Original: https://freesound.org/people/s9menine/sounds/443023/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steady_feedback_ring_01.flac  (from 15.35 s)
+
+Microphone feedback
+  Author:   JavierSerrat
+  Original: https://freesound.org/people/JavierSerrat/sounds/470111/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sm58_feedback_ring_01.flac  (from 19.05 s)
+
+mic feedback blue snowflake 1
+  Author:   strangehorizon
+  Original: https://freesound.org/people/strangehorizon/sounds/622279/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    laptop_whistle_ring_01.flac  (from 12.95 s)
+    laptop_whistle_ring_02.flac  (from 13.00 s)

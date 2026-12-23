@@ -1,0 +1,124 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-pain. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+AS062125 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622359/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_b_pain_02.flac  (from 8.25 s, 0.48 s long)
+
+AS028438 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/621892/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_e_pain_01.flac  (from 2.61 s, 0.47 s long)
+    man_e_pain_02.flac  (from 3.84 s, 0.35 s long)
+    man_e_pain_03.flac  (from 1.62 s, 0.42 s long)
+
+AS012949 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/568668/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_f_pain_01.flac  (from 2.07 s, 0.71 s long)
+    man_f_pain_02.flac  (from 3.72 s, 0.28 s long)
+    man_f_pain_03.flac  (from 12.55 s, 0.32 s long)
+    man_f_pain_04.flac  (from 4.50 s, 0.26 s long)
+    man_f_pain_05.flac  (from 15.34 s, 0.35 s long)
+
+AS016231 Pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/558518/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_d_pain_01.flac  (from 18.49 s, 0.44 s long)
+
+Injured Grunts
+  Author:   trettfilms
+  Original: https://freesound.org/people/trettfilms/sounds/128227/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_j_pain_01.flac  (from 0.05 s, 0.39 s long)
+    man_j_pain_02.flac  (from 1.20 s, 0.54 s long)
+
+Voice AdultMale PainGrunts 19
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/547191/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_i_pain_01.flac  (from 0.01 s, 0.27 s long)
+
+Voice AdultMale PainGrunts 16
+  Author:   MrFossy
+  Original: https://freesound.org/people/MrFossy/sounds/547199/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_i_pain_02.flac  (from 0.01 s, 0.33 s long)
+
+Groans and Screams
+  Author:   waxsocks
+  Original: https://freesound.org/people/waxsocks/sounds/255322/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_q1_pain_01.flac  (from 27.05 s, 0.36 s long)
+    man_q1_pain_02.flac  (from 29.66 s, 0.31 s long)
+
+AS000834 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/559640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_a_pain_01.flac  (from 5.72 s, 0.33 s long)
+
+AS086508 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/568719/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_e_pain_01.flac  (from 11.80 s, 0.22 s long)
+    woman_e_pain_02.flac  (from 17.70 s, 0.39 s long)
+    woman_e_pain_03.flac  (from 14.27 s, 0.48 s long)
+    woman_e_pain_04.flac  (from 3.45 s, 0.26 s long)
+    woman_e_pain_05.flac  (from 13.28 s, 0.36 s long)
+    woman_e_pain_06.flac  (from 2.49 s, 0.29 s long)
+
+AS092866 pain
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/572041/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_f_pain_01.flac  (from 9.13 s, 0.18 s long)
+    woman_f_pain_02.flac  (from 1.29 s, 0.19 s long)
+
+Girl Taking Damage
+  Author:   MadamVicious
+  Original: https://freesound.org/people/MadamVicious/sounds/218190/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_p_pain_01.flac  (from 12.99 s, 0.34 s long)
+    woman_p_pain_02.flac  (from 6.68 s, 0.40 s long)
+
+female-hurt
+  Author:   birdOfTheNorth
+  Original: https://freesound.org/people/birdOfTheNorth/sounds/577968/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_q_pain_01.flac  (from 0.08 s, 0.26 s long)

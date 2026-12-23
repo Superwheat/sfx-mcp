@@ -1,0 +1,40 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-angle-grinder. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+9in Angle Grinder grinding
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/516592/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    big_angle_grinder_cut_01.flac  (from 6.20 s, 2.45 s long)
+    big_angle_grinder_cut_off_01.flac  (from 15.25 s, 2.15 s long)
+
+angle grinder, big (230), Flex, grinding metal, close up, various moves
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/512991/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    flex_angle_grinder_start_01.flac  (from 2.05 s, 1.93 s long)
+    flex_angle_grinder_grind_01.flac  (from 29.65 s, 6.1 s long)
+
+Angle Grinder On Metal (2)
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/501172/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    angle_grinder_metal_bar_run_01.flac  (from 9.55 s, 8.51 s long)
+
+Angle Grinder
+  Author:   timrumboll
+  Original: https://freesound.org/people/timrumboll/sounds/402928/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    angle_grinder_free_spin_01.flac  (from 16.85 s, 4.35 s long)
+    angle_grinder_free_spin_02.flac  (from 25.30 s, 4.19 s long)

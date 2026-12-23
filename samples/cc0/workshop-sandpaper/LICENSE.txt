@@ -1,0 +1,43 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-sandpaper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sanding wood
+  Author:   Elandre01
+  Original: https://freesound.org/people/Elandre01/sounds/594403/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_board_run_01.flac  (from 0.48 s, 2.7 s long)
+    sanding_board_run_02.flac  (from 3.20 s, 2.95 s long)
+
+Sanding a Piece Of Wood
+  Author:   CapsLok
+  Original: https://freesound.org/people/CapsLok/sounds/204948/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_block_stroke_01.flac  (from 0.14 s, 0.66 s long)
+    sanding_block_stroke_02.flac  (from 0.89 s, 0.56 s long)
+    sanding_block_stroke_03.flac  (from 1.56 s, 0.64 s long)
+    sanding_block_stroke_04.flac  (from 2.25 s, 0.7 s long)
+
+Sandpapir TBB
+  Author:   tbrenneche
+  Original: https://freesound.org/people/tbrenneche/sounds/475572/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_wood_slow_run_01.flac  (from 1.70 s, 5.9 s long)
+    sanding_wood_slow_run_02.flac  (from 9.90 s, 5.9 s long)
+
+14 sand paper
+  Author:   14F_Panska_Dittrichova_Diana
+  Original: https://freesound.org/people/14F_Panska_Dittrichova_Diana/sounds/420117/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    sanding_fast_run_01.flac  (from 0.13 s, 4.9 s long)
+    sanding_even_run_01.flac  (from 7.68 s, 4.7 s long)

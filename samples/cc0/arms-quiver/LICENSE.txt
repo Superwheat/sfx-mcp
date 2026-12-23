@@ -1,0 +1,237 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-quiver. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-01
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_01.flac  (from 0.00 s, 0.73 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-02
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_02.flac  (from 0.00 s, 0.52 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-03
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_03.flac  (from 0.00 s, 1.14 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-04
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_04.flac  (from 0.00 s, 0.81 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-05
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_05.flac  (from 0.00 s, 1.08 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-06
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_06.flac  (from 0.00 s, 1.02 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-return-to-quiver-07
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_into_quiver_07.flac  (from 0.00 s, 0.72 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-01
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_01.flac  (from 0.00 s, 0.62 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-02
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_02.flac  (from 0.00 s, 1.23 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-03
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_03.flac  (from 0.00 s, 0.71 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-04
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_04.flac  (from 0.00 s, 1.04 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-05
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_05.flac  (from 0.00 s, 0.81 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-06
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_06.flac  (from 0.00 s, 0.60 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_arrow-grab-from-quiver-07
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    arrow_out_of_quiver_07.flac  (from 0.00 s, 1.23 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-01
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_01.flac  (from 0.00 s, 0.72 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-02
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_02.flac  (from 0.00 s, 0.73 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-03
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_03.flac  (from 0.00 s, 0.82 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-04
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_04.flac  (from 0.00 s, 1.09 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-05
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_05.flac  (from 0.00 s, 0.46 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-06
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_06.flac  (from 0.00 s, 1.37 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-07
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_07.flac  (from 0.00 s, 0.36 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-08
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_08.flac  (from 0.00 s, 0.37 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-09
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_09.flac  (from 0.00 s, 0.75 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-10
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_10.flac  (from 0.00 s, 0.68 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-11
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_11.flac  (from 0.00 s, 0.45 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-12
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_12.flac  (from 0.00 s, 0.56 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-13
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_13.flac  (from 0.00 s, 0.50 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-14
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_14.flac  (from 0.00 s, 0.93 s long)
+
+Fantasy Weapons and Apparel SFX Library: weapons-apparel_sfx_quiver-leather-squeeze-15
+  Author:   Vehicle
+  Original: https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    quiver_leather_15.flac  (from 0.00 s, 0.80 s long)

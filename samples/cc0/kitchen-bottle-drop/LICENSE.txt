@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-bottle-drop. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Empty Glass Bottle Drop of Floor
+  Author:   _MC5_
+  Original: https://freesound.org/people/_MC5_/sounds/594443/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    empty_bottle_drop_01.flac  (from 0.01 s, 0.65 s long)
+
+20170101 Big Wine Bottle on Ceramic Floor 01
+  Author:   kijjaz
+  Original: https://freesound.org/people/kijjaz/sounds/378849/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wine_bottle_on_ceramic_01.flac  (from 0.05 s, 2.35 s long)
+
+Large Bottle on Concrete
+  Author:   Timmeh515
+  Original: https://freesound.org/people/Timmeh515/sounds/413297/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wine_bottle_on_concrete_01.flac  (from 1.81 s, 1.19 s long)
+    wine_bottle_on_concrete_02.flac  (from 5.70 s, 1.45 s long)
+    wine_bottle_on_concrete_03.flac  (from 17.05 s, 1.15 s long)
+    wine_bottle_on_concrete_04.flac  (from 19.37 s, 1.13 s long)
+    wine_bottle_on_concrete_05.flac  (from 23.59 s, 1.11 s long)
+
+Small Glass Bottle Wood Floor
+  Author:   tcrocker68
+  Original: https://freesound.org/people/tcrocker68/sounds/235602/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_bottle_on_wood_01.flac  (from 0.72 s, 0.73 s long)

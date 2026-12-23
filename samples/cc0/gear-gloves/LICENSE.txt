@@ -1,0 +1,46 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-gloves. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+donning 4.
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/459621/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    latex_glove_on_01.flac  (from 0.10 s, 0.90 s long)
+    latex_glove_on_02.flac  (from 1.85 s, 0.75 s long)
+    latex_glove_on_03.flac  (from 2.60 s, 0.55 s long)
+    latex_glove_on_04.flac  (from 3.10 s, 0.70 s long)
+    latex_glove_on_05.flac  (from 3.85 s, 0.90 s long)
+
+Putting on Latex Medical Gloves.
+  Author:   PDaefaul
+  Original: https://freesound.org/people/PDaefaul/sounds/631970/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    medical_glove_01.flac  (from 1.45 s, 0.35 s long)
+    medical_glove_02.flac  (from 4.88 s, 0.74 s long)
+    medical_glove_03.flac  (from 9.25 s, 0.35 s long)
+    medical_glove_04.flac  (from 24.45 s, 0.50 s long)
+
+LATEX GLOVE SNAP.
+  Author:   trexlasso
+  Original: https://freesound.org/people/trexlasso/sounds/629995/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    latex_snap_01.flac  (from 0.20 s, 0.22 s long)
+
+donning 3.
+  Author:   blaukreuz
+  Original: https://freesound.org/people/blaukreuz/sounds/459622/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    glove_donning_01.flac  (from 0.22 s, 1.48 s long)
+    glove_donning_02.flac  (from 1.70 s, 1.40 s long)
+    glove_donning_03.flac  (from 3.10 s, 1.35 s long)

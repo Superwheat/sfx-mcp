@@ -1,0 +1,65 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-boiler. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+BangingOilTank
+  Author:   klakmart
+  Original: https://freesound.org/people/klakmart/sounds/108264/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    oil_tank_hit_01.flac  (from 13.27 s, 4.33 s long)
+    oil_tank_hit_02.flac  (from 18.05 s, 4.35 s long)
+    oil_tank_hit_03.flac  (from 23.75 s, 2.55 s long)
+    oil_tank_hit_04.flac  (from 26.98 s, 1.42 s long)
+    oil_tank_hit_05.flac  (from 32.62 s, 1.08 s long)
+    oil_tank_hit_06.flac  (from 43.66 s, 4.94 s long)
+    oil_tank_hit_07.flac  (from 49.12 s, 4.28 s long)
+
+hit - metallic - natural gas tank 01
+  Author:   Anthousai
+  Original: https://freesound.org/people/Anthousai/sounds/406554/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    gas_tank_hit_01.flac  (from 0.00 s, 2.60 s long)
+
+Metal Drum Hit
+  Author:   neirbonad1
+  Original: https://freesound.org/people/neirbonad1/sounds/178052/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_drum_hit_01.flac  (from 0.00 s, 2.60 s long)
+
+Kicking Dumpster
+  Author:   kmyers1316
+  Original: https://freesound.org/people/kmyers1316/sounds/344592/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dumpster_kick_01.flac  (from 0.70 s, 1.15 s long)
+
+Loud metallic TING - Hitting metal barrel with prick punch
+  Author:   DrDufus
+  Original: https://freesound.org/people/DrDufus/sounds/558234/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_barrel_ring_01.flac  (from 25.48 s, 2.82 s long)
+    steel_barrel_ring_02.flac  (from 32.75 s, 2.85 s long)
+    steel_barrel_ring_03.flac  (from 42.88 s, 2.82 s long)
+    steel_barrel_ring_04.flac  (from 49.46 s, 2.84 s long)
+    steel_barrel_ring_05.flac  (from 56.68 s, 2.82 s long)
+    steel_barrel_ring_06.flac  (from 13.30 s, 2.10 s long)
+    steel_barrel_ring_07.flac  (from 7.86 s, 2.34 s long)
+
+Tube hit 05, mid+ringing
+  Author:   dersinnsspace
+  Original: https://freesound.org/people/dersinnsspace/sounds/426436/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_tube_ring_01.flac  (from 0.00 s, 2.44 s long)

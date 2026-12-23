@@ -1,0 +1,78 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-camera-focus. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Robotics.
+  Author:   OwlStorm
+  Original: https://freesound.org/people/OwlStorm/sounds/209017/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    lens_focus_whirr_01.flac  (from 0.60 s, 0.56 s long)
+    lens_focus_whirr_02.flac  (from 1.93 s, 0.53 s long)
+    lens_focus_whirr_03.flac  (from 4.72 s, 0.48 s long)
+
+CameraFocusing.
+  Author:   Tony01726
+  Original: https://freesound.org/people/Tony01726/sounds/362818/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    compact_focus_motor_01.flac  (from 0.30 s, 0.50 s long)
+    compact_focus_motor_02.flac  (from 1.36 s, 0.50 s long)
+    compact_focus_motor_03.flac  (from 2.27 s, 0.51 s long)
+    compact_focus_motor_04.flac  (from 3.00 s, 0.46 s long)
+
+Camera Lens Focusing.
+  Author:   TravieDoodle
+  Original: https://freesound.org/people/TravieDoodle/sounds/569179/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    cheap_lens_hunting_01.flac  (from 3.22 s, 0.40 s long)
+    cheap_lens_hunting_02.flac  (from 3.63 s, 0.45 s long)
+    cheap_lens_steps_01.flac  (from 4.29 s, 1.66 s long)
+
+MrM OldAutoFocus Nikon2020.
+  Author:   mrmccormack
+  Original: https://freesound.org/people/mrmccormack/sounds/116608/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    old_nikon_focus_01.flac  (from 2.32 s, 0.58 s long)
+    old_nikon_focus_02.flac  (from 2.96 s, 0.38 s long)
+
+DSLRAutofocusShutter.
+  Author:   MarzipanKittens
+  Original: https://freesound.org/people/MarzipanKittens/sounds/215156/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    canon_t2i_focus_01.flac  (from 0.02 s, 0.25 s long)
+    canon_t2i_focus_02.flac  (from 0.35 s, 0.31 s long)
+
+Nikon D5100 DSLR Focus beep and shutter release.
+  Author:   louis0118
+  Original: https://freesound.org/people/louis0118/sounds/467880/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    focus_beep_nikon_01.flac  (from 0.18 s, 0.11 s long)
+
+DSLR Camera Focus and Shutter.
+  Author:   blwuens
+  Original: https://freesound.org/people/blwuens/sounds/515147/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    focus_beep_canon_01.flac  (from 1.78 s, 0.13 s long)
+
+Sony A7 II autofocus & shutter mechanism sound.
+  Author:   michx123
+  Original: https://freesound.org/people/michx123/sounds/483381/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    focus_beep_sony_01.flac  (from 0.00 s, 0.12 s long)

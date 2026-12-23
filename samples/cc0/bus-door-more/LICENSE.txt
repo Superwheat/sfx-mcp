@@ -1,0 +1,23 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: bus-door-more. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+busdoor
+  Author:   BabelFishTank
+  Original: https://freesound.org/people/BabelFishTank/sounds/534977/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bus_door_shuts_01.flac  (from 0.88 s, 1.72 s long)
+
+Bus doors open-close
+  Author:   Jedo
+  Original: https://freesound.org/people/Jedo/sounds/396811/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bus_doors_hiss_01.flac  (from 5.00 s, 3.50 s long)
+    bus_doors_hiss_02.flac  (from 92.00 s, 3.50 s long)
+    bus_doors_hiss_03.flac  (from 100.20 s, 3.30 s long)

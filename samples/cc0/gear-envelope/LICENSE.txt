@@ -1,0 +1,52 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-envelope. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Tearing Open An Envelope.
+  Author:   21100375
+  Original: https://freesound.org/people/21100375/sounds/593146/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_rip_01.flac  (from 0.69 s, 0.76 s long)
+
+Tearing an envelope.
+  Author:   16HPanskaTyllova_Terezie
+  Original: https://freesound.org/people/16HPanskaTyllova_Terezie/sounds/497337/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_long_tear_01.flac  (from 2.35 s, 0.32 s long)
+    envelope_long_tear_02.flac  (from 2.68 s, 0.77 s long)
+    envelope_long_tear_03.flac  (from 3.45 s, 1.10 s long)
+
+Envelope opened.
+  Author:   Nickh69
+  Original: https://freesound.org/people/Nickh69/sounds/472850/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_handled_01.flac  (from 1.49 s, 1.81 s long)
+    envelope_handled_02.flac  (from 3.70 s, 0.70 s long)
+    envelope_handled_03.flac  (from 5.87 s, 0.43 s long)
+    envelope_handled_04.flac  (from 7.68 s, 2.02 s long)
+    envelope_handled_05.flac  (from 11.50 s, 2.00 s long)
+    envelope_handled_06.flac  (from 15.64 s, 1.46 s long)
+
+Sliding Envelope.
+  Author:   MTJohnson
+  Original: https://freesound.org/people/MTJohnson/sounds/444431/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_on_desk_01.flac  (from 0.33 s, 0.67 s long)
+
+Papercrackle3.
+  Author:   IsakIzzy
+  Original: https://freesound.org/people/IsakIzzy/sounds/572017/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    envelope_rustle_01.flac  (from 0.04 s, 0.66 s long)

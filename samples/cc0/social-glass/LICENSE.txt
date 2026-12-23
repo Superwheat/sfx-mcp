@@ -1,0 +1,42 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-glass. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+FreePats Glass.
+  Author:   FreePats project
+  Original: https://freepats.zenvoid.org/
+  Licence:  CC0 1.0, "Published under the terms of the Creative Commons CC0 1.0 public domain dedication"
+  Fetched:  the project's release files (FLAC)
+  Files:
+    glass_b4_02.flac  (from 0.00 s of B4_02.flac, 1.70 s long)
+    glass_b4_06.flac  (from 0.00 s of B4_06.flac, 1.70 s long)
+    glass_c5_02.flac  (from 0.00 s of C5_02.flac, 1.51 s long)
+    glass_c5_04.flac  (from 0.00 s of C5_04.flac, 1.70 s long)
+    glass_cs5_01.flac  (from 0.00 s of C#5_01.flac, 1.70 s long)
+    glass_d5_02.flac  (from 0.00 s of D5_02.flac, 1.70 s long)
+    glass_d5_04.flac  (from 0.00 s of D5_04.flac, 1.70 s long)
+    glass_ds5_01.flac  (from 0.00 s of D#5_01.flac, 1.70 s long)
+    glass_e5_01.flac  (from 0.00 s of E5_01.flac, 1.70 s long)
+    glass_e5_08.flac  (from 0.00 s of E5_08.flac, 1.70 s long)
+    glass_f5_01.flac  (from 0.00 s of F5_01.flac, 1.70 s long)
+    glass_fs5_01.flac  (from 0.00 s of F#5_01.flac, 1.70 s long)
+    glass_fs5_02.flac  (from 0.00 s of F#5_02.flac, 1.70 s long)
+    glass_g5_01.flac  (from 0.00 s of G5_01.flac, 1.70 s long)
+    glass_g5_02.flac  (from 0.00 s of G5_02.flac, 1.70 s long)
+    glass_gs5_01.flac  (from 0.00 s of G#5_01.flac, 1.70 s long)
+    glass_gs5_02.flac  (from 0.00 s of G#5_02.flac, 1.70 s long)
+    glass_a5_01.flac  (from 0.00 s of A5_01.flac, 1.70 s long)
+    glass_a5_05.flac  (from 0.00 s of A5_05.flac, 1.68 s long)
+    glass_as5_02.flac  (from 0.00 s of A#5_02.flac, 1.47 s long)
+    glass_b5_02.flac  (from 0.00 s of B5_02.flac, 1.66 s long)
+    glass_b5_04.flac  (from 0.00 s of B5_04.flac, 1.61 s long)
+    glass_cs6_01.flac  (from 0.00 s of C#6_01.flac, 1.51 s long)
+    glass_cs6_05.flac  (from 0.00 s of C#6_05.flac, 1.48 s long)
+    glass_d6_03.flac  (from 0.00 s of D6_03.flac, 1.55 s long)
+    glass_d6_06.flac  (from 0.00 s of D6_06.flac, 1.59 s long)
+    glass_e6_04.flac  (from 0.00 s of E6_04.flac, 1.63 s long)
+    glass_e6_06.flac  (from 0.00 s of E6_06.flac, 1.70 s long)
+    glass_f6_01.flac  (from 0.00 s of F6_01.flac, 1.50 s long)
+    glass_f6_02.flac  (from 0.00 s of F6_02.flac, 1.51 s long)

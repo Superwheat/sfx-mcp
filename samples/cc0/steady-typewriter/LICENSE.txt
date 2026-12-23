@@ -1,0 +1,21 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-typewriter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+typewriter18
+  Author:   tams_kp
+  Original: https://freesound.org/people/tams_kp/sounds/43558/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    typing_fast_01.flac  (from 45.50 s, 14.50 s long)
+
+Typewriter
+  Author:   pakasit21
+  Original: https://freesound.org/people/pakasit21/sounds/138049/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    typing_machine_01.flac  (from 0.00 s, 7.13 s long)

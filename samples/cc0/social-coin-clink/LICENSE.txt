@@ -1,0 +1,26 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: social-coin-clink. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+coins-clink.
+  Author:   Creator Assets
+  Original: https://creatorassets.com/audio/coins-clink
+  Licence:  CC0 1.0
+  Fetched:  creatorassets.com, public download
+  Files:
+    coin_clink_01.flac  (from 0.04 s of clink5.wav, 0.30 s long)
+    coin_clink_02.flac  (from 0.03 s of clink6.wav, 0.30 s long)
+    coin_clink_03.flac  (from 0.04 s of clink8.wav, 0.30 s long)
+    coin_clink_04.flac  (from 0.07 s of clink10.wav, 0.22 s long)
+    coin_clink_05.flac  (from 0.03 s of clink11.wav, 0.28 s long)
+    coin_clink_06.flac  (from 0.03 s of clink12.wav, 0.24 s long)
+    coin_clink_07.flac  (from 0.05 s of clink15.wav, 0.36 s long)
+    coin_clink_08.flac  (from 0.05 s of clink16.wav, 0.40 s long)
+    coin_clink_09.flac  (from 0.04 s of clink17.wav, 0.34 s long)
+    coin_clink_10.flac  (from 0.06 s of clink18.wav, 0.40 s long)
+    coin_clink_11.flac  (from 0.06 s of clink19.wav, 0.40 s long)
+    coin_clink_12.flac  (from 0.04 s of clink9.wav, 0.42 s long)
+    coin_clink_13.flac  (from 0.03 s of clink14.wav, 0.30 s long)
+    coin_clink_14.flac  (from 0.06 s of clink13.wav, 0.28 s long)

@@ -1,0 +1,94 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wood-strikes. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Impact: Wood 7 - Axe Chucking
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/521670/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    axe_chop_wood_01.flac  (from 1.00 s, 0.30 s long)
+    axe_chop_wood_02.flac  (from 3.01 s, 0.30 s long)
+    axe_chop_wood_03.flac  (from 4.01 s, 0.30 s long)
+    axe_chop_wood_05.flac  (from 6.01 s, 0.30 s long)
+    axe_chop_wood_06.flac  (from 7.01 s, 0.30 s long)
+    axe_chop_wood_07.flac  (from 8.02 s, 0.30 s long)
+    axe_chop_wood_08.flac  (from 10.02 s, 0.30 s long)
+    axe_chop_wood_09.flac  (from 12.02 s, 0.30 s long)
+    axe_chop_wood_10.flac  (from 13.02 s, 0.30 s long)
+    axe_chop_wood_12.flac  (from 15.02 s, 0.30 s long)
+    axe_chop_wood_13.flac  (from 16.02 s, 0.30 s long)
+    axe_chop_wood_14.flac  (from 17.02 s, 0.30 s long)
+    axe_chop_wood_17.flac  (from 20.02 s, 0.30 s long)
+    axe_chop_wood_18.flac  (from 21.02 s, 0.30 s long)
+
+Knife throw 1
+  Author:   kylepyke
+  Original: https://freesound.org/people/kylepyke/sounds/196562/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_throw_wood_01.flac  (from 0.12 s, 0.44 s long)
+
+Knife throw 2
+  Author:   kylepyke
+  Original: https://freesound.org/people/kylepyke/sounds/196563/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    knife_throw_wood_02.flac  (from 0.18 s, 0.42 s long)
+
+200088 RossJuterbock Blow Dart Shots
+  Author:   RossJuterbock
+  Original: https://freesound.org/people/RossJuterbock/sounds/543463/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blow_dart_plywood_03.flac  (from 6.60 s, 0.35 s long)
+    blow_dart_plywood_04.flac  (from 8.66 s, 0.12 s long)
+    blow_dart_plywood_05.flac  (from 10.92 s, 0.14 s long)
+    blow_dart_plywood_06.flac  (from 13.20 s, 0.40 s long)
+    blow_dart_plywood_07.flac  (from 15.53 s, 0.14 s long)
+
+Darts
+  Author:   14FPanskaBubik_Lukas
+  Original: https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418530/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dart_hit_board_01.flac  (from 0.80 s, 0.48 s long)
+
+Single Rock Hitting wood 3
+  Author:   worthahep88
+  Original: https://freesound.org/people/worthahep88/sounds/319223/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_hit_wood_01.flac  (from 0.03 s, 0.10 s long)
+
+Single rock hitting wood
+  Author:   worthahep88
+  Original: https://freesound.org/people/worthahep88/sounds/319226/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_hit_wood_02.flac  (from 0.16 s, 0.22 s long)
+
+Single Rock hitting wood 4
+  Author:   worthahep88
+  Original: https://freesound.org/people/worthahep88/sounds/319227/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_hit_wood_03.flac  (from 0.06 s, 0.20 s long)
+
+Single Rock hitting wood 2
+  Author:   worthahep88
+  Original: https://freesound.org/people/worthahep88/sounds/319228/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rock_hit_wood_04.flac  (from 0.08 s, 0.18 s long)

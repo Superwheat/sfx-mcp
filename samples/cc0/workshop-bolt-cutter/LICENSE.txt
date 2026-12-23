@@ -1,0 +1,48 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-bolt-cutter. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Bolt Cutter
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/516590/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bolt_cutter_snip_01.flac  (from 0.09 s, 0.5 s long)
+
+Large Bolt Cutter
+  Author:   jameswrowles
+  Original: https://freesound.org/people/jameswrowles/sounds/516591/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    large_bolt_cutter_snip_01.flac  (from 0.00 s, 0.95 s long)
+
+Bolt Cutter
+  Author:   schots
+  Original: https://freesound.org/people/schots/sounds/513944/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cage_lock_cut_01.flac  (from 2.17 s, 0.48 s long)
+    cage_lock_cut_02.flac  (from 5.18 s, 0.9 s long)
+    cage_lock_rattle_01.flac  (from 2.65 s, 0.9 s long)
+    cut_lock_drops_01.flac  (from 8.06 s, 0.9 s long)
+    cut_lock_drops_02.flac  (from 9.17 s, 0.9 s long)
+
+Bolt Cutters on Lock and Chain
+  Author:   iamdylanavery
+  Original: https://freesound.org/people/iamdylanavery/sounds/540187/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bolt_cutter_chain_01.flac  (from 10.39 s, 0.6 s long)
+    bolt_cutter_chain_02.flac  (from 32.75 s, 0.42 s long)
+    bolt_cutter_chain_03.flac  (from 33.44 s, 0.5 s long)
+    bolt_cutter_chain_04.flac  (from 35.77 s, 0.5 s long)
+    bolt_cutter_chain_05.flac  (from 54.32 s, 0.7 s long)
+    bolt_cutter_chain_06.flac  (from 56.64 s, 0.7 s long)
+    bolt_cutter_chain_07.flac  (from 72.14 s, 0.6 s long)
+    bolt_cutter_chain_08.flac  (from 32.17 s, 0.5 s long)

@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: kitchen-dishes. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+FX DISHES DROP IN SINK
+  Author:   Olichite
+  Original: https://freesound.org/people/Olichite/sounds/244709/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishes_dropped_in_sink_01.flac  (from 0.25 s, 0.7 s long)
+    dishes_dropped_in_sink_02.flac  (from 2.55 s, 0.85 s long)
+    dishes_dropped_in_sink_03.flac  (from 4.34 s, 0.66 s long)
+    dishes_dropped_in_sink_04.flac  (from 6.17 s, 0.68 s long)
+    dishes_dropped_in_sink_05.flac  (from 7.78 s, 0.52 s long)
+    dishes_dropped_in_sink_06.flac  (from 9.40 s, 0.65 s long)
+    dishes_dropped_in_sink_07.flac  (from 10.69 s, 0.66 s long)
+    dishes_dropped_in_sink_08.flac  (from 12.19 s, 0.66 s long)
+    dishes_dropped_in_sink_09.flac  (from 13.21 s, 0.74 s long)
+
+Stacking Plates 02
+  Author:   Glitchedtones
+  Original: https://freesound.org/people/Glitchedtones/sounds/322405/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    stacking_plates_01.flac  (from 0.67 s, 1.18 s long)
+
+dishes
+  Author:   gallagho
+  Original: https://freesound.org/people/gallagho/sounds/27366/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dishes_rattling_01.flac  (from 2.71 s, 1.69 s long)

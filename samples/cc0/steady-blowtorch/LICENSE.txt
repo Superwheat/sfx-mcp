@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-blowtorch. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+Gas Torch Burn
+  Author:   SyntaxSeed
+  Original: https://freesound.org/people/SyntaxSeed/sounds/244230/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    weed_torch_01.flac  (from 0.10 s, 14.80 s long)
+
+Gas Torch Light
+  Author:   SyntaxSeed
+  Original: https://freesound.org/people/SyntaxSeed/sounds/244229/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    weed_torch_02.flac  (from 7.40 s, 11.40 s long)
+
+Chalumeau
+  Author:   rombart
+  Original: https://freesound.org/people/rombart/sounds/197800/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    torch_playing_01.flac  (from 22.70 s, 8.00 s long)

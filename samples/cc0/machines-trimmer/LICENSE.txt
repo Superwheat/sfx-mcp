@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-trimmer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+STRIMMER - 3
+  Author:   SamuelGremaud
+  Original: https://freesound.org/people/SamuelGremaud/sounds/511745/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    electric_strimmer_stops_01.flac  (from 23.00 s, 3.30 s long)
+    electric_strimmer_works_01.flac  (from 3.60 s, 3.01 s long)
+
+Weed Eater 16bit 48kHz ZOOM R24
+  Author:   DK77
+  Original: https://freesound.org/people/DK77/sounds/322182/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    front_yard_trimmer_starts_01.flac  (from 0.33 s, 3.01 s long)
+    front_yard_trimmer_stops_01.flac  (from 18.40 s, 3.30 s long)
+
+Grass Strimmer
+  Author:   squashy555
+  Original: https://freesound.org/people/squashy555/sounds/274296/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    lawn_strimmer_starts_01.flac  (from 34.95 s, 3.00 s long)
+    lawn_strimmer_stops_01.flac  (from 44.44 s, 3.24 s long)

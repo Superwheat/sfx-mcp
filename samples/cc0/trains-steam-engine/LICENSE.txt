@@ -1,0 +1,77 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-steam-engine. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+parowoz px48 stereo
+  Author:   monosfera
+  Original: https://freesound.org/people/monosfera/sounds/569836/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    px48_brisk_chuff_01.flac  (from 0.00 s, 14.00 s long)
+    px48_brisk_chuff_02.flac  (from 27.50 s, 12.50 s long)
+    px48_slow_chuffs_01.flac  (from 80.80 s, 7.60 s long)
+    px48_idle_pump_01.flac  (from 130.60 s, 12.60 s long)
+    px48_idle_quiet_01.flac  (from 112.40 s, 10.80 s long)
+    px48_single_puffs_01.flac  (from 55.20 s, 4.20 s long)
+    px48_single_puffs_02.flac  (from 62.50 s, 2.80 s long)
+    px48_single_puffs_03.flac  (from 68.00 s, 1.90 s long)
+
+STEAM LOCOMOTIVE
+  Author:   SHOSHI7
+  Original: https://freesound.org/people/SHOSHI7/sounds/580169/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_start_chuffs_01.flac  (from 17.30 s, 16.20 s long)
+    heavy_engine_running_01.flac  (from 73.50 s, 22.30 s long)
+
+Santa Special Steam Train
+  Author:   iainmccurdy
+  Original: https://freesound.org/people/iainmccurdy/sounds/498409/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    station_start_chuffs_01.flac  (from 37.25 s, 3.50 s long)
+
+Steam engine speeding up
+  Author:   LordFluffeh
+  Original: https://freesound.org/people/LordFluffeh/sounds/478543/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    express_chuff_01.flac  (from 13.70 s, 12.70 s long)
+
+work of a large steam engine
+  Author:   blukotek
+  Original: https://freesound.org/people/blukotek/sounds/424942/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mill_engine_01.flac  (from 9.40 s, 19.20 s long)
+
+Sound Steam engine 70 083
+  Author:   ice91prinzeugen
+  Original: https://freesound.org/people/ice91prinzeugen/sounds/201845/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    standing_engine_pump_01.flac  (from 16.00 s, 15.40 s long)
+
+Steam train leaving the station
+  Author:   cauby43
+  Original: https://freesound.org/people/cauby43/sounds/473904/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    air_pump_01.flac  (from 0.60 s, 13.80 s long)
+
+Bahnhofstraße 56
+  Author:   ChaliceWell
+  Original: https://freesound.org/people/ChaliceWell/sounds/586278/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    santa_single_chuffs_01.flac  (from 18.60 s, 4.90 s long)

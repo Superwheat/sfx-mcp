@@ -1,0 +1,33 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-cellar-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+door wood old heavy cellar door with metal latch in basement open close left side onmic right side offmic
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/451138/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cellar_door_latch_a_01.flac  (from 0.77 s, 0.53 s long)
+    cellar_door_latch_a_02.flac  (from 6.46 s, 0.36 s long)
+    cellar_door_latch_a_03.flac  (from 11.20 s, 0.29 s long)
+    cellar_door_latch_a_04.flac  (from 15.51 s, 0.33 s long)
+    cellar_door_latch_a_05.flac  (from 23.14 s, 0.34 s long)
+    cellar_door_latch_a_06.flac  (from 28.27 s, 0.35 s long)
+    cellar_door_latch_a_07.flac  (from 33.62 s, 0.63 s long)
+    cellar_door_latch_a_08.flac  (from 38.84 s, 0.34 s long)
+    cellar_door_latch_a_09.flac  (from 42.73 s, 0.34 s long)
+    cellar_door_shut_a_01.flac  (from 2.15 s, 1.05 s long)
+    cellar_door_shut_a_02.flac  (from 7.82 s, 0.68 s long)
+    cellar_door_shut_a_03.flac  (from 13.70 s, 0.5 s long)
+    cellar_door_shut_a_04.flac  (from 21.27 s, 0.49 s long)
+    cellar_door_shut_a_05.flac  (from 25.20 s, 0.56 s long)
+    cellar_door_shut_a_06.flac  (from 31.07 s, 0.49 s long)
+    cellar_door_shut_a_07.flac  (from 36.22 s, 0.7 s long)
+    cellar_door_shut_a_08.flac  (from 40.48 s, 0.52 s long)
+    cellar_door_latch_b_01.flac  (from 63.32 s, 0.58 s long)
+    cellar_door_latch_b_02.flac  (from 68.83 s, 0.52 s long)
+    cellar_door_latch_b_03.flac  (from 74.26 s, 0.52 s long)
+    cellar_door_latch_b_04.flac  (from 78.33 s, 0.52 s long)

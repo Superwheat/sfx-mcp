@@ -1,0 +1,136 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-squeaky-toy. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Squeak toy sounds
+  Author:   bart
+  Original: https://opengameart.org/content/squeak-toy-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    squeak_toy_01.flac  (from 0.09 s, 0.47 s long)
+
+Squeak toy sounds
+  Author:   bart
+  Original: https://opengameart.org/content/squeak-toy-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    squeak_toy_02.flac  (from 0.04 s, 0.43 s long)
+
+Squeak toy sounds
+  Author:   bart
+  Original: https://opengameart.org/content/squeak-toy-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    squeak_toy_03.flac  (from 0.06 s, 0.29 s long)
+    squeak_toy_04.flac  (from 0.36 s, 0.34 s long)
+
+Squeak toy sounds
+  Author:   bart
+  Original: https://opengameart.org/content/squeak-toy-sounds
+  Licence:  CC0 1.0 Universal
+  Fetched:  CC0 mirror of OpenGameArt at github.com/zuujis-cc0
+  Files:
+    squeak_toy_05.flac  (from 0.13 s, 0.36 s long)
+
+Squeaky Toy 1
+  Author:   arc241
+  Original: https://freesound.org/people/arc241/sounds/448819/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    big_squeak_toy_01.flac  (from 0.00 s, 0.36 s long)
+    big_squeak_toy_02.flac  (from 0.39 s, 0.48 s long)
+
+Squeaky Toy 7
+  Author:   arc241
+  Original: https://freesound.org/people/arc241/sounds/448820/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    big_squeak_toy_03.flac  (from 0.46 s, 0.66 s long)
+
+Squeaky Toy #2
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/468444/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dog_toy_squeak_01.flac  (from 0.00 s, 0.27 s long)
+    dog_toy_squeak_02.flac  (from 2.00 s, 0.42 s long)
+    dog_toy_squeak_03.flac  (from 2.92 s, 0.15 s long)
+
+Squeaky Toy #4
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/483922/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    low_dog_toy_squeak_01.flac  (from 0.06 s, 0.30 s long)
+    low_dog_toy_squeak_02.flac  (from 0.44 s, 0.28 s long)
+
+Squeaky Toy #3
+  Author:   Breviceps
+  Original: https://freesound.org/people/Breviceps/sounds/483921/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dog_toy_chirp_01.flac  (from 0.69 s, 0.14 s long)
+    dog_toy_chirp_02.flac  (from 1.39 s, 0.29 s long)
+
+squeak-toy-squeeze full01
+  Author:   Aiyumi
+  Original: https://freesound.org/people/Aiyumi/sounds/245083/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    squeeze_toy_squeak_01.flac  (from 1.65 s, 0.62 s long)
+    squeeze_toy_squeak_02.flac  (from 4.39 s, 0.63 s long)
+
+squeak-toy-squeeze full02
+  Author:   Aiyumi
+  Original: https://freesound.org/people/Aiyumi/sounds/245082/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    squeeze_toy_squeak_03.flac  (from 0.90 s, 0.46 s long)
+    squeeze_toy_squeak_04.flac  (from 2.12 s, 0.48 s long)
+
+squeak-toy-small-squeeze full01
+  Author:   Aiyumi
+  Original: https://freesound.org/people/Aiyumi/sounds/245081/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    small_squeeze_toy_squeak_01.flac  (from 1.68 s, 0.28 s long)
+    small_squeeze_toy_squeak_02.flac  (from 3.68 s, 0.27 s long)
+
+Squeaking toy bone for dog
+  Author:   High3eam
+  Original: https://freesound.org/people/High3eam/sounds/319769/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    dog_bone_squeak_01.flac  (from 0.02 s, 0.48 s long)
+    dog_bone_squeak_02.flac  (from 7.61 s, 0.45 s long)
+
+skiffy1
+  Author:   tix99
+  Original: https://freesound.org/people/tix99/sounds/379234/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    tiny_toy_squeak_01.flac  (from 0.70 s, 0.32 s long)
+
+Dog Squeaky Toy - 1 Squeak
+  Author:   aunrea
+  Original: https://freesound.org/people/aunrea/sounds/485959/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    long_dog_toy_squeak_01.flac  (from 8.21 s, 0.84 s long)
+    long_dog_toy_squeak_02.flac  (from 11.54 s, 0.58 s long)

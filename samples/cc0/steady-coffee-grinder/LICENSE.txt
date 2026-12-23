@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: steady-coffee-grinder. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed. No level, EQ or noise processing. Saved as FLAC.
+
+COFFEE MILL GRINDER
+  Author:   tbsounddesigns
+  Original: https://freesound.org/people/tbsounddesigns/sounds/530197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coffee_mill_01.flac  (from 1.00 s, 10.80 s long)
+
+Grinding Coffee
+  Author:   RobinMetzler
+  Original: https://freesound.org/people/RobinMetzler/sounds/539320/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cafe_grinder_01.flac  (from 10.45 s, 6.55 s long)
+
+Coffee Grinder Running 20181114
+  Author:   connorgrail
+  Original: https://freesound.org/people/connorgrail/sounds/578409/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    coffee_mill_02.flac  (from 4.20 s, 18.30 s long)

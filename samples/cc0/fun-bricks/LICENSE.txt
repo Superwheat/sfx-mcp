@@ -1,0 +1,58 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-bricks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+LEGO Click 1
+  Author:   rioforce
+  Original: https://freesound.org/people/rioforce/sounds/233649/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_click_01.flac  (from 0.00 s, 0.09 s long)
+
+LEGO Double Click 3
+  Author:   rioforce
+  Original: https://freesound.org/people/rioforce/sounds/233656/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_click_02.flac  (from 0.08 s, 0.07 s long)
+
+Lego Piece Pressed
+  Author:   18hiltc
+  Original: https://freesound.org/people/18hiltc/sounds/203939/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_press_01.flac  (from 0.50 s, 0.25 s long)
+
+LEGO POUR 02
+  Author:   KevRyanCG
+  Original: https://freesound.org/people/KevRyanCG/sounds/518948/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_pour_01.flac  (from 0.10 s, 2.90 s long)
+
+Lego Bricks Dump 2
+  Author:   SomeoneCool15
+  Original: https://freesound.org/people/SomeoneCool15/sounds/423780/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_dump_01.flac  (from 1.14 s, 1.46 s long)
+    brick_dump_02.flac  (from 2.65 s, 3.25 s long)
+    brick_dump_03.flac  (from 7.74 s, 2.21 s long)
+
+Lego Bricks Falling
+  Author:   TimoCoetzee200014
+  Original: https://freesound.org/people/TimoCoetzee200014/sounds/594302/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    brick_fall_01.flac  (from 0.42 s, 0.33 s long)
+    brick_fall_02.flac  (from 2.50 s, 0.60 s long)
+    brick_fall_03.flac  (from 4.32 s, 0.38 s long)
+    brick_fall_04.flac  (from 6.17 s, 0.28 s long)

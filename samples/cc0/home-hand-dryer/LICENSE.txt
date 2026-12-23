@@ -1,0 +1,41 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: home-hand-dryer. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Dyson Hand Dryer
+  Author:   rambler52
+  Original: https://freesound.org/people/rambler52/sounds/455326/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    blade_dryer_on_01.flac  (from 0.22 s, 4.16 s long)
+    blade_dryer_off_01.flac  (from 12.44 s, 2.62 s long)
+
+Hand Dryer 9 (hand movement)
+  Author:   1chris.murray1
+  Original: https://freesound.org/people/1chris.murray1/sounds/352274/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_dryer_on_01.flac  (from 0.06 s, 3.14 s long)
+    hand_dryer_off_01.flac  (from 4.64 s, 3.32 s long)
+
+Hand dryer
+  Author:   BeeProductive
+  Original: https://freesound.org/people/BeeProductive/sounds/395595/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    washroom_dryer_on_01.flac  (from 2.84 s, 4.76 s long)
+    washroom_dryer_off_01.flac  (from 30.84 s, 2.82 s long)
+
+The Designer's Choice: cu xlerator excel dryer dry off hands
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0
+  Fetched:  https://archive.org/download/designers-choice-complete (FLAC)
+  Files:
+    jet_dryer_on_01.flac  (from 0.00 s, 4.0 s long)
+    jet_dryer_off_01.flac  (from 13.04 s, 3.42 s long)

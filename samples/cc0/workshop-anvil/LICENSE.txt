@@ -1,0 +1,71 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-anvil. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Anvil Strikes 5
+  Author:   alan3809
+  Original: https://freesound.org/people/alan3809/sounds/103071/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    bright_anvil_hit_01.flac  (from 3.19 s, 1.2 s long)
+    bright_anvil_hit_02.flac  (from 5.99 s, 1.2 s long)
+    bright_anvil_hit_03.flac  (from 9.30 s, 1.2 s long)
+    bright_anvil_hit_04.flac  (from 15.66 s, 1.2 s long)
+
+Hammer and anvil
+  Author:   Duasun
+  Original: https://freesound.org/people/Duasun/sounds/321889/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hammer_anvil_ring_01.flac  (from 0.18 s, 2.34 s long)
+    hammer_anvil_ring_02.flac  (from 2.53 s, 2.6 s long)
+    hammer_anvil_ring_03.flac  (from 5.23 s, 2.6 s long)
+    hammer_anvil_ring_04.flac  (from 11.81 s, 2.57 s long)
+    hammer_anvil_bounce_01.flac  (from 14.41 s, 2.6 s long)
+    hammer_anvil_bounce_02.flac  (from 17.66 s, 2.6 s long)
+    hammer_anvil_ring_07.flac  (from 21.17 s, 2.54 s long)
+    hammer_anvil_ring_08.flac  (from 23.73 s, 1.84 s long)
+
+Hammering anvil
+  Author:   jokallset
+  Original: https://freesound.org/people/jokallset/sounds/395861/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    forge_anvil_hit_01.flac  (from 11.83 s, 1.8 s long)
+    forge_anvil_hit_02.flac  (from 14.10 s, 1.8 s long)
+    forge_anvil_hit_03.flac  (from 16.73 s, 1.8 s long)
+    forge_anvil_hit_04.flac  (from 18.73 s, 1.8 s long)
+    forge_anvil_hit_05.flac  (from 20.68 s, 1.8 s long)
+
+Hammering anvil resonance
+  Author:   jokallset
+  Original: https://freesound.org/people/jokallset/sounds/395862/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    forge_anvil_long_ring_01.flac  (from 3.57 s, 2.6 s long)
+    forge_anvil_long_ring_02.flac  (from 7.90 s, 2.6 s long)
+    forge_anvil_long_ring_03.flac  (from 10.99 s, 2.6 s long)
+    forge_anvil_long_ring_04.flac  (from 13.81 s, 2.39 s long)
+    forge_anvil_long_ring_05.flac  (from 25.23 s, 2.39 s long)
+    forge_anvil_long_ring_06.flac  (from 38.47 s, 2.26 s long)
+    forge_anvil_long_ring_07.flac  (from 70.56 s, 1.93 s long)
+
+04 hammering into the anvil
+  Author:   14F_Panska_Dittrichova_Diana
+  Original: https://freesound.org/people/14F_Panska_Dittrichova_Diana/sounds/420102/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    light_hammer_anvil_01.flac  (from 7.05 s, 0.7 s long)
+    light_hammer_anvil_02.flac  (from 7.79 s, 0.7 s long)
+    light_hammer_anvil_03.flac  (from 8.57 s, 0.7 s long)
+    light_hammer_anvil_04.flac  (from 9.30 s, 0.7 s long)
+    light_hammer_anvil_05.flac  (from 10.02 s, 0.66 s long)
+    light_hammer_anvil_06.flac  (from 10.70 s, 0.67 s long)
+    light_hammer_anvil_07.flac  (from 12.07 s, 0.69 s long)

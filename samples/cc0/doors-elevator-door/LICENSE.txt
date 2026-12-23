@@ -1,0 +1,70 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-elevator-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sliding Elevator Door
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/475234/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    elevator_door_slide_a_01.flac  (from 0.88 s, 4.92 s long)
+    elevator_door_slide_a_02.flac  (from 30.40 s, 4.9 s long)
+    elevator_door_slide_a_03.flac  (from 55.45 s, 3.65 s long)
+    elevator_door_slide_a_04.flac  (from 60.02 s, 4.18 s long)
+    elevator_door_slide_a_05.flac  (from 97.15 s, 5.45 s long)
+    elevator_door_squeal_a_01.flac  (from 46.90 s, 4.6 s long)
+    elevator_door_light_a_01.flac  (from 80.36 s, 4.59 s long)
+    elevator_door_clunk_a_01.flac  (from 75.00 s, 1.4 s long)
+    elevator_door_clunk_a_02.flac  (from 111.45 s, 1.25 s long)
+    elevator_door_clunk_a_03.flac  (from 117.10 s, 1.05 s long)
+    elevator_door_slide_a_06.flac  (from 10.30 s, 5.2 s long)
+    elevator_door_slide_a_07.flac  (from 18.40 s, 5.2 s long)
+    elevator_door_slide_a_08.flac  (from 67.50 s, 4.5 s long)
+    elevator_door_slide_a_09.flac  (from 90.05 s, 4.35 s long)
+
+elevator doors open close
+  Author:   krypaw
+  Original: https://freesound.org/people/krypaw/sounds/584911/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lift_door_open_b_01.flac  (from 1.88 s, 3.52 s long)
+    lift_door_open_b_02.flac  (from 17.79 s, 3.81 s long)
+    lift_door_close_b_01.flac  (from 7.77 s, 3.93 s long)
+    lift_door_close_b_02.flac  (from 26.22 s, 4.18 s long)
+
+Large Metal Lift Door Closing
+  Author:   lolamadeus
+  Original: https://freesound.org/people/lolamadeus/sounds/161230/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    lift_door_rattle_shut_c_01.flac  (from 0.30 s, 3.7 s long)
+
+Elevator Door Closing
+  Author:   maxmaxmaxmaxmaxmaxmax
+  Original: https://freesound.org/people/maxmaxmaxmaxmaxmaxmax/sounds/439429/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_elevator_door_shut_d_01.flac  (from 0.04 s, 1.16 s long)
+
+Lift going up
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/185414/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_lift_doors_close_e_01.flac  (from 0.66 s, 4.29 s long)
+    old_lift_doors_open_e_01.flac  (from 21.10 s, 4.55 s long)
+
+lift, 1960s 2, Poland, ride up
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/334297/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_lift_jolt_f_01.flac  (from 0.96 s, 0.74 s long)

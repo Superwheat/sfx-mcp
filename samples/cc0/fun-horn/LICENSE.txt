@@ -1,0 +1,66 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-horn. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Clown Horn
+  Author:   BoxerDave92
+  Original: https://freesound.org/people/BoxerDave92/sounds/405155/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    clown_horn_01.flac  (from 0.97 s, 0.78 s long)
+
+Clown Horn 1 1
+  Author:   Joao_Janz
+  Original: https://freesound.org/people/Joao_Janz/sounds/482657/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    clown_horn_02.flac  (from 0.09 s, 1.21 s long)
+
+Horn Toy (Claun like sound) 4
+  Author:   Matislav
+  Original: https://freesound.org/people/Matislav/sounds/564694/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    toy_horn_01.flac  (from 0.08 s, 0.42 s long)
+
+Horn Toy (Claun like sound) 2
+  Author:   Matislav
+  Original: https://freesound.org/people/Matislav/sounds/564695/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    toy_horn_02.flac  (from 0.09 s, 0.66 s long)
+
+Horn Toy (Claun like sound) 1
+  Author:   Matislav
+  Original: https://freesound.org/people/Matislav/sounds/564696/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    toy_horn_03.flac  (from 0.08 s, 0.71 s long)
+
+bicycle horn toots comedy ish
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/455667/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    bicycle_horn_toot_01.flac  (from 0.58 s, 0.92 s long)
+    bicycle_horn_toot_02.flac  (from 2.76 s, 0.94 s long)
+    bicycle_horn_toot_03.flac  (from 9.41 s, 0.89 s long)
+    bicycle_horn_toot_04.flac  (from 12.28 s, 1.32 s long)
+
+Bike horn used in Mexico City to announce the bread seller
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/218906/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    street_bike_horn_01.flac  (from 1.52 s, 0.18 s long)
+    street_bike_horn_02.flac  (from 3.04 s, 0.56 s long)
+    street_bike_horn_03.flac  (from 6.17 s, 0.33 s long)

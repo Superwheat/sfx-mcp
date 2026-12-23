@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-city-night. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Ambiance Outside NYC TOWN HOUSE NIGHT 2nd Floor Window 01042021.
+  Author:   ericnorcross81
+  Original: https://freesound.org/people/ericnorcross81/sounds/555734/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    townhouse_window_01.flac  (from 45.00 s, 11.1 s long)
+    townhouse_window_02.flac  (from 98.00 s, 11.1 s long)
+
+Light City Sounds at Night.
+  Author:   Liljendal
+  Original: https://freesound.org/people/Liljendal/sounds/442640/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    far_traffic_01.flac  (from 19.50 s, 11.1 s long)
+    far_traffic_02.flac  (from 30.50 s, 11.1 s long)
+
+skyline urban night air tone heavy balcony 3rd floor light distant passing cars and ventilation Verdun, Montreal, Canada.
+  Author:   kyles
+  Original: https://freesound.org/people/kyles/sounds/452521/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    urban_balcony_01.flac  (from 25.50 s, 11.1 s long)
+    urban_balcony_02.flac  (from 112.50 s, 11.1 s long)

@@ -1,0 +1,36 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-hatch. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+2021-09-03-sauna-fire-door-007
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/585692/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_hatch_open_a_01.flac  (from 1.35 s, 1.25 s long)
+    metal_hatch_latch_a_01.flac  (from 2.69 s, 0.71 s long)
+    metal_hatch_move_a_01.flac  (from 0.18 s, 1.14 s long)
+
+2021-09-03-sauna-fire-door-008
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/585691/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_hatch_open_b_01.flac  (from 0.98 s, 1.07 s long)
+    metal_hatch_move_b_01.flac  (from 2.06 s, 0.79 s long)
+    metal_hatch_move_b_02.flac  (from 0.18 s, 0.77 s long)
+
+Opening and closing a small metal hatch
+  Author:   Irolan
+  Original: https://freesound.org/people/Irolan/sounds/488221/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_metal_hatch_clang_c_01.flac  (from 3.97 s, 0.72 s long)
+    old_metal_hatch_clang_c_02.flac  (from 9.90 s, 1.1 s long)
+    old_metal_hatch_move_c_01.flac  (from 2.26 s, 1.64 s long)
+    old_metal_hatch_move_c_02.flac  (from 11.15 s, 1.2 s long)

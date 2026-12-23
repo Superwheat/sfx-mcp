@@ -1,0 +1,3 @@
+Source: FSDKaggle2019 curated train set, Freesound Datasets (Fonseca, Plakal, Font, Ellis, Serra, DCASE 2019), https://zenodo.org/records/3612637
+Only clips whose Freesound licence is CC0 (public domain) are kept; SOURCES.csv links each file to its Freesound page.
+License: CC0 1.0 per clip. The dataset compilation is CC-BY 4.0.

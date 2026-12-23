@@ -1,0 +1,38 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: machines-race-car. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Vintage Race Car Passing 2
+  Author:   timothyd4y
+  Original: https://freesound.org/people/timothyd4y/sounds/472615/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    vintage_race_car_pass_01.flac  (from 49.80 s, 4.66 s long)
+
+Rally Bohemia V2 Sportcar Passby Skoda 100 01 Close
+  Author:   eklensounds
+  Original: https://freesound.org/people/eklensounds/sounds/536270/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    skoda_100_rally_pass_01.flac  (from 10.80 s, 5.80 s long)
+
+KimiMcl
+  Author:   Heigh-hoo
+  Original: https://freesound.org/people/Heigh-hoo/sounds/14829/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    formula_car_pass_01.flac  (from 0.00 s, 4.41 s long)
+
+f1 07 fuji 300r
+  Author:   Heigh-hoo
+  Original: https://freesound.org/people/Heigh-hoo/sounds/41854/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    f1_car_pass_fuji_01.flac  (from 0.70 s, 5.50 s long)
+    f1_car_pass_fuji_02.flac  (from 6.30 s, 5.50 s long)

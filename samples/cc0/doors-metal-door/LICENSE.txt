@@ -1,0 +1,95 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: doors-metal-door. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Creaky metal door with latch
+  Author:   biphelps
+  Original: https://freesound.org/people/biphelps/sounds/626512/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    creaky_metal_door_open_a_01.flac  (from 0.16 s, 1.17 s long)
+    creaky_metal_door_open_a_02.flac  (from 2.15 s, 1.9 s long)
+    creaky_metal_door_open_a_03.flac  (from 4.48 s, 1.85 s long)
+    creaky_metal_door_close_a_01.flac  (from 6.84 s, 2.04 s long)
+    creaky_metal_door_close_a_02.flac  (from 12.15 s, 1.75 s long)
+    creaky_metal_door_close_a_03.flac  (from 15.06 s, 1.72 s long)
+    metal_door_latch_a_01.flac  (from 1.38 s, 0.48 s long)
+    metal_door_latch_a_02.flac  (from 4.64 s, 0.44 s long)
+    metal_door_latch_a_03.flac  (from 9.13 s, 0.49 s long)
+    metal_door_latch_a_04.flac  (from 14.32 s, 0.58 s long)
+    creaky_metal_door_move_a_01.flac  (from 9.66 s, 1.15 s long)
+
+Heavy Metal Door 3
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/524284/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_metal_door_close_b_01.flac  (from 0.12 s, 3.18 s long)
+
+Heavy Metal Door 2
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/524231/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_metal_door_close_b_02.flac  (from 0.10 s, 2.19 s long)
+
+Heavy Metal Door 1
+  Author:   Sheyvan
+  Original: https://freesound.org/people/Sheyvan/sounds/519000/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    heavy_metal_door_close_b_03.flac  (from 0.12 s, 1.64 s long)
+
+Door - metal, slamming shut
+  Author:   jodybruchon
+  Original: https://freesound.org/people/jodybruchon/sounds/433873/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    metal_exterior_door_slam_c_01.flac  (from 7.23 s, 0.82 s long)
+
+Push-bar fire door opening
+  Author:   wlabarron
+  Original: https://freesound.org/people/wlabarron/sounds/475312/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    fire_door_push_open_d_01.flac  (from 0.03 s, 0.76 s long)
+
+20180115 Metal door
+  Author:   cabled_mess
+  Original: https://freesound.org/people/cabled_mess/sounds/489685/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_door_close_e_01.flac  (from 4.56 s, 2.64 s long)
+    steel_door_close_e_02.flac  (from 14.90 s, 2.3 s long)
+    steel_door_close_e_03.flac  (from 20.56 s, 2.14 s long)
+    steel_door_close_e_04.flac  (from 38.54 s, 1.56 s long)
+    steel_door_close_e_05.flac  (from 41.64 s, 1.81 s long)
+    steel_door_close_e_06.flac  (from 48.74 s, 2.76 s long)
+    steel_door_close_e_07.flac  (from 58.34 s, 2.86 s long)
+    steel_door_close_e_08.flac  (from 75.12 s, 2.88 s long)
+    steel_door_open_e_01.flac  (from 0.12 s, 2.78 s long)
+    steel_door_open_e_02.flac  (from 10.74 s, 1.66 s long)
+    steel_door_open_e_03.flac  (from 22.87 s, 1.83 s long)
+    steel_door_open_e_04.flac  (from 25.28 s, 1.42 s long)
+    steel_door_open_e_05.flac  (from 32.14 s, 2.26 s long)
+    steel_door_open_e_06.flac  (from 43.50 s, 2.2 s long)
+    steel_door_open_e_07.flac  (from 54.71 s, 1.59 s long)
+    steel_door_open_e_08.flac  (from 66.18 s, 2.52 s long)
+
+Heavy steal door closing and locking
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/275441/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    steel_door_slam_f_01.flac  (from 2.35 s, 1.82 s long)
+    steel_door_lock_f_01.flac  (from 4.14 s, 1.26 s long)

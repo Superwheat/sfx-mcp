@@ -1,0 +1,104 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: office-whiteboard. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, mixed to mono. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Erasing on whiteboard
+  Author:   giddster
+  Original: https://freesound.org/people/giddster/sounds/360479/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whiteboard_erase_01.flac  (from 2.95 s, 2.50 s long)
+    whiteboard_erase_02.flac  (from 5.45 s, 2.90 s long)
+    whiteboard_erase_03.flac  (from 8.30 s, 1.56 s long)
+
+Eraser
+  Author:   Deathbygeko
+  Original: https://freesound.org/people/Deathbygeko/sounds/273458/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    whiteboard_erase_squeaky_01.flac  (from 0.95 s, 2.70 s long)
+    whiteboard_erase_squeaky_02.flac  (from 4.00 s, 3.00 s long)
+    whiteboard_erase_squeaky_03.flac  (from 10.70 s, 2.50 s long)
+
+The Designer's Choice: 1588-mcu-marker-dry-erase-squeaking
+  Author:   Nicholas A. Judy
+  Original: https://archive.org/details/designers-choice-complete
+  Licence:  CC0 1.0, stated on that page
+  Fetched:  https://archive.org/details/designers-choice-complete
+  Files:
+    marker_squeak_01.flac  (from 3.18 s, 0.62 s long)
+    marker_squeak_02.flac  (from 4.30 s, 0.80 s long)
+    marker_squeak_03.flac  (from 5.80 s, 1.50 s long)
+    marker_squeak_fast_01.flac  (from 16.85 s, 2.65 s long)
+    marker_squeal_01.flac  (from 24.35 s, 1.09 s long)
+
+squeaking marker
+  Author:   deleted_user_958643
+  Original: https://freesound.org/people/deleted_user_958643/sounds/254975/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    marker_line_squeak_01.flac  (from 9.08 s, 0.77 s long)
+    marker_line_squeak_02.flac  (from 10.48 s, 0.82 s long)
+    marker_line_squeak_03.flac  (from 13.58 s, 0.84 s long)
+    marker_line_squeak_04.flac  (from 14.91 s, 0.84 s long)
+    marker_line_squeak_05.flac  (from 16.38 s, 0.60 s long)
+    marker_line_squeak_06.flac  (from 17.78 s, 0.50 s long)
+    marker_scribble_squeak_01.flac  (from 1.70 s, 2.90 s long)
+
+marker-whiteboard-squeak02
+  Author:   newagesoup
+  Original: https://freesound.org/people/newagesoup/sounds/335955/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    marker_writing_squeak_01.flac  (from 0.12 s, 2.28 s long)
+
+marker-whiteboard-squeak01
+  Author:   newagesoup
+  Original: https://freesound.org/people/newagesoup/sounds/335956/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    marker_writing_squeak_02.flac  (from 0.12 s, 2.44 s long)
+    marker_writing_squeak_03.flac  (from 2.60 s, 1.70 s long)
+
+Squeaking
+  Author:   esperri
+  Original: https://freesound.org/people/esperri/sounds/119153/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    marker_squeal_line_01.flac  (from 0.21 s, 1.53 s long)
+    marker_squeal_line_02.flac  (from 1.95 s, 1.25 s long)
+
+Erasing on whiteboard
+  Author:   giddster
+  Original: https://freesound.org/people/giddster/sounds/360479/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eraser_tap_01.flac  (from 0.86 s, 0.45 s long)
+
+13 - Blackboard cleaning
+  Author:   14GSionJ
+  Original: https://freesound.org/people/14GSionJ/sounds/419392/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    board_wipe_01.flac  (from 1.26 s, 0.70 s long)
+    board_wipe_02.flac  (from 2.43 s, 1.32 s long)
+    board_wipe_03.flac  (from 0.19 s, 0.78 s long)
+
+Blackboard Eraser
+  Author:   paulocorona
+  Original: https://freesound.org/people/paulocorona/sounds/334979/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    eraser_tap_02.flac  (from 0.58 s, 0.30 s long)
+    eraser_rub_short_01.flac  (from 0.73 s, 1.75 s long)

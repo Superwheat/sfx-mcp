@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-crash. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Car Crash EXT
+  Author:   PauliusI
+  Original: https://freesound.org/people/PauliusI/sounds/346299/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_into_ford_outside_01.flac  (from 2.60 s, 6.0 s long)
+
+Car Crash M-S
+  Author:   PauliusI
+  Original: https://freesound.org/people/PauliusI/sounds/346301/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_into_ford_side_01.flac  (from 2.60 s, 6.0 s long)
+
+Car Crash INT
+  Author:   PauliusI
+  Original: https://freesound.org/people/PauliusI/sounds/346300/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_into_ford_inside_01.flac  (from 3.55 s, 5.95 s long)
+
+BROKEN CAR WINDOW
+  Author:   thecommondanger
+  Original: https://freesound.org/people/thecommondanger/sounds/587928/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_window_breaks_01.flac  (from 0.06 s, 1.22 s long)
+
+Car Door Hit
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340539/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    car_door_hit_01.flac  (from 0.09 s, 0.35 s long)

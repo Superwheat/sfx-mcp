@@ -1,0 +1,68 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-horn. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+63HornNTG2
+  Author:   Chippy569
+  Original: https://freesound.org/people/Chippy569/sounds/162540/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mercedes_190e_horn_01.flac  (from 1.24 s, 1.16 s long)
+    mercedes_190e_horn_02.flac  (from 5.88 s, 1.02 s long)
+    mercedes_190e_horn_03.flac  (from 10.20 s, 1.2 s long)
+
+Peugeot 206  - Horn
+  Author:   shoryzow
+  Original: https://freesound.org/people/shoryzow/sounds/576986/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peugeot_206_horn_01.flac  (from 0.09 s, 0.86 s long)
+    peugeot_206_horn_02.flac  (from 2.35 s, 1.15 s long)
+
+Car horn long
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164627/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_honk_01.flac  (from 0.33 s, 1.57 s long)
+
+Car horn mid
+  Author:   deleted_user_2104797
+  Original: https://freesound.org/people/deleted_user_2104797/sounds/164626/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    short_honk_01.flac  (from 0.80 s, 0.95 s long)
+
+car-horn
+  Author:   krissyeliot
+  Original: https://freesound.org/people/krissyeliot/sounds/125520/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    saloon_horn_01.flac  (from 0.17 s, 1.38 s long)
+    saloon_horn_02.flac  (from 1.85 s, 2.65 s long)
+    saloon_horn_03.flac  (from 4.56 s, 0.46 s long)
+    saloon_horn_04.flac  (from 5.85 s, 1.35 s long)
+
+JM TRANSPORT EXT Horn 01c - Car Very long Mini Countryman
+  Author:   Julien Matthey
+  Original: https://freesound.org/people/Julien%20Matthey/sounds/436587/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    loud_car_horn_01.flac  (from 0.00 s, 7.0 s long)
+
+Car Honk MUS 152
+  Author:   ja20208
+  Original: https://freesound.org/people/ja20208/sounds/570217/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    city_car_horn_01.flac  (from 0.70 s, 1.13 s long)
+    city_car_horn_02.flac  (from 1.84 s, 0.58 s long)

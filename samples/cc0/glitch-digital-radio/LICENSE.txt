@@ -1,0 +1,64 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: glitch-digital-radio. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, stereo mixed to mono. No level, EQ or noise processing. Saved as 24-bit FLAC; to save space some files longer than 3 s hold 16-bit audio (dithered).
+
+digitalradio noise2
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/397081/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    digital_radio_noise_01.flac  (from 0.30 s, 4.2 s long)
+
+digitalradio noise3
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/397080/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    digital_radio_noise_02.flac  (from 0.20 s, 10.3 s long)
+
+digitalradio noise 853MHz
+  Author:   relwin
+  Original: https://freesound.org/people/relwin/sounds/397084/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    radio_dropouts_01.flac  (from 0.17 s, 2.15 s long)
+    radio_dropouts_02.flac  (from 5.90 s, 1.1 s long)
+
+Data transmission sound
+  Author:   Bryce835
+  Original: https://freesound.org/people/Bryce835/sounds/478938/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shortwave_data_01.flac  (from 3.30 s, 12 s long)
+    shortwave_data_02.flac  (from 23.30 s, 12 s long)
+
+Radio Noise 3
+  Author:   greenvwbeetle
+  Original: https://freesound.org/people/greenvwbeetle/sounds/338155/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    shortwave_sweeps_01.flac  (from 0.00 s, 12 s long)
+    shortwave_sweeps_02.flac  (from 9.00 s, 12 s long)
+
+Alien/Robot chatter2
+  Author:   mista bojjob
+  Original: https://freesound.org/people/mista%20bojjob/sounds/156005/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    usb_chatter_01.flac  (from 0.00 s, 0.28 s long)
+
+Alien/Robot chatter1
+  Author:   mista bojjob
+  Original: https://freesound.org/people/mista%20bojjob/sounds/156006/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    usb_chatter_02.flac  (from 0.05 s, 1.95 s long)

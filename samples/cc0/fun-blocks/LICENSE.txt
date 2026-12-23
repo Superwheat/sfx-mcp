@@ -1,0 +1,35 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: fun-blocks. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, mixed to mono, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Wooden blocks falling
+  Author:   sophiehall3535
+  Original: https://freesound.org/people/sophiehall3535/sounds/245919/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    wooden_blocks_fall_01.flac  (from 0.05 s, 0.67 s long)
+
+Mallory Lowe 003 jenga
+  Author:   mjl1551
+  Original: https://freesound.org/people/mjl1551/sounds/620026/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    block_tower_crash_01.flac  (from 0.37 s, 1.03 s long)
+
+wooden blocks
+  Author:   fernandobatista89
+  Original: https://freesound.org/people/fernandobatista89/sounds/577621/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC)
+  Files:
+    block_drop_01.flac  (from 0.04 s, 0.64 s long)
+    block_drop_02.flac  (from 0.72 s, 0.61 s long)
+    block_drop_03.flac  (from 1.38 s, 0.62 s long)
+    block_drop_04.flac  (from 13.49 s, 0.51 s long)
+    block_drop_05.flac  (from 18.04 s, 0.76 s long)
+    block_drop_06.flac  (from 15.29 s, 0.51 s long)
+    block_drop_07.flac  (from 16.80 s, 0.50 s long)

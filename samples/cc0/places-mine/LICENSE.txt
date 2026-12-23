@@ -1,0 +1,31 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: places-mine. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, 4 ms fades at the cut points, samples rounded to 14 to 19 bits, at least 62 dB under the recording. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+drops underground refuge.
+  Author:   FUNAI
+  Original: https://freesound.org/people/FUNAI/sounds/165749/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    drips_and_fan_01.flac  (from 4.00 s, 11.1 s long)
+    drips_and_fan_02.flac  (from 37.00 s, 11.1 s long)
+
+Underground mine soundscape beginning with a man sreaming Bomba!.
+  Author:   felix.blume
+  Original: https://freesound.org/people/felix.blume/sounds/612618/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    main_fan_01.flac  (from 114.50 s, 11.1 s long)
+
+Ambience-tunnel fan-090723.
+  Author:   ra_gun
+  Original: https://freesound.org/people/ra_gun/sounds/82265/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    tunnel_fan_01.flac  (from 10.50 s, 11.1 s long)
+    tunnel_fan_02.flac  (from 22.00 s, 11.1 s long)

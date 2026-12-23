@@ -1,0 +1,37 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: moves-cymbal. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+cymbal_crash2_f1
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_f1.wav)
+  Files:
+    clash_01.flac  (from 0.00 s, 3.57 s long)
+
+cymbal_crash2_fff2
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_fff2.wav)
+  Files:
+    clash_02.flac  (from 0.00 s, 3.55 s long)
+
+susCymb1_cresc_1.5s
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav)
+  Files:
+    suspended_swell_01.flac  (from 0.00 s, 3.77 s long)
+
+susCymb1_cresc_2s
+  Author:   Versilian Community Sample Library
+  Original: https://github.com/sgossner/VCSL
+  Licence:  CC0 1.0
+  Fetched:  the page above (file orch/vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_2s.wav)
+  Files:
+    suspended_swell_02.flac  (from 0.00 s, 3.76 s long)

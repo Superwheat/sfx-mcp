@@ -1,0 +1,5 @@
+Source: FSD50K evaluation set, Freesound Datasets (Fonseca, Favory, Pons, Font, Serra, IEEE/ACM TASLP 2022), https://zenodo.org/records/4060432
+Only clips whose Freesound licence is CC0 (public domain) are kept; SOURCES.csv links each file to its Freesound page, author and title.
+License: CC0 1.0 per clip. The dataset compilation is CC-BY 4.0.
+
+Also selected CC0 clips of the FSD50K development set (same record), fetched individually by scripts/fetch-fsd-select.py.

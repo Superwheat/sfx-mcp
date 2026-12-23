@@ -1,0 +1,177 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: guns2-revolver. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+Revolver reloading 2(click, gun, pistol, weapon, metal).
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475420/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    round_ring_in_01.flac  (from 8.47 s, 0.27 s long)
+    round_ring_in_02.flac  (from 12.15 s, 0.60 s long)
+    round_ring_in_03.flac  (from 12.85 s, 0.55 s long)
+    round_ring_in_04.flac  (from 14.26 s, 0.33 s long)
+    round_ring_in_05.flac  (from 17.20 s, 0.60 s long)
+    round_ring_in_06.flac  (from 18.20 s, 0.27 s long)
+    round_ring_in_07.flac  (from 24.52 s, 0.43 s long)
+    seat_click_01.flac  (from 4.99 s, 0.36 s long)
+    seat_click_02.flac  (from 6.51 s, 0.39 s long)
+    seat_click_03.flac  (from 14.60 s, 0.40 s long)
+    seat_click_04.flac  (from 25.71 s, 0.39 s long)
+
+Revolver reloading 1(gun, pistol, weapon, metal).
+  Author:   o_ciz
+  Original: https://freesound.org/people/o_ciz/sounds/475421/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    open_swing_01.flac  (from 22.93 s, 0.57 s long)
+    open_swing_02.flac  (from 9.82 s, 0.33 s long)
+    open_swing_03.flac  (from 16.21 s, 0.57 s long)
+    open_swing_04.flac  (from 12.81 s, 0.31 s long)
+    cylinder_free_spin_01.flac  (from 10.34 s, 0.35 s long)
+    cylinder_free_spin_02.flac  (from 13.12 s, 0.43 s long)
+    close_swing_01.flac  (from 23.62 s, 1.13 s long)
+    close_swing_02.flac  (from 11.22 s, 0.68 s long)
+    close_swing_03.flac  (from 17.16 s, 0.69 s long)
+    close_swing_04.flac  (from 19.23 s, 0.57 s long)
+    close_swing_05.flac  (from 7.89 s, 0.46 s long)
+    close_swing_06.flac  (from 14.84 s, 0.56 s long)
+    close_swing_07.flac  (from 20.23 s, 0.47 s long)
+
+Single Action Revolver Cylinder Spinning.
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/501560/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    spin_old_west_01.flac  (from 4.68 s, 0.52 s long)
+    spin_old_west_02.flac  (from 5.51 s, 0.58 s long)
+    spin_old_west_03.flac  (from 6.38 s, 0.67 s long)
+    cylinder_click_old_west_01.flac  (from 3.77 s, 0.27 s long)
+    cylinder_click_old_west_02.flac  (from 6.68 s, 0.32 s long)
+    cylinder_click_old_west_03.flac  (from 5.75 s, 0.30 s long)
+
+Single Action Revolver Being Cocked.
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/501561/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_four_clicks_01.flac  (from 5.25 s, 1.09 s long)
+
+Double Action Revolver Being Cocked Manually.
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/501563/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_double_action_02.flac  (from 6.14 s, 0.61 s long)
+
+Double Action Revolver Being Cocked Manually2.
+  Author:   shelbyshark
+  Original: https://freesound.org/people/shelbyshark/sounds/505197/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_double_action_01.flac  (from 4.17 s, 0.58 s long)
+
+Revolver Spin.
+  Author:   ryansitz
+  Original: https://freesound.org/people/ryansitz/sounds/505698/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    ratchet_run_down_01.flac  (from 0.12 s, 1.93 s long)
+
+Revolver Reload.
+  Author:   AugustSandberg
+  Original: https://freesound.org/people/AugustSandberg/sounds/508744/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    open_latch_magnum_01.flac  (from 4.93 s, 0.25 s long)
+    open_latch_magnum_02.flac  (from 6.18 s, 0.24 s long)
+    close_magnum_01.flac  (from 19.27 s, 0.48 s long)
+    close_magnum_02.flac  (from 21.03 s, 0.30 s long)
+    round_in_01.flac  (from 9.07 s, 0.25 s long)
+    round_in_02.flac  (from 10.74 s, 0.31 s long)
+    round_in_03.flac  (from 12.68 s, 0.31 s long)
+    round_in_04.flac  (from 14.31 s, 0.44 s long)
+    round_in_05.flac  (from 16.11 s, 0.39 s long)
+    round_in_06.flac  (from 18.04 s, 0.28 s long)
+
+Revolver Dryfire.
+  Author:   AugustSandberg
+  Original: https://freesound.org/people/AugustSandberg/sounds/508745/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_magnum_01.flac  (from 3.00 s, 0.31 s long)
+    cock_magnum_02.flac  (from 5.79 s, 0.32 s long)
+    cock_magnum_03.flac  (from 26.90 s, 0.26 s long)
+    hammer_fall_magnum_01.flac  (from 4.57 s, 0.45 s long)
+    hammer_fall_magnum_02.flac  (from 7.61 s, 0.47 s long)
+    hammer_fall_magnum_03.flac  (from 12.63 s, 0.47 s long)
+    hammer_fall_magnum_04.flac  (from 25.54 s, 0.56 s long)
+    hammer_fall_magnum_05.flac  (from 28.72 s, 0.58 s long)
+    hammer_fall_magnum_06.flac  (from 31.05 s, 0.60 s long)
+    double_action_dry_fire_01.flac  (from 17.11 s, 0.44 s long)
+    double_action_dry_fire_02.flac  (from 18.26 s, 0.48 s long)
+    double_action_dry_fire_03.flac  (from 19.35 s, 0.51 s long)
+    double_action_fast_dry_fire_four_01.flac  (from 20.52 s, 1.68 s long)
+    trigger_reset_magnum_01.flac  (from 5.03 s, 0.39 s long)
+    trigger_reset_magnum_02.flac  (from 8.13 s, 0.37 s long)
+    trigger_reset_magnum_03.flac  (from 14.13 s, 0.42 s long)
+    trigger_reset_magnum_04.flac  (from 29.74 s, 0.29 s long)
+
+Weapon Revolver Hammer Mono.
+  Author:   Nox_Sound
+  Original: https://freesound.org/people/Nox_Sound/sounds/540065/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_two_stage_01.flac  (from 0.10 s, 0.26 s long)
+    cock_two_stage_02.flac  (from 1.23 s, 0.38 s long)
+    cock_two_stage_03.flac  (from 2.23 s, 0.39 s long)
+
+Single Action Army (SAA) Various Foley.
+  Author:   CEsposito98
+  Original: https://freesound.org/people/CEsposito98/sounds/567611/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    cock_single_action_slow_01.flac  (from 18.23 s, 0.92 s long)
+    cock_single_action_quick_01.flac  (from 25.36 s, 0.27 s long)
+    cock_single_action_quick_02.flac  (from 30.66 s, 0.24 s long)
+    cock_single_action_quick_03.flac  (from 50.82 s, 0.23 s long)
+    cock_single_action_quick_04.flac  (from 56.48 s, 0.27 s long)
+    hammer_fall_single_action_01.flac  (from 21.09 s, 0.21 s long)
+    hammer_fall_single_action_02.flac  (from 27.75 s, 0.14 s long)
+    spin_single_action_01.flac  (from 78.62 s, 0.39 s long)
+    spin_single_action_02.flac  (from 81.80 s, 0.42 s long)
+    spin_single_action_03.flac  (from 74.68 s, 0.32 s long)
+    spin_single_action_04.flac  (from 73.31 s, 0.39 s long)
+    spin_single_action_05.flac  (from 76.46 s, 0.37 s long)
+    cylinder_click_01.flac  (from 68.22 s, 0.15 s long)
+    cylinder_click_02.flac  (from 69.25 s, 0.16 s long)
+    cylinder_click_03.flac  (from 70.39 s, 0.15 s long)
+    cylinder_click_04.flac  (from 86.62 s, 0.17 s long)
+    cylinder_click_05.flac  (from 88.20 s, 0.17 s long)
+    ejector_rod_01.flac  (from 96.06 s, 0.27 s long)
+    ejector_rod_02.flac  (from 96.75 s, 0.25 s long)
+    ejector_rod_03.flac  (from 97.47 s, 0.23 s long)
+    ejector_rod_04.flac  (from 98.32 s, 0.18 s long)
+    ejector_rod_05.flac  (from 99.75 s, 0.20 s long)
+    ejector_rod_06.flac  (from 87.32 s, 0.54 s long)
+
+Starr Revolver (handling).
+  Author:   moneybags-anon
+  Original: https://freesound.org/people/moneybags-anon/sounds/620933/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    set_down_on_table_01.flac  (from 5.34 s, 1.06 s long)

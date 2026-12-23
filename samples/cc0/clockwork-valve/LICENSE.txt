@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: clockwork-valve. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Leaky Pipe Valve Turn
+  Author:   mickyman5000
+  Original: https://freesound.org/people/mickyman5000/sounds/340643/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    leaky_pipe_valve_turn_01.flac  (from 0.07 s, 2.4 s long)
+
+Squeak Rusty Metal Water Tap
+  Author:   brunoboselli
+  Original: https://freesound.org/people/brunoboselli/sounds/441096/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    rusty_water_tap_turn_01.flac  (from 4.00 s, 2.95 s long)
+    rusty_water_tap_squeak_01.flac  (from 4.44 s, 0.26 s long)
+    rusty_water_tap_squeak_02.flac  (from 4.96 s, 0.26 s long)
+    rusty_water_tap_squeak_03.flac  (from 5.41 s, 0.24 s long)
+    rusty_water_tap_squeak_04.flac  (from 6.23 s, 0.45 s long)
+
+Hose Sounds
+  Author:   JazzyBay
+  Original: https://freesound.org/people/JazzyBay/sounds/435052/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    squeaky_water_valve_open_01.flac  (from 1.20 s, 3.4 s long)
+    squeaky_water_valve_open_02.flac  (from 59.84 s, 3.3 s long)
+
+boiler room, old pressure wheel turn 2 - Stereo preview
+  Author:   be_a_hero_not_a_patriot
+  Original: https://freesound.org/people/be_a_hero_not_a_patriot/sounds/460778/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    old_pressure_wheel_turn_01.flac  (from 0.22 s, 0.7 s long)
+    old_pressure_wheel_turn_02.flac  (from 2.56 s, 0.48 s long)
+    old_pressure_wheel_turn_03.flac  (from 3.20 s, 0.42 s long)
+    old_pressure_wheel_turn_04.flac  (from 4.32 s, 0.46 s long)

@@ -1,0 +1,32 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-child-laugh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Young girl laughing uncontrollably
+  Author:   caculo
+  Original: https://freesound.org/people/caculo/sounds/164243/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    girl_cant_stop_01.flac  (from 0.10 s, 2.22 s long)
+    girl_cant_stop_02.flac  (from 2.90 s, 1.36 s long)
+
+Kids laugh
+  Author:   Ben Keaton
+  Original: https://freesound.org/people/Ben Keaton/sounds/430815/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    school_kids_01.flac  (from 0.57 s, 1.23 s long)
+
+young girls giggling and laughing
+  Author:   tuhinpaul
+  Original: https://freesound.org/people/tuhinpaul/sounds/342838/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    three_girls_01.flac  (from 3.40 s, 3.32 s long)
+    three_girls_02.flac  (from 5.60 s, 2.65 s long)
+    three_girls_03.flac  (from 12.68 s, 1.38 s long)

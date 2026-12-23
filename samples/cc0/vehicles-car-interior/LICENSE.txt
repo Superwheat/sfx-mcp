@@ -1,0 +1,45 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: vehicles-car-interior. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Inside Car Noise While Driving
+  Author:   jackthemurray
+  Original: https://freesound.org/people/jackthemurray/sounds/439311/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    road_and_engine_01.flac  (from 25.14 s, 13.32 s long)
+
+amb, int, driving, minivan, accelerate, drive, decelerate, quad (L,R,Ls,Rs)
+  Author:   drewhalasz
+  Original: https://freesound.org/people/drewhalasz/sounds/434151/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    minivan_road_01.flac  (from 15.58 s, 11.44 s long)
+
+Mazda 121 in
+  Author:   J.Zazvurek
+  Original: https://freesound.org/people/J.Zazvurek/sounds/244936/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    mazda_121_gears_01.flac  (from 0.50 s, 5.9 s long)
+
+Cars - truck interior while driving 2 (loud)
+  Author:   jodybruchon
+  Original: https://freesound.org/people/jodybruchon/sounds/519577/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    dodge_v6_driving_01.flac  (from 86.27 s, 10.45 s long)
+
+Car interior driving 01
+  Author:   Daphne_in_Wonderland
+  Original: https://freesound.org/people/Daphne_in_Wonderland/sounds/383470/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_car_cruising_01.flac  (from 14.44 s, 10.51 s long)

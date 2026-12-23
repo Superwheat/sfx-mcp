@@ -1,0 +1,75 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: voices-cry. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+AS000834 grief
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/559644/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_a_sob_01.flac  (from 9.03 s, 1.91 s long)
+    woman_a_sob_02.flac  (from 19.55 s, 2.12 s long)
+    woman_a_sob_03.flac  (from 15.47 s, 1.75 s long)
+    woman_a_sob_04.flac  (from 2.77 s, 3.42 s long)
+
+AS055237 grief
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/622577/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    woman_c_sob_01.flac  (from 30.15 s, 2.75 s long)
+    woman_c_sob_02.flac  (from 9.69 s, 3.72 s long)
+    woman_c_sob_03.flac  (from 3.92 s, 4.07 s long)
+    woman_c_sob_04.flac  (from 34.17 s, 4.46 s long)
+
+AS076768 Grief
+  Author:   SuddenDice
+  Original: https://freesound.org/people/SuddenDice/sounds/558556/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    man_c_sob_01.flac  (from 12.08 s, 2.38 s long)
+    man_c_sob_02.flac  (from 0.98 s, 1.16 s long)
+    man_c_sob_03.flac  (from 7.72 s, 3.65 s long)
+
+newborn baby crying
+  Author:   blukotek
+  Original: https://freesound.org/people/blukotek/sounds/431644/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baby_a_cry_01.flac  (from 42.66 s, 2.51 s long)
+    baby_a_cry_02.flac  (from 6.01 s, 3.22 s long)
+    baby_a_cry_03.flac  (from 46.15 s, 3.68 s long)
+    baby_a_cry_04.flac  (from 52.23 s, 2.80 s long)
+    baby_a_cry_05.flac  (from 55.39 s, 2.74 s long)
+    baby_a_cry_06.flac  (from 14.02 s, 2.01 s long)
+
+Crying newborn baby child 3
+  Author:   the_yura
+  Original: https://freesound.org/people/the_yura/sounds/211527/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baby_b_cry_01.flac  (from 1.47 s, 3.50 s long)
+    baby_b_cry_02.flac  (from 7.72 s, 2.28 s long)
+    baby_b_cry_03.flac  (from 11.05 s, 1.93 s long)
+    baby_b_cry_04.flac  (from 13.08 s, 2.40 s long)
+    baby_b_cry_05.flac  (from 17.00 s, 3.43 s long)
+    baby_b_cry_06.flac  (from 5.13 s, 2.52 s long)
+
+3-1 Baby crying
+  Author:   viktorullri
+  Original: https://freesound.org/people/viktorullri/sounds/461788/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    baby_d_cry_01.flac  (from 0.78 s, 2.55 s long)
+    baby_d_cry_02.flac  (from 3.34 s, 2.44 s long)
+    baby_d_cry_03.flac  (from 8.28 s, 1.95 s long)
+    baby_d_cry_04.flac  (from 12.79 s, 2.24 s long)
+    baby_d_cry_05.flac  (from 11.31 s, 1.44 s long)

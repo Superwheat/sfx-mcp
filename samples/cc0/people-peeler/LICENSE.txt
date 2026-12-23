@@ -1,0 +1,26 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: people-peeler. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points, constant (DC) offset removed. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Peeling Carrots
+  Author:   vartian
+  Original: https://freesound.org/people/vartian/sounds/429887/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    peel_shave_01.flac  (from 0.91 s, 0.33 s long)
+    peel_shave_02.flac  (from 2.03 s, 0.37 s long)
+    peel_shave_03.flac  (from 5.42 s, 0.39 s long)
+    peel_shave_04.flac  (from 6.42 s, 0.40 s long)
+    peel_shave_05.flac  (from 9.98 s, 0.40 s long)
+    peel_shave_06.flac  (from 11.06 s, 0.42 s long)
+    peel_shave_07.flac  (from 12.21 s, 0.41 s long)
+    peel_shave_08.flac  (from 14.43 s, 0.41 s long)
+    peel_tick_01.flac  (from 0.79 s, 0.10 s long)
+    peel_tick_02.flac  (from 1.82 s, 0.14 s long)
+    peel_tick_03.flac  (from 5.32 s, 0.08 s long)
+    peel_tick_04.flac  (from 6.34 s, 0.08 s long)
+    peel_tick_05.flac  (from 9.87 s, 0.10 s long)
+    peel_tick_06.flac  (from 12.09 s, 0.11 s long)

@@ -1,0 +1,29 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: moves-paper. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Fan
+  Author:   Karola3206
+  Original: https://freesound.org/people/Karola3206/sounds/476115/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    hand_fan_01.flac  (from 9.75 s, 0.41 s long)
+
+Paper Flutter
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds (file lav/Micro Pack - Paper Cutter/Paper Flutter.wav)
+  Files:
+    paper_flutter_01.flac  (from 0.00 s, 0.33 s long)
+
+Paper Flutter 2
+  Author:   Ben Burnes (Abstraction)
+  Original: https://ben-burnes.gumroad.com
+  Licence:  CC0 1.0 (his readme: "These sounds are public domain (Creative Commons 0)")
+  Fetched:  github.com/lavenderdotpet/CC0-Public-Domain-Sounds (file lav/Micro Pack - Paper Cutter/Paper Flutter 2.wav)
+  Files:
+    paper_flutter_02.flac  (from 3.31 s, 0.23 s long)

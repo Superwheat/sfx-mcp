@@ -1,0 +1,58 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: arms-ppsh. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. Recordings with a higher sample rate or several channels were reduced to one channel at 48 kHz, and a few peaks were trimmed by a hair where that overshot full scale. No EQ, level change or noise processing. Saved as 24-bit FLAC.
+
+The Free Firearm Sound Library: PPSh/P_30P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_close_01.flac  (from 0.97 s, 1.30 s long)
+    ppsh_close_02.flac  (from 4.39 s, 1.30 s long)
+
+The Free Firearm Sound Library: PPSh/P_32P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_close_burst_01.flac  (from 0.80 s, 1.40 s long)
+    ppsh_close_burst_02.flac  (from 4.44 s, 1.40 s long)
+
+The Free Firearm Sound Library: PPSh/P_34P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_close_long_burst_01.flac  (from 0.72 s, 2.00 s long)
+
+The Free Firearm Sound Library: PPSh/P_16P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_farther_burst_01.flac  (from 5.25 s, 2.40 s long)
+    ppsh_farther_burst_02.flac  (from 9.04 s, 2.40 s long)
+    ppsh_farther_burst_03.flac  (from 13.00 s, 2.40 s long)
+
+The Free Firearm Sound Library: PPSh/P_18P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_farther_burst_04.flac  (from 20.59 s, 2.40 s long)
+    ppsh_farther_burst_05.flac  (from 15.69 s, 2.40 s long)
+
+The Free Firearm Sound Library: PPSh/P_22P.wav
+  Author:   Still North Media (Ben Jaszczak), posted by bart
+  Original: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence:  CC0 1.0 Universal
+  Fetched:  https://opengameart.org/content/the-free-firearm-sound-library
+  Files:
+    ppsh_farther_long_burst_01.flac  (from 1.14 s, 2.80 s long)

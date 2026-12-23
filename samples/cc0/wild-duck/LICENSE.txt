@@ -1,0 +1,61 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: wild-duck. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Duck Quack
+  Author:   gibarroule
+  Original: https://freesound.org/people/gibarroule/sounds/365133/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    duck_quack_close_01.flac  (from 0.33 s, 0.59 s long)
+    duck_quack_close_02.flac  (from 0.93 s, 0.55 s long)
+    duck_quack_close_03.flac  (from 1.49 s, 0.72 s long)
+    duck_quack_close_04.flac  (from 2.23 s, 0.67 s long)
+    duck_quack_close_05.flac  (from 2.91 s, 0.7 s long)
+    duck_quack_close_06.flac  (from 3.76 s, 0.7 s long)
+    duck_quack_close_07.flac  (from 5.85 s, 0.57 s long)
+
+2021-01-27-duck
+  Author:   ilmarikoria
+  Original: https://freesound.org/people/ilmarikoria/sounds/577979/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    duck_quack_loud_01.flac  (from 0.18 s, 0.34 s long)
+    duck_quack_loud_02.flac  (from 0.54 s, 0.35 s long)
+    duck_quack_loud_03.flac  (from 0.90 s, 0.31 s long)
+    duck_quack_loud_04.flac  (from 1.22 s, 0.29 s long)
+    duck_quack_loud_05.flac  (from 1.52 s, 0.27 s long)
+    duck_quack_loud_06.flac  (from 1.81 s, 0.45 s long)
+    duck_quack_series_01.flac  (from 0.18 s, 2.07 s long)
+
+Duck Quack
+  Author:   cribbler
+  Original: https://freesound.org/people/cribbler/sounds/592376/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    duck_laugh_01.flac  (from 3.29 s, 2.46 s long)
+    duck_laugh_02.flac  (from 13.83 s, 1.92 s long)
+
+quack quack.SRBD
+  Author:   martian
+  Original: https://freesound.org/people/martian/sounds/547601/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    duck_quack_grumpy_01.flac  (from 0.03 s, 0.57 s long)
+
+Duck - Chatter 1 - 96kHz
+  Author:   JarredGibb
+  Original: https://freesound.org/people/JarredGibb/sounds/233103/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    duck_chatter_01.flac  (from 0.20 s, 1.22 s long)
+    duck_chatter_02.flac  (from 2.04 s, 0.94 s long)
+    duck_chatter_03.flac  (from 3.12 s, 1.03 s long)
+    duck_chatter_04.flac  (from 4.28 s, 0.67 s long)

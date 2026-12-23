@@ -1,0 +1,78 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: gear-cardboard. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Cardboard Box Drop.
+  Author:   VSokorelos
+  Original: https://freesound.org/people/VSokorelos/sounds/346169/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    box_drop_concrete_01.flac  (from 0.55 s, 1.20 s long)
+
+CardboardBoxes 04.
+  Author:   SoundsLikeJoe
+  Original: https://freesound.org/people/SoundsLikeJoe/sounds/215472/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    large_box_fall_01.flac  (from 0.84 s, 0.41 s long)
+    large_box_fall_02.flac  (from 2.43 s, 0.67 s long)
+    large_box_fall_03.flac  (from 6.81 s, 0.94 s long)
+
+box opening.
+  Author:   lighteningjimmy88
+  Original: https://freesound.org/people/lighteningjimmy88/sounds/495830/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_box_open_01.flac  (from 7.10 s, 1.10 s long)
+    small_box_open_02.flac  (from 8.26 s, 0.54 s long)
+    small_box_open_03.flac  (from 8.85 s, 1.25 s long)
+
+carton boxes clattering dropping floor.
+  Author:   Maestro_Himself
+  Original: https://freesound.org/people/Maestro_Himself/sounds/581242/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    carton_drop_01.flac  (from 2.28 s, 0.67 s long)
+    carton_drop_02.flac  (from 5.64 s, 0.56 s long)
+    carton_drop_03.flac  (from 9.64 s, 0.61 s long)
+    carton_drop_04.flac  (from 15.66 s, 0.94 s long)
+
+BoxDropx4.
+  Author:   deoking
+  Original: https://freesound.org/people/deoking/sounds/411678/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    single_box_drop_01.flac  (from 0.37 s, 0.43 s long)
+    single_box_drop_02.flac  (from 1.02 s, 0.38 s long)
+    single_box_drop_03.flac  (from 2.55 s, 0.60 s long)
+    single_box_drop_04.flac  (from 3.58 s, 0.45 s long)
+
+open box.
+  Author:   Jepplet
+  Original: https://freesound.org/people/Jepplet/sounds/476621/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    small_carton_open_01.flac  (from 0.66 s, 0.74 s long)
+    small_carton_open_02.flac  (from 2.42 s, 0.70 s long)
+    small_carton_open_03.flac  (from 4.14 s, 0.86 s long)
+    small_carton_open_04.flac  (from 5.04 s, 0.66 s long)
+    small_carton_open_05.flac  (from 7.13 s, 0.72 s long)
+
+open a cardboard delivery box.
+  Author:   Wenjun
+  Original: https://freesound.org/people/Wenjun/sounds/571604/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    delivery_box_open_01.flac  (from 5.26 s, 1.09 s long)
+    delivery_box_open_02.flac  (from 14.46 s, 0.59 s long)
+    delivery_box_open_03.flac  (from 15.25 s, 0.70 s long)
+    delivery_box_open_04.flac  (from 18.32 s, 0.73 s long)

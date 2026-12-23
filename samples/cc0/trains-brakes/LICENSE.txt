@@ -1,0 +1,57 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: trains-brakes. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. A constant (DC) offset was removed where the source had one. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+train-braking
+  Author:   Radio_fragola_gorizia
+  Original: https://freesound.org/people/Radio_fragola_gorizia/sounds/400093/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    braking_to_stop_01.flac  (from 11.00 s, 8.30 s long)
+    train_roars_in_braking_01.flac  (from 0.00 s, 11.00 s long)
+
+NYC Subway train, screeching to a halt
+  Author:   carroll27
+  Original: https://freesound.org/people/carroll27/sounds/187313/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    subway_screech_wavering_01.flac  (from 8.80 s, 7.20 s long)
+    subway_screech_wavering_02.flac  (from 0.40 s, 8.40 s long)
+
+Braking Train
+  Author:   jonsept
+  Original: https://freesound.org/people/jonsept/sounds/449912/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    wheel_groan_01.flac  (from 30.45 s, 2.43 s long)
+    wheel_groan_02.flac  (from 33.35 s, 0.85 s long)
+    wheel_groan_03.flac  (from 34.65 s, 1.20 s long)
+
+Train brakes
+  Author:   jonsept
+  Original: https://freesound.org/people/jonsept/sounds/418066/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    brake_squeal_begins_01.flac  (from 24.00 s, 8.00 s long)
+
+Train Air Brake 02
+  Author:   totalcult
+  Original: https://freesound.org/people/totalcult/sounds/388565/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    train_air_brake_01.flac  (from 0.00 s, 2.20 s long)
+
+Trainstation stopping train
+  Author:   Sandermotions
+  Original: https://freesound.org/people/Sandermotions/sounds/231434/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    electric_train_stops_01.flac  (from 19.50 s, 13.50 s long)

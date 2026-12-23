@@ -1,0 +1,51 @@
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pack: workshop-sewing. Every file below comes from a recording its author released under CC0 1.0.
+Changes made: cut into single takes, silence trimmed, short fades at the cut points. No level, EQ or noise processing. Saved as 24-bit FLAC.
+
+Sewing Pin Through Fabric
+  Author:   WavJunction.com
+  Original: https://freesound.org/people/WavJunction.com/sounds/456772/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    pin_through_cloth_01.flac  (from 1.45 s, 0.5 s long)
+    pin_through_cloth_02.flac  (from 3.46 s, 0.5 s long)
+    pin_through_cloth_04.flac  (from 6.04 s, 0.3 s long)
+    pin_through_cloth_05.flac  (from 8.51 s, 0.5 s long)
+    pin_through_cloth_06.flac  (from 10.39 s, 0.5 s long)
+
+27.Needle thread
+  Author:   miguelab1998
+  Original: https://freesound.org/people/miguelab1998/sounds/408578/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    long_thread_pull_01.flac  (from 0.40 s, 1.5 s long)
+    long_thread_pull_02.flac  (from 3.90 s, 1.6 s long)
+
+point broderie
+  Author:   joesgarage
+  Original: https://freesound.org/people/joesgarage/sounds/563779/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    embroidery_thread_linen_02.flac  (from 9.90 s, 0.9 s long)
+    embroidery_thread_linen_06.flac  (from 22.50 s, 0.9 s long)
+
+Thread passing through plastic
+  Author:   idabrandao
+  Original: https://freesound.org/people/idabrandao/sounds/383077/
+  Licence:  CC0 1.0, per the per-file licence field of that dataset
+  Fetched:  https://huggingface.co/datasets/benjamin-paine/freesound-laion-640k (lossless FLAC, mono 48 kHz)
+  Files:
+    thread_pull_through_01.flac  (from 0.00 s, 0.95 s long)
+    thread_pull_through_02.flac  (from 1.02 s, 0.96 s long)
+    thread_pull_through_03.flac  (from 2.23 s, 0.44 s long)
+    thread_pull_through_04.flac  (from 2.68 s, 0.6 s long)
+    thread_pull_through_05.flac  (from 3.66 s, 1.05 s long)
+    thread_pull_through_06.flac  (from 5.16 s, 0.38 s long)
+    thread_pull_through_07.flac  (from 5.55 s, 0.68 s long)
+    thread_pull_through_08.flac  (from 6.78 s, 0.4 s long)
+    thread_pull_through_09.flac  (from 7.19 s, 0.31 s long)
