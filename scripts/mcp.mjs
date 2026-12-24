@@ -6,7 +6,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { SR } from './corpus.mjs';
 import { need } from './library.mjs';
-import { layers, loadBanks } from './seeds.mjs';
+import { SET, layers, loadBanks } from './seeds.mjs';
 import { peak, scale } from '../app/dsp/core.js';
 import { audition, describe, loudest100ms, matchingReferences, matchingSounds, mono, read, render, search, wav } from './sfx.mjs';
 
@@ -17,7 +17,7 @@ const names = Object.keys(banks).sort();
 const aboutFile = new URL('./banks/about.json', import.meta.url);
 const about = fs.existsSync(aboutFile) ? JSON.parse(fs.readFileSync(aboutFile, 'utf8')) : {};
 const guide = [
-  'Use only these tools for sounds.',
+  'Use these tools for sounds by default, instead of writing sounds in code. If the user asks for another tool or method, use that. The user always decides.',
   'First name the object, the action and each step someone would see. Use sfx_generate when a named sound is the same object doing the same thing. A drawer is not a door, and a zipper is not a buckle.',
   'Otherwise use sfx_search and sfx_listen, then sfx_render or sfx_batch. Cut, layer and shape the recordings. Never ship one library file unchanged.',
   'Give events that repeat, such as steps, shots, hits and reloads, 4 to 6 takes. Each needs another recording or arrangement. A new pitch alone is not a new take. Consecutive seeds of a named sound already differ.',
@@ -29,7 +29,7 @@ const guide = [
 const review = 'Identify the action and material by ear first. Check timing, muffled attacks, stray lead-ins, double hits and unwanted echoes. Gunshots need a sharp crack and a short, heavy body that falls about 20 dB within 200 ms. Slides and scrapes need audible grit. Smooth, even noise sounds synthetic, loose rubble sounds like a crunch, and a long cloth rub sounds like a zipline. A tail must grow out of the decay of its hit. An echo that starts later sounds stitched on. Metal must ring and wood must split, so do not damp them. Breaks need a loud, crisp first crack, and glass turns dull when pitched down. Every layer must be a part of the object. Do not build voices from creature sounds, or horns and engines from other objects. Keep knocks dry and surface texture clear even on soft steps. Judge deep water as splashes only. When revising, compare the attack and tail separately and preserve what worked. Treat inaudible differences as ties. If both fail, rebuild. For taste checks, offer labeled batches and track picks by sound and seed. Leave skipped sounds unrated.';
 const nothing = 'No recording matches these. Search matches single words in file names and tags, so try other plain words for the object, its material and its action. If that fails, use recordings that behave the same way, or call sfx_kit to make the missing part in code.';
 const show = 'For requested reviews, show old and new side by side. In T3 Code use html_preview then html_render on the comparison path.';
-export const server = new McpServer({ name: 'sfx-mcp', version: '1.2.1' }, {
+export const server = new McpServer({ name: 'sfx-mcp', version: '1.2.2' }, {
   instructions: guide,
 });
 
@@ -205,7 +205,8 @@ server.registerTool('sfx_generate', {
     seed: z.number().int().nonnegative().optional(),
     count: z.number().int().min(1).max(8).default(1),
   },
-}, ({ sound, seed = randomInt(0x100000000), count }) => {
+  // A fresh set of up to 8 takes never runs over the end of its block of seeds.
+}, ({ sound, seed = randomInt(0x400000) * SET + randomInt(SET - 7), count }) => {
   const sounds = Array.isArray(sound) ? sound : [sound];
   const unknown = sounds.filter(name => !Object.hasOwn(banks, name));
   if (unknown.length) {

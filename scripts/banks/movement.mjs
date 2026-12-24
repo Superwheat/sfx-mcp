@@ -24,7 +24,7 @@ const webbing = all([harness('webbing_pull_05', 100), harness('webbing_pull_04',
 
 export default {
   // The soles push away and the clothes follow. No landing, no weight.
-  jump: { designs: [
+  jump: { oneSet: true, designs: [
     // Off sandy ground.
     [
       all([scuff('sand_scuff_04', 9), scuff('sand_scuff_03', 11), scuff('sand_scuff_07', 10), scuff('sand_scuff_05', 15)], { highpassHz: 130, pitch: [0, 2] }),

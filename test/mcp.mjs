@@ -7,7 +7,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
-import { layers } from '../scripts/seeds.mjs';
+import { SET, layers, loadBanks } from '../scripts/seeds.mjs';
 import { mono, read, render, wav } from '../scripts/sfx.mjs';
 import { gainToDb, peak, rms } from '../app/dsp/core.js';
 import blasts from '../scripts/banks/blasts.mjs';
@@ -55,6 +55,24 @@ test('neighbouring seeds move to another design and still visit every take', () 
   const run = Array.from({ length: 6 }, (_, seed) => layers(bank, seed)[0].source);
   assert.deepEqual(run.map(s => s[0]), ['a', 'b', 'c', 'a', 'b', 'c']);
   assert.equal(new Set(run).size, 6);
+});
+
+test('a set of steps stays on one floor in one pair of shoes', async () => {
+  const banks = await loadBanks();
+  const kept = Object.entries(banks).filter(([, bank]) => bank.oneSet);
+  assert.ok(kept.length > 5);
+  for (const [name, bank] of kept) {
+    const designs = new Set();
+    for (let block = 0; block < bank.designs.length; block++) {
+      const set = Array.from({ length: 8 }, (_, i) => layers(bank, block * SET + 300 + i));
+      const used = bank.designs.findIndex(design => set.every(take => take.every((layer, i) => design[i]?.some(l => l.source === layer.source))));
+      assert.ok(used >= 0, name + ' changes floor or shoes within a set');
+      assert.ok(new Set(set.map(take => take[0].source)).size >= 4, name + ' repeats too few recordings');
+      designs.add(used);
+    }
+    assert.equal(designs.size, bank.designs.length, name + ' never reaches one of its designs');
+  }
+  for (const source of banks['footstep-boots-concrete'].slice(0, 2).flat().map(l => l.source)) assert.match(source, /concrete/);
 });
 
 test('a loop ends where it begins', () => {

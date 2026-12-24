@@ -246,7 +246,7 @@ export default {
       weight.map(layer => ({ ...layer, gainDb: [-15, -13], holdMs: 60, decayMs: 40 })),
     ],
   ] },
-  'run-dirt': { designs: [
+  'run-dirt': { oneSet: true, designs: [
     // A sneaker pounds dry soil at a run.
     [
       some('dirt', 'soil_run', [10, 7, 6, 9, 1, 8], { ...lead, highpassHz: 45, holdMs: 120, decayMs: 60, durationMs: 260, fadeOutMs: 60 }),
@@ -396,7 +396,7 @@ export default {
       some('planks', 'plank_boot', [2, 12, 9], { pitch: [0, 2], highpassHz: 500, gainDb: [-4, -2], holdMs: 60, decayMs: 40 }),
     ],
   ] },
-  'footstep-linoleum': { designs: [
+  'footstep-linoleum': { oneSet: true, designs: [
     // A leather sole taps a smooth kitchen floor.
     [
       some('linoleum', 'shoe_lino', [2, 4, 7, 5, 9, 1], { ...lead, highpassHz: 60, holdMs: 100, decayMs: 60, durationMs: 270, fadeOutMs: 60 }),
@@ -452,7 +452,7 @@ export default {
       [take('cloth')('shirt_jeans_move_04', { startMs: 30 }), take('cloth')('shirt_jeans_move_10', { startMs: 4 }), take('cloth')('shirt_jeans_move_07', { startMs: 70 })].map(layer => ({ ...layer, pitch: [-2, 1], atMs: [80, 130], gainDb: [-7, -5], fadeInMs: 14, holdMs: 110, decayMs: 90, durationMs: 340, fadeOutMs: 130 })),
     ],
   ] },
-  'crawl': { designs: [
+  'crawl': { oneSet: true, designs: [
     // An elbow and a knee push forward through dry twigs.
     [
       some('crawl', 'crawl_twigs', [4, 7, 1, 3, 5], { ...lead, highpassHz: 60, holdMs: 520, decayMs: 160, durationMs: 780, fadeOutMs: 200 }),
@@ -498,7 +498,7 @@ export default {
       some('sneaker', 'sneaker_tile', [4, 5, 10], { atMs: [250, 310], pitch: [-2, 0], gainDb: [-13, -10], holdMs: 60, decayMs: 40 }),
     ],
   ] },
-  'footstep-armored': { designs: [
+  'footstep-armored': { oneSet: true, designs: [
     // A steel boot comes down on stone and the leg plates clank after it.
     [
       some('boots', 'boot_concrete', [3, 9, 1, 5, 8], { ...lead, highpassHz: 45, holdMs: 120, decayMs: 70, durationMs: 330, fadeOutMs: 70 }),
@@ -682,26 +682,24 @@ export default {
       some('rock', 'small_stones_fall', [6, 5, 1], { atMs: [60, 120], pitch: [0, 2], gainDb: [-9, -7], fadeInMs: 6, durationMs: 520, fadeOutMs: 200 }),
     ],
   ] },
-  'footstep-boots-heavy': { designs: [
-    // A thick rubber sole comes down hard on concrete.
-    [
-      some('boots', 'boot_concrete', [2, 4, 8, 7, 10], { pitch: [-1.5, 0], highpassHz: 40, holdMs: 130, decayMs: 70, durationMs: 320, fadeOutMs: 80 }),
-      weight.map(layer => ({ ...layer, gainDb: [-13, -11], holdMs: 80, decayMs: 50 })),
-      all([jacket('leather_jacket_move_03', 226), jacket('leather_jacket_move_02', 138)], { highpassHz: 400, pitch: [-2, 0], gainDb: [-17, -14], holdMs: 80, decayMs: 50 }),
-    ],
-    // A stiff boot walks over floorboards, heel then toe. A strap buckle ticks after it.
-    [
-      some('boots', 'boot_walk_wood', [5, 14, 10, 2, 9, 12], { pitch: [-1.5, 0], highpassHz: 40, durationMs: 400, fadeOutMs: 90 }),
-      weight.map(layer => ({ ...layer, gainDb: [-13, -11], holdMs: 80, decayMs: 50 })),
-      all([harness('buckles_01', 7), harness('buckles_06', 7), harness('buckles_08', 7)], { atMs: [40, 75], highpassHz: 900, pitch: [-1, 1], gainDb: [-17, -14], holdMs: 90, decayMs: 60 }),
-    ],
-    // A mountain boot plants its lugs on hard, gritty ground.
-    [
-      some('dirt', 'gritty_walk', [2, 4, 1, 3], { pitch: [-1.5, 0], highpassHz: 45, holdMs: 160, decayMs: 80, durationMs: 330, fadeOutMs: 70 }),
-      some('boots', 'boot_concrete', [3, 9, 1, 5], { pitch: [-2, 0], gainDb: [-3, -1], holdMs: 90, decayMs: 50 }),
-      weight.map(layer => ({ ...layer, gainDb: [-11, -9], holdMs: 80, decayMs: 50 })),
-    ],
-  ] },
+  // A thick rubber sole comes down hard on concrete, with a little grit under it.
+  'footstep-boots-concrete': [
+    some('boots', 'boot_concrete', [9, 10, 4, 8, 3, 7, 2, 1], { pitch: [-1.2, -0.4], highpassHz: 40, holdMs: 120, decayMs: 60, durationMs: 340, fadeOutMs: 90 }),
+    some('concrete', 'concrete_floor_step', [5, 2, 7, 12, 3, 11, 10], { pitch: [-2, -1], gainDb: [-4, -2.5], holdMs: 110, decayMs: 70, durationMs: 320, fadeOutMs: 90 }),
+    some('dirt', 'gritty_walk', [4, 1, 2], { pitch: [-1, 1], highpassHz: 1500, gainDb: [-15, -13], holdMs: 65, decayMs: 55, durationMs: 250, fadeOutMs: 90 }),
+  ],
+  // A stiff boot walks over floorboards, heel then toe. A strap buckle ticks after it.
+  'footstep-boots-wood': [
+    some('boots', 'boot_walk_wood', [5, 14, 10, 2, 9, 12], { pitch: [-1.5, 0], highpassHz: 40, durationMs: 400, fadeOutMs: 90 }),
+    weight.map(layer => ({ ...layer, gainDb: [-13, -11], holdMs: 80, decayMs: 50 })),
+    all([harness('buckles_01', 7), harness('buckles_06', 7), harness('buckles_08', 7)], { atMs: [40, 75], highpassHz: 900, pitch: [-1, 1], gainDb: [-17, -14], holdMs: 90, decayMs: 60 }),
+  ],
+  // A mountain boot plants its lugs on hard, gritty ground.
+  'footstep-boots-grit': [
+    some('dirt', 'gritty_walk', [2, 4, 1, 3], { pitch: [-1.5, 0], highpassHz: 45, holdMs: 160, decayMs: 80, durationMs: 330, fadeOutMs: 70 }),
+    some('boots', 'boot_concrete', [3, 9, 1, 5], { pitch: [-2, 0], gainDb: [-3, -1], holdMs: 90, decayMs: 50 }),
+    weight.map(layer => ({ ...layer, gainDb: [-11, -9], holdMs: 80, decayMs: 50 })),
+  ],
   'parachute-open': { designs: [
     // The canopy whips out of its bag, fills with a thump and flutters as it settles.
     [
@@ -724,7 +722,7 @@ export default {
       some('rope', 'rope_handle', [1, 3, 2], { atMs: [160, 220], pitch: [-3, -1], gainDb: [-9, -7], durationMs: 420, fadeOutMs: 160 }),
     ],
   ] },
-  'run-concrete': { designs: [
+  'run-concrete': { oneSet: true, designs: [
     // A hiking boot pounds the pavement at a run.
     [
       some('paving', 'hiking_boot_run_paving', [1, 4, 6, 8, 10, 12], { ...lead, highpassHz: 45, durationMs: 250, fadeOutMs: 60 }),
@@ -758,7 +756,7 @@ export default {
       some('metal', 'grate_shoe', [12, 15, 18], { pitch: [0, 2], highpassHz: 1000, gainDb: [-6, -4], durationMs: 360, fadeOutMs: 100 }),
     ],
   ] },
-  'run-wood': { designs: [
+  'run-wood': { oneSet: true, designs: [
     // Boots thump along a wooden floor.
     [
       some('wood-run', 'boot_run_wood', [6, 1, 10, 5, 7, 12], { ...lead, highpassHz: 50, durationMs: 300, fadeOutMs: 80 }),

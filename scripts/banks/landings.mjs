@@ -99,7 +99,7 @@ export default {
   ] },
 
   // A long drop with a lot of weight on. The load slams down with the boots and rattles to rest.
-  'land-heavy': { designs: [
+  'land-heavy': { oneSet: true, designs: [
     // Plate armour on stone.
     [
       all([boots('rock_landing_01', 9), boots('tile_landing_03', 6), boots('rock_landing_05', 5, { holdMs: 38, decayMs: 24 }), boots('tile_landing_04', 6)], { ...stone, pitch: [-3.5, -1.5] }),
